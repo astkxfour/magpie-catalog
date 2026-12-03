@@ -1,0 +1,1255 @@
+{
+  "payloads": [
+    {
+      "source": "https://github.com/jpemendonca/BlueBird",
+      "name": "BlueBird",
+      "category": "Audio & Bluetooth",
+      "description": "Simple Bluetooth audio with a USB adapter."
+    },
+    {
+      "source": "https://github.com/0xZ3n0x/BlueV",
+      "name": "BlueV",
+      "category": "Audio & Bluetooth",
+      "description": "Bluetooth audio: stream the console's sound to Bluetooth speakers and headphones, with a web page to pair them."
+    },
+    {
+      "source": "https://github.com/rynmrde/Ghost-tooth-ui",
+      "name": "Ghost-tooth UI",
+      "category": "Audio & Bluetooth",
+      "description": "Bluetooth headset picker and Media-tab tile for ghost-toothAPI."
+    },
+    {
+      "source": "https://github.com/X-F1REBALL-X/HearBridge-PS5",
+      "name": "HearBridge",
+      "category": "Audio & Bluetooth",
+      "description": "Game audio on any Bluetooth headphones or earbuds.",
+      "asset": "\\.elf$"
+    },
+    {
+      "source": "https://github.com/X-F1REBALL-X/HearBridge-Browser",
+      "name": "HearBridge Browser",
+      "category": "Audio & Bluetooth",
+      "description": "Streams the console's audio to any browser on your network."
+    },
+    {
+      "source": "https://github.com/stupiditytries/librespot-ps5",
+      "name": "librespot",
+      "category": "Audio & Bluetooth",
+      "description": "Spotify playing in the background while you game."
+    },
+    {
+      "source": "https://github.com/DevVeda/n-zik-ps5",
+      "name": "N-Zik",
+      "category": "Audio & Bluetooth",
+      "description": "Listen to your N-Zik (YouTube Music) library while you play, controlled from your phone."
+    },
+    {
+      "source": "https://github.com/ivanmzcom/navistation5",
+      "name": "NaviStation5",
+      "category": "Audio & Bluetooth",
+      "description": "Plays music from your Navidrome server."
+    },
+    {
+      "source": "https://github.com/FGGstore/FGG-PlayPods",
+      "name": "PlayPods",
+      "category": "Audio & Bluetooth",
+      "description": "Game and system sound on a Bluetooth headset over the console's own Bluetooth, no dongle."
+    },
+    {
+      "source": "https://github.com/voidfnc/ps5apple",
+      "name": "PS5 Apple Music",
+      "category": "Audio & Bluetooth",
+      "description": "Makes the Apple Music app work with your own Apple ID on a console signed out of PSN.",
+      "asset": "^ps5apple\\.elf$"
+    },
+    {
+      "source": "https://github.com/hebiii994/ps5-solobridge",
+      "name": "SoloBridge",
+      "category": "Audio & Bluetooth",
+      "description": "Game and system audio through a Focusrite Scarlett Solo USB interface."
+    },
+    {
+      "source": "https://github.com/diyforfun/Sono-PS5",
+      "name": "Sono",
+      "category": "Audio & Bluetooth",
+      "description": "Minimal Bluetooth audio with a one-page web UI, for the built-in chip or a USB adapter (Chinese UI)."
+    },
+    {
+      "source": "https://github.com/Xnos666/SoundBridge-PS5",
+      "name": "SoundBridge",
+      "category": "Audio & Bluetooth",
+      "description": "Streams game audio to a headset on your PC with about 50 ms delay."
+    },
+    {
+      "source": "https://github.com/abhi245y/spotless",
+      "name": "Spotless",
+      "category": "Audio & Bluetooth",
+      "description": "Spotify playback on the console without PSN.",
+      "asset": "^Spotless\\.elf$"
+    },
+    {
+      "source": "https://github.com/BallerIsLeet/AnyController",
+      "name": "AnyController",
+      "category": "Controllers",
+      "description": "Switch Pro and Xbox/XInput controllers as a virtual DualSense."
+    },
+    {
+      "source": "https://codeberg.org/elmonomalva0/any-pad-ps5",
+      "name": "AnyPad",
+      "category": "Controllers",
+      "description": "Play with controllers other than the DualSense."
+    },
+    {
+      "source": "https://github.com/Iziman127/ps5-dualsense-deadzone",
+      "name": "DualSense Deadzone",
+      "category": "Controllers",
+      "description": "Deadzone filter for a drifting DualSense stick."
+    },
+    {
+      "source": "https://github.com/kh-mitya/ghostcontrol-8bitdo",
+      "name": "GhostControl 8BitDo",
+      "category": "Controllers",
+      "description": "Xbox controllers through the 8BitDo USB Adapter 2 or by wire, as virtual DualSense pads."
+    },
+    {
+      "source": "https://github.com/coru182/PS5-KBM-Bridge",
+      "name": "KBM Bridge",
+      "category": "Controllers",
+      "description": "Mouse and keyboard support for games that don't have it.",
+      "asset": "bridge"
+    },
+    {
+      "source": "https://github.com/sub0x00001/octet",
+      "name": "octet",
+      "category": "Controllers",
+      "description": "Controller adapters, receivers and USB pads as extra DualSense pads (8BitDo, Xbox 360 receiver, XInput, Switch Pro), up to 4.",
+      "asset": "^octet-[\\d.]+\\.elf$"
+    },
+    {
+      "source": "https://github.com/diegobarbosaa/OmniPad-PS5",
+      "name": "OmniPad",
+      "category": "Controllers",
+      "description": "Universal controller engine with a web dashboard: use other controllers as a DualSense."
+    },
+    {
+      "source": "https://github.com/ItsBlurf/PoorDS4",
+      "name": "PoorDS4",
+      "category": "Controllers",
+      "description": "Use a wireless DualShock 4 in native PS5 games.",
+      "asset": "^PoorDS4\\.elf$"
+    },
+    {
+      "source": "https://github.com/brunocprado/PS5JB-RB4-XBOXGuitar",
+      "name": "RB4 Xbox Guitar",
+      "category": "Controllers",
+      "description": "Xbox 360 guitar adapters in Rock Band 4."
+    },
+    {
+      "source": "https://github.com/slashbot28/PS5-Xbox360-Wireless-Receiver",
+      "name": "Xbox 360 Wireless Receiver",
+      "category": "Controllers",
+      "description": "Wireless Xbox 360 controllers and guitars through the PC wireless receiver.",
+      "asset": "^Xbox360Receiver\\.elf$"
+    },
+    {
+      "source": "https://github.com/Alexandre78500/xpad-ps5",
+      "name": "xpad",
+      "category": "Controllers",
+      "description": "Wired Xbox One/Series controllers as a virtual DualSense, with hot-plug."
+    },
+    {
+      "source": "https://github.com/MegaCadeDev/YetAnotherControllerEnabler",
+      "name": "YetAnotherControllerEnabler",
+      "category": "Controllers",
+      "description": "Lets a controller from another console play as a virtual DualSense."
+    },
+    {
+      "source": "https://github.com/porhe911/App-Title",
+      "name": "App Title",
+      "category": "Customisation",
+      "description": "Shows title IDs on games and apps, with placement and colours you choose."
+    },
+    {
+      "source": "https://github.com/bayo-labs/bayo.sh",
+      "name": "bayo.sh",
+      "category": "Customisation",
+      "description": "Animated video wallpapers for the home screen, one per game if you like."
+    },
+    {
+      "source": "https://github.com/diyforfun/ps5-cn-home",
+      "name": "Chinese Language Switch",
+      "category": "Customisation",
+      "description": "Switches Japanese consoles to Simplified or Traditional Chinese.",
+      "asset": "^ps5-chs\\.elf$"
+    },
+    {
+      "source": "https://github.com/porhe911/Common-FPS-for-PS5",
+      "name": "Common FPS",
+      "category": "Customisation",
+      "description": "Real-time FPS overlay for PS4 and PS5 games."
+    },
+    {
+      "source": "https://github.com/DavidAlex95/ps5_custom_notifications",
+      "name": "Custom Notifications",
+      "category": "Customisation",
+      "description": "Shows lines from a text file as system notifications.",
+      "asset": "^ps5_notify\\.elf$"
+    },
+    {
+      "source": "https://github.com/erickdavestech/ps5-dualsense-overlay",
+      "name": "DualSense Overlay",
+      "category": "Customisation",
+      "description": "Shows the controller's buttons on screen."
+    },
+    {
+      "source": "https://github.com/Euphoric-Dev/HomeHider",
+      "name": "HomeHider",
+      "category": "Customisation",
+      "description": "Edits app icons, backgrounds and names, hides apps and makes folders."
+    },
+    {
+      "source": "https://github.com/stupiditytries/kabuki-ps5",
+      "name": "Kabuki",
+      "category": "Customisation",
+      "description": "Control-centre overlay that homebrew can add tiles to."
+    },
+    {
+      "source": "https://github.com/ZiZc3/LiveShell",
+      "name": "LiveShell",
+      "category": "Customisation",
+      "description": "Animated backgrounds for the home screen.",
+      "asset": "^liveshell\\.elf$"
+    },
+    {
+      "source": "https://github.com/0xZ3n0x/orangehud",
+      "name": "OrangeHUD",
+      "category": "Customisation",
+      "description": "MangoHud-style performance overlay."
+    },
+    {
+      "source": "https://github.com/X1NONs/PrefBar",
+      "name": "PrefBar",
+      "category": "Customisation",
+      "description": "In-game performance overlay."
+    },
+    {
+      "source": "https://github.com/Blaze414/ps5-theme",
+      "name": "PS5 Theme",
+      "category": "Customisation",
+      "description": "Custom home screen themes: backgrounds, icons, sounds, fonts and music.",
+      "asset": "^ps5-theme\\.elf$"
+    },
+    {
+      "source": "https://github.com/freefelt/StoreTileHider-PS5",
+      "name": "Store Tile Hider",
+      "category": "Customisation",
+      "description": "Hides the PlayStation Store and All Apps tiles from the home screen."
+    },
+    {
+      "source": "https://github.com/owendswang/ps5-syslang",
+      "name": "System Language (English US)",
+      "category": "Customisation",
+      "description": "Switches the system language; the repository has a payload for every language.",
+      "asset": "^syslang-en-US"
+    },
+    {
+      "source": "https://github.com/xvvulcanvx/PS5-TabShifter",
+      "name": "TabShifter",
+      "category": "Customisation",
+      "description": "Moves apps between the Games and Media tabs and hides PSN tiles you don't use."
+    },
+    {
+      "source": "https://github.com/smoxa/ps5-new-overlay",
+      "name": "Telemetry Overlay",
+      "category": "Customisation",
+      "description": "In-game hardware overlay with 12 live readings and a web settings page.",
+      "asset": "^ps5-overlay"
+    },
+    {
+      "source": "https://github.com/hgr9519/ps5-wallpaper-modd",
+      "name": "Wallpaper Mod",
+      "category": "Customisation",
+      "description": "Changes system wallpapers (JPG, PNG, DDS) with backup and restore."
+    },
+    {
+      "source": "https://github.com/ghost1372/WelcomeHubActivator",
+      "name": "Welcome Hub Activator",
+      "category": "Customisation",
+      "description": "Turns on the Welcome Hub."
+    },
+    {
+      "source": "https://github.com/StonedModder/ps-game-state-lib",
+      "name": "Game State Lib",
+      "category": "Developer Tools",
+      "description": "Detects which game is running and its state; also a C library."
+    },
+    {
+      "source": "https://github.com/ps5-payload-dev/gdbsrv",
+      "name": "gdbsrv",
+      "category": "Developer Tools",
+      "description": "GDB server for debugging processes.",
+      "asset": "ps5"
+    },
+    {
+      "source": "https://github.com/ps5-payload-dev/klogsrv",
+      "name": "klogsrv",
+      "category": "Developer Tools",
+      "description": "Streams the kernel log over the network on port 3232.",
+      "asset": "ps5"
+    },
+    {
+      "source": "https://github.com/seregonwar/MemDBG",
+      "name": "MemDBG",
+      "category": "Developer Tools",
+      "description": "Memory debugging and inspection suite.",
+      "asset": "ps5"
+    },
+    {
+      "source": "https://github.com/griches/PS5_DevTools",
+      "name": "PS5 DevTools",
+      "category": "Developer Tools",
+      "description": "Records homebrew crashes with backtraces and graphs memory use, with a dashboard."
+    },
+    {
+      "source": "https://github.com/Pharaoh2k/ps5debug-NG",
+      "name": "ps5debug-NG",
+      "category": "Developer Tools",
+      "description": "Debugger server for memory editing and debugging tools on a PC."
+    },
+    {
+      "source": "https://github.com/Xtacy856X/ps5info",
+      "name": "ps5info",
+      "category": "Developer Tools",
+      "description": "Reports firmware, hardware, memory and process information."
+    },
+    {
+      "source": "https://github.com/MisterTemaki/fbneo-ps5",
+      "name": "FinalBurn Neo",
+      "category": "Emulators & Linux",
+      "description": "Arcade emulator (FinalBurn Neo)."
+    },
+    {
+      "source": "https://github.com/abrocoma/PS5-Linux-Flasher",
+      "name": "Linux Flasher",
+      "category": "Emulators & Linux",
+      "description": "Writes a Linux image to a USB drive from the PS5 itself."
+    },
+    {
+      "source": "https://github.com/Wigglez-sudo/12.xx-linux-loader",
+      "name": "Linux Loader 12.xx",
+      "category": "Emulators & Linux",
+      "description": "Linux loader for firmware 12.00 to 12.70 (Phat and Slim)."
+    },
+    {
+      "source": "https://github.com/shcheglovnd/ps5-m2unmount",
+      "name": "M.2 Unmount",
+      "category": "Emulators & Linux",
+      "description": "Keeps the M.2 drive unmounted so Linux on it needs no repair after use."
+    },
+    {
+      "source": "https://github.com/ps5-linux/ps5-linux-loader",
+      "name": "PS5 Linux Loader",
+      "category": "Emulators & Linux",
+      "description": "Boots Linux on the PS5 using hypervisor exploits."
+    },
+    {
+      "source": "https://github.com/aarvsn/PS5Droid",
+      "name": "PS5Droid",
+      "category": "Emulators & Linux",
+      "description": "Runs Android games on the console."
+    },
+    {
+      "source": "https://github.com/BrinooTk/PS5X360",
+      "name": "PS5X360",
+      "category": "Emulators & Linux",
+      "description": "Experimental Xbox 360 emulator (Xenia Canary) with DualSense input; this is its helper payload."
+    },
+    {
+      "source": "https://github.com/zx0CF1/RetroPapaPS5-Beta",
+      "name": "RetroPapa",
+      "category": "Emulators & Linux",
+      "description": "Retro game front-end and emulator launcher."
+    },
+    {
+      "source": "https://github.com/ZiZc3/Ruffle-Flash-PS5",
+      "name": "Ruffle Flash",
+      "category": "Emulators & Linux",
+      "description": "Flash player emulator (Ruffle)."
+    },
+    {
+      "source": "https://github.com/MisterTemaki/snes9xPS5",
+      "name": "Snes9x",
+      "category": "Emulators & Linux",
+      "description": "Super Nintendo emulator (Snes9x 1.63)."
+    },
+    {
+      "source": "https://github.com/owendswang/ps5-aria2",
+      "name": "aria2",
+      "category": "Files & Transfers",
+      "description": "The aria2 download utility (HTTP, FTP, BitTorrent) running on the console."
+    },
+    {
+      "source": "https://github.com/TheRadziu/PS5-BDclone",
+      "name": "BDclone",
+      "category": "Files & Transfers",
+      "description": "Backs up your Blu-ray movies."
+    },
+    {
+      "source": "https://github.com/ItsBlurf/BFpilot",
+      "name": "BFpilot",
+      "category": "Files & Transfers",
+      "description": "Light file manager in the browser."
+    },
+    {
+      "source": "https://github.com/MaxMilu/ps5-direct-package-installer",
+      "name": "Direct Package Installer",
+      "category": "Files & Transfers",
+      "description": "Installs PS4 PKG files sent from a PC; the installer from etaHEN as its own payload.",
+      "asset": "^singleDPI_v[\\d.]+\\.elf$"
+    },
+    {
+      "source": "https://github.com/Techsociology/ps5_download_manager",
+      "name": "Download Manager",
+      "category": "Files & Transfers",
+      "description": "Download manager in the browser with queues, resume, multiple connections and a link grabber."
+    },
+    {
+      "source": "https://github.com/realLesiedd/FileDen",
+      "name": "FileDen",
+      "category": "Files & Transfers",
+      "description": "File manager with copy, move, ZIP/7z/RAR, game icons and a web UI; system files are protected."
+    },
+    {
+      "source": "https://github.com/ps5-payload-dev/ftpsrv",
+      "name": "ftpsrv",
+      "category": "Files & Transfers",
+      "description": "FTP server on port 2121 for copying files to and from the console.",
+      "asset": "^ftpsrv-ps5\\.elf$"
+    },
+    {
+      "source": "https://github.com/RuiNelson/ftpsrv-streamextract",
+      "name": "ftpsrv StreamExtract",
+      "category": "Files & Transfers",
+      "description": "ftpsrv with archives unpacked as they're uploaded."
+    },
+    {
+      "source": "https://github.com/lchmagKekse/PS5-NZB-Downloader",
+      "name": "NZB Downloader",
+      "category": "Files & Transfers",
+      "description": "Turns the console into a Usenet (NZB) downloader."
+    },
+    {
+      "source": "https://github.com/AldySan/ps5-package-receiver-elf",
+      "name": "Package Receiver",
+      "category": "Files & Transfers",
+      "description": "Installs PKG files and receives file copies over your home network.",
+      "asset": "^pkg-receiver\\.elf$"
+    },
+    {
+      "source": "https://github.com/itsPLK/ps5-pkg-manager",
+      "name": "PKG Manager",
+      "category": "Files & Transfers",
+      "description": "Browses and installs packages from internal storage, USB drives, discs and SMB shares."
+    },
+    {
+      "source": "https://github.com/Loopayeh/pkg-sender",
+      "name": "PKG Sender",
+      "category": "Files & Transfers",
+      "description": "Installs PS4/PS5 packages over the network: pick games on a PC, it finds the console and queues them."
+    },
+    {
+      "source": "https://github.com/astkxfour/pkgSnag",
+      "name": "pkgSnag",
+      "category": "Files & Transfers",
+      "description": "Downloads files from the internet straight onto the PS5, with a queue, pause/resume and retries. Handles captcha sites through the console's browser, plus Gofile and 1fichier. Web UI on port 8892."
+    },
+    {
+      "source": "https://github.com/juma-sayeh/PS5-File-Explorer",
+      "name": "PS5 File Explorer",
+      "category": "Files & Transfers",
+      "description": "File explorer in the browser.",
+      "asset": "^file-explorer\\.elf$"
+    },
+    {
+      "source": "https://github.com/manos555555/PS5-Suite",
+      "name": "PS5 Suite",
+      "category": "Files & Transfers",
+      "description": "All-in-one manager with fast parallel transfers, game mounting, saves, system monitor, PKG installs and fan tools, with desktop and Android apps."
+    },
+    {
+      "source": "https://github.com/Marice/ps5-smbd",
+      "name": "ps5-smbd",
+      "category": "Files & Transfers",
+      "description": "Shares the console's /data and /mnt as Windows (SMB) network shares."
+    },
+    {
+      "source": "https://github.com/kursadrrr/ps5dl",
+      "name": "ps5dl",
+      "category": "Files & Transfers",
+      "description": "Multi-connection HTTP/HTTPS downloader with a built-in PKG installer."
+    },
+    {
+      "source": "https://github.com/phantomptr/ps5upload",
+      "name": "ps5upload",
+      "category": "Files & Transfers",
+      "description": "Sends games, apps and homebrew to the console and manages it from a computer, phone or browser."
+    },
+    {
+      "source": "https://github.com/zhengyuechushi/quark-dl-native",
+      "name": "Quark Downloader",
+      "category": "Files & Transfers",
+      "description": "Logs in to Quark cloud drive by QR code and downloads files in bulk (Chinese UI)."
+    },
+    {
+      "source": "https://github.com/s0liton/RommPS",
+      "name": "RommPS",
+      "category": "Files & Transfers",
+      "description": "Client for a RomM server: download games and sync saves both ways, with profiles for each emulator.",
+      "asset": "^romm-sync\\.elf$"
+    },
+    {
+      "source": "https://github.com/freefelt/Transmission-PS5",
+      "name": "Transmission",
+      "category": "Files & Transfers",
+      "description": "The Transmission BitTorrent client."
+    },
+    {
+      "source": "https://github.com/bizkut/unrar-ps5",
+      "name": "UnRAR",
+      "category": "Files & Transfers",
+      "description": "Extracts RAR archives on the console."
+    },
+    {
+      "source": "https://github.com/owendswang/ps5-web-file-manager",
+      "name": "Web File Manager",
+      "category": "Files & Transfers",
+      "description": "File manager with a web UI: browse, copy, move, upload and unpack.",
+      "asset": "^web-file-mgr"
+    },
+    {
+      "source": "https://github.com/owendswang/wfm-7zip-helper",
+      "name": "WFM 7-Zip Helper",
+      "category": "Files & Transfers",
+      "description": "7-Zip extraction helper for Web File Manager."
+    },
+    {
+      "source": "https://github.com/seregonwar/zftpd",
+      "name": "zftpd",
+      "category": "Files & Transfers",
+      "description": "Fast zero-copy FTP (and optional HTTP) server.",
+      "asset": "^zftpd-ps5-v[\\d.]+\\.elf$"
+    },
+    {
+      "source": "https://github.com/Yahballon/PS5_ZIP_WATCHER_SOURCE",
+      "name": "ZIP Watcher",
+      "category": "Files & Transfers",
+      "description": "Watches a USB folder for ZIP archives and installs homebrew updates from them."
+    },
+    {
+      "source": "https://theghostonline.dev/theghostonline/007-first-light-ps5",
+      "name": "007 First Light Online",
+      "category": "Game Tools",
+      "description": "Runs the online backend for 007 First Light inside the payload, so its online features work without a PC."
+    },
+    {
+      "source": "https://github.com/tsuramatsu1/apr-emu-updater",
+      "name": "APR Emu Updater",
+      "category": "Game Tools",
+      "description": "Keeps APR Emu up to date in the titles that use it, from a web page on the console."
+    },
+    {
+      "source": "https://github.com/BestPig/BackPork",
+      "name": "BackPork",
+      "category": "Game Tools",
+      "description": "Mounts a game's own fakelib folder over its system libraries when it launches, so sideloaded libraries work."
+    },
+    {
+      "source": "https://github.com/XXD3V3L0P3RXX/BlackwireSMB",
+      "name": "Blackwire",
+      "category": "Game Tools",
+      "description": "Runs games stored on a PC network share (SMB), keeping only the startup files on the console."
+    },
+    {
+      "source": "https://github.com/notmaj0r/CheatRunner",
+      "name": "CheatRunner",
+      "category": "Game Tools",
+      "description": "Cheats and patches for games, managed from a web page."
+    },
+    {
+      "source": "https://github.com/TiagoVal97/cheatspecter",
+      "name": "CheatSpecter",
+      "category": "Game Tools",
+      "description": "Live memory tool in the browser: find values, make cheats and see how it's done."
+    },
+    {
+      "source": "https://github.com/B4ckd0orl/davinci-core",
+      "name": "DaVinci Core",
+      "category": "Game Tools",
+      "description": "Game library hub: FPKG engine, installs from external discs, and live diagnostics (Spanish UI)."
+    },
+    {
+      "source": "https://github.com/eladharels/ps5-60FPS",
+      "name": "fps60",
+      "category": "Game Tools",
+      "description": "Finds installed PS4 and PS5 games with a known 60 FPS patch and lets you switch it on per game; game files are never changed."
+    },
+    {
+      "source": "https://github.com/leedsy90/game-library-manager-ps5",
+      "name": "Game Library Manager",
+      "category": "Game Tools",
+      "description": "Finds, moves, extracts and fixes games for ShadowMountPlus, from a phone-friendly web page."
+    },
+    {
+      "source": "https://github.com/pristmc-code/ps5-glibren-releases",
+      "name": "Game Library Renamer",
+      "category": "Game Tools",
+      "description": "Renames games in your library. Updates itself."
+    },
+    {
+      "source": "https://theghostonline.dev/theghostonline/ps5-game-updater",
+      "name": "Game Updater",
+      "category": "Game Tools",
+      "description": "Updates installed games to their newest official version on the console, applying a backport when an update needs newer firmware."
+    },
+    {
+      "source": "https://git.etawen.dev/earthonion/garlic-savemgr",
+      "name": "Garlic Save Manager",
+      "category": "Game Tools",
+      "description": "Save manager: back up, restore and move game saves between profiles."
+    },
+    {
+      "source": "https://github.com/thegl0w/gta6-true-1440p",
+      "name": "GTA VI True 1440p",
+      "category": "Game Tools",
+      "description": "Native 2560×1440 rendering for GTA VI."
+    },
+    {
+      "source": "https://github.com/mcboing/k-inj",
+      "name": "k-inj",
+      "category": "Game Tools",
+      "description": "Mounts per-game fake library kits when a game launches, with a web page to build and test them."
+    },
+    {
+      "source": "https://github.com/quer3q/kraken-mount",
+      "name": "Kraken Mount",
+      "category": "Game Tools",
+      "description": "A small, simple game mounter."
+    },
+    {
+      "source": "https://github.com/aydencharles/kylin-core-release",
+      "name": "Kylin Core",
+      "category": "Game Tools",
+      "description": "Cheat loader and live game modifier."
+    },
+    {
+      "source": "https://github.com/Lilpez/LPZ-Framegen",
+      "name": "LPZ Framegen",
+      "category": "Game Tools",
+      "description": "Frame generation that takes one specific title (PPSA38500) from 30 to 60 FPS."
+    },
+    {
+      "source": "https://theghostonline.dev/theghostonline/ps5-lz4-compression",
+      "name": "LZ4 Compression",
+      "category": "Game Tools",
+      "description": "Shrinks games on the console with LZ4 packs and .ffpfsc compression."
+    },
+    {
+      "source": "https://github.com/DeLFuS77/maxpack-ps5",
+      "name": "MaxPack",
+      "category": "Game Tools",
+      "description": "Mounts, installs and plays your games, including .p5z packs played as they are without unpacking."
+    },
+    {
+      "source": "https://github.com/gasb07/NeoEnabler",
+      "name": "NeoEnabler",
+      "category": "Game Tools",
+      "description": "Lets PS4 games without PS4 Pro support take PS Patch System patches that unlock higher resolutions."
+    },
+    {
+      "source": "https://github.com/zerodayofficial/NoUpdate",
+      "name": "NoUpdate",
+      "category": "Game Tools",
+      "description": "Removes the \"Update Required\" block that stops installed games from launching, for your whole library at once."
+    },
+    {
+      "source": "https://github.com/TheCriicom/omega-dashboard",
+      "name": "Omega Dashboard",
+      "category": "Game Tools",
+      "description": "Open-source replacement home screen with a homebrew store, music and radio, phone remote and party chat."
+    },
+    {
+      "source": "https://github.com/marcelorsdd/OpenPSApp",
+      "name": "OpenPSApp",
+      "category": "Game Tools",
+      "description": "Trophy and play-time tracker in the style of the PlayStation App, with a Media-tab tile and a phone view."
+    },
+    {
+      "source": "https://github.com/knutwurst/ps5-patchdl",
+      "name": "PatchDL",
+      "category": "Game Tools",
+      "description": "Finds the newest official update for every installed PS5 and PS4 game, downloads it with resume and installs it. Web UI and a home screen tile."
+    },
+    {
+      "source": "https://github.com/XavyProd-Git/pkg-mutant-shop",
+      "name": "PKG Mutant Shop",
+      "category": "Game Tools",
+      "description": "Homebrew package manager and store front-end, usable from the console, a PC or a phone.",
+      "asset": "^PKG-MUTANT-SHOP\\.elf$"
+    },
+    {
+      "source": "https://github.com/ghost1372/PlayTime",
+      "name": "PlayTime",
+      "category": "Game Tools",
+      "description": "Web page listing every installed game with how long you've played it, and lets you change the time."
+    },
+    {
+      "source": "https://github.com/gowithme-club/ps5-playtime-tracker",
+      "name": "Playtime Tracker",
+      "category": "Game Tools",
+      "description": "Tracks play time and trophies for PS5 and PS4 games and syncs them to a gowithme.club profile, no PSN needed."
+    },
+    {
+      "source": "https://github.com/illusionyy/ps-patch-system",
+      "name": "PS Patch System",
+      "category": "Game Tools",
+      "description": "Patching system for PS4 and PS5 apps: loads patch bundles into games as they start.",
+      "asset": "^patch-bundle-loader-prospero"
+    },
+    {
+      "source": "https://github.com/gasb07/ps4mount",
+      "name": "ps4mount",
+      "category": "Game Tools",
+      "description": "Mounts PS4 PKG games straight from a USB drive, without installing them to internal storage."
+    },
+    {
+      "source": "https://github.com/EchoStretch/ps5-app-dumper",
+      "name": "PS5 App Dumper",
+      "category": "Game Tools",
+      "description": "Dumps an installed game or app to a USB drive, driven from a web page."
+    },
+    {
+      "source": "https://github.com/quer3q/ps5-dump-forge",
+      "name": "PS5 Dump Forge",
+      "category": "Game Tools",
+      "description": "Toolkit for working with game dumps, which also runs on the PS5 itself."
+    },
+    {
+      "source": "https://github.com/juma-sayeh/PS5-Game-Compressor",
+      "name": "PS5 Game Compressor",
+      "category": "Game Tools",
+      "description": "Compresses, unpacks, checks and repairs games mounted with ShadowMountPlus, on the console."
+    },
+    {
+      "source": "https://github.com/heydemoura/ps5-memcard",
+      "name": "PS5 Memcard",
+      "category": "Game Tools",
+      "description": "Mirrors every save to a USB drive and imports them into any profile from a web page."
+    },
+    {
+      "source": "https://github.com/heni0xyz/PS5Save",
+      "name": "PS5Save",
+      "category": "Game Tools",
+      "description": "Backs up game saves to a USB drive."
+    },
+    {
+      "source": "https://github.com/bc160201983/ps5-cloud-save",
+      "name": "PSCloud",
+      "category": "Game Tools",
+      "description": "Backs up, shares and syncs game saves from any browser."
+    },
+    {
+      "source": "https://github.com/armanate/rdr2-60fps-runtime-patcher",
+      "name": "RDR2 60 FPS",
+      "category": "Game Tools",
+      "description": "Unlocks 60 FPS in Red Dead Redemption 2 (PS4 version 1.32)."
+    },
+    {
+      "source": "https://github.com/elripalda/RecompStore",
+      "name": "RecompStore",
+      "category": "Game Tools",
+      "description": "Free homebrew app store that installs and updates recompiled game ports, emulators and apps (bring your own disc)."
+    },
+    {
+      "source": "https://github.com/drakmor/ShadowMountPlus",
+      "name": "ShadowMountPlus",
+      "category": "Game Tools",
+      "description": "Runs in the background and mounts your game backups automatically from internal or external storage (UFS, exFAT, PFS and compressed containers)."
+    },
+    {
+      "source": "https://github.com/KarnerF/SMPlusGui",
+      "name": "SMPlusGui",
+      "category": "Game Tools",
+      "description": "Web page for changing ShadowMountPlus's settings."
+    },
+    {
+      "source": "https://github.com/heydemoura/ps5-trophy-share",
+      "name": "Trophy Share",
+      "category": "Game Tools",
+      "description": "Puts your trophies on a public web page.",
+      "asset": "^ps5-trophy-share\\.elf$"
+    },
+    {
+      "source": "https://github.com/neokuze/ps5_update_blocker",
+      "name": "Update Blocker",
+      "category": "Game Tools",
+      "description": "The update blocker from etaHEN as a standalone payload, for use without etaHEN."
+    },
+    {
+      "source": "https://github.com/voidgrain/vice-suite",
+      "name": "Vice Suite (GTA VI)",
+      "category": "Game Tools",
+      "description": "Story-mode mod menu for GTA VI with vehicles, world tools and visual fixes.",
+      "asset": "^vice_suite\\.elf$"
+    },
+    {
+      "source": "https://github.com/HSgod/ps5-fpsunlocker-gta6",
+      "name": "ViceTuner (GTA VI)",
+      "category": "Game Tools",
+      "description": "Frame rate unlock, frame generation and extra options for GTA VI."
+    },
+    {
+      "source": "https://github.com/sunnyqeen/autokstuff",
+      "name": "AutoKstuff",
+      "category": "Jailbreak & HEN",
+      "description": "Pauses kstuff automatically while homebrew games run, and turns it back on afterwards."
+    },
+    {
+      "source": "https://github.com/etaHEN/etaHEN",
+      "name": "etaHEN",
+      "category": "Jailbreak & HEN",
+      "description": "All-in-one homebrew enabler: jailbreak, kstuff, a toolbox in the console's settings, plugin support, FTP and debug features in one payload."
+    },
+    {
+      "source": "https://github.com/GronedWaffel/etahen-11.00-13.60",
+      "name": "etaHEN 11.00–13.60",
+      "category": "Jailbreak & HEN",
+      "description": "Unofficial port of etaHEN 2.5B for firmware 11.00 to 13.60, with the Toolbox, plugins and FPS options."
+    },
+    {
+      "source": "https://github.com/EchoStretch/kstuff-lite",
+      "name": "kstuff-lite",
+      "category": "Jailbreak & HEN",
+      "description": "Kernel patches that let the PS5 run fake-signed (homebrew) apps and games. The lightweight kstuff most setups load right after the jailbreak."
+    },
+    {
+      "source": "https://github.com/drakmor/kstuff-lite",
+      "name": "kstuff-lite (drakmor)",
+      "category": "Jailbreak & HEN",
+      "description": "drakmor's branch of kstuff-lite, often carrying test builds and firmware fixes before they reach the main version."
+    },
+    {
+      "source": "https://github.com/EchoStretch/kstuff-ng",
+      "name": "kstuff-ng",
+      "category": "Jailbreak & HEN",
+      "description": "Next-generation kstuff: kernel patches for running homebrew and backups, with newer firmware support and fixes."
+    },
+    {
+      "source": "https://github.com/itsPLK/PS5-Lapy-JB-Daemon",
+      "name": "Lapy JB Daemon",
+      "category": "Jailbreak & HEN",
+      "description": "Jailbreak-on-demand daemon that answers homebrew the way etaHEN does, so apps that need it work without etaHEN. Firmware 3.00–12.00."
+    },
+    {
+      "source": "https://github.com/aydencharles/onionHEN",
+      "name": "OnionHEN",
+      "category": "Jailbreak & HEN",
+      "description": "A homebrew enabler for jailbroken PS5s, an alternative to etaHEN."
+    },
+    {
+      "source": "https://github.com/RastaFairy/PS5-Permission-Broker",
+      "name": "Permission Broker",
+      "category": "Jailbreak & HEN",
+      "description": "Resident payload that grants elevated rights to plugins written for etaHEN/OnionHEN, from one central place."
+    },
+    {
+      "source": "https://github.com/Michele-M-Media/PIZZA-HEN",
+      "name": "PIZZA HEN",
+      "category": "Jailbreak & HEN",
+      "description": "Experimental all-in-one homebrew environment with its own Toolbox."
+    },
+    {
+      "source": "https://github.com/MiyukyShiro/AutoInject",
+      "name": "AutoInject",
+      "category": "Loaders & Managers",
+      "description": "Loads your payloads and open-source mod menus into each game as it starts, with a boot manager. Web UI in English and German."
+    },
+    {
+      "source": "https://github.com/StonedModder/ChronicInjector",
+      "name": "ChronicInjector",
+      "category": "Loaders & Managers",
+      "description": "Loads a .sprx plugin into a game that's running."
+    },
+    {
+      "source": "https://github.com/StonedModder/ChronicLoader-PS5-Payload",
+      "name": "ChronicLoader",
+      "category": "Loaders & Managers",
+      "description": "Keeps your payloads updated and manages the autoload.txt list on the console."
+    },
+    {
+      "source": "https://github.com/X-F1REBALL-X/elf-launcher",
+      "name": "ELF Launcher",
+      "category": "Loaders & Managers",
+      "description": "Starts ELF payloads from a home screen tile or the browser."
+    },
+    {
+      "source": "https://github.com/ps5-payload-dev/elfldr",
+      "name": "elfldr",
+      "category": "Loaders & Managers",
+      "description": "The ELF loader most PS5 payloads are sent to: listens on port 9021 and starts any payload it receives."
+    },
+    {
+      "source": "https://github.com/astkxfour/magpie",
+      "name": "Magpie",
+      "category": "Loaders & Managers",
+      "description": "Payload manager: watches GitHub releases and download links, keeps your payloads up to date, loads them at boot from ordered autoload lists, and shows what's running. Web UI on port 8890.",
+      "asset": "^magpie\\.elf$"
+    },
+    {
+      "source": "https://github.com/notmaj0r/ProsperoMgr",
+      "name": "ProsperoMgr",
+      "category": "Loaders & Managers",
+      "description": "All-in-one manager for the console: payloads, games, files and system tools in one web UI."
+    },
+    {
+      "source": "https://github.com/JunLeB/PS5Console",
+      "name": "PS5 Console",
+      "category": "Loaders & Managers",
+      "description": "One control centre for game mounting, saves, USB controllers, FTP, fan control and ELF management (Chinese UI)."
+    },
+    {
+      "source": "https://github.com/itsPLK/ps5-payload-manager",
+      "name": "PS5 Payload Manager",
+      "category": "Loaders & Managers",
+      "description": "Web dashboard for importing payloads, starting them and loading a list automatically at startup."
+    },
+    {
+      "source": "https://github.com/gangouskhan/ps5-restart-dashboard",
+      "name": "Restart Dashboard",
+      "category": "Loaders & Managers",
+      "description": "A small recovery dashboard to restart a stuck PS5 Payload Manager remotely."
+    },
+    {
+      "source": "https://github.com/VoxDon3/vox-launcher",
+      "name": "VoX Launcher",
+      "category": "Loaders & Managers",
+      "description": "Payload launcher with a web UI."
+    },
+    {
+      "source": "https://github.com/itsPLK/ps5-webkit-autoloader",
+      "name": "WebKit Autoloader",
+      "category": "Loaders & Managers",
+      "description": "Jailbreaks the console from its web browser and loads the payloads listed in autoload.txt, automatically, from a home screen icon."
+    },
+    {
+      "source": "https://github.com/ItsBlurf/BFplayer",
+      "name": "BFplayer",
+      "category": "Media & Apps",
+      "description": "Video player and media library with subtitles, multiple audio tracks and picture settings."
+    },
+    {
+      "source": "https://github.com/ramalhoboss/BrowserPS5",
+      "name": "BrowserPS5",
+      "category": "Media & Apps",
+      "description": "A full, current web browser (WebKit with JavaScript JIT), driven with the DualSense.",
+      "asset": "^BrowserPS5\\.elf$"
+    },
+    {
+      "source": "https://theghostonline.dev/theghostonline/nuvio-ps5",
+      "name": "Nuvio",
+      "category": "Media & Apps",
+      "description": "Nuvio as a PS5 app, with a 4K HDR player that uses the console's video hardware."
+    },
+    {
+      "source": "https://github.com/MounirHero/PS-Play",
+      "name": "PS Play",
+      "category": "Media & Apps",
+      "description": "Media hub: DLNA receiver and browser, a Stremio client, IPTV/live TV and USB playback."
+    },
+    {
+      "source": "https://github.com/sagacity/schatkamer",
+      "name": "Schatkamer",
+      "category": "Media & Apps",
+      "description": "Browse and play videos from the Beeld en Geluid Schatkamer archive."
+    },
+    {
+      "source": "https://github.com/bps2414/visor-ps5",
+      "name": "Visor",
+      "category": "Media & Apps",
+      "description": "Mirrors a Meta Quest 2 headset to the TV over Wi-Fi, with no PC in between."
+    },
+    {
+      "source": "https://github.com/ZiZc3/VLC",
+      "name": "VLC",
+      "category": "Media & Apps",
+      "description": "The VLC media player."
+    },
+    {
+      "source": "https://github.com/ramalhoboss/XPS5",
+      "name": "XPS5",
+      "category": "Media & Apps",
+      "description": "X (Twitter) as an app: timelines, posting captures and notifications over your game.",
+      "asset": "^XPS5\\.elf$"
+    },
+    {
+      "source": "https://github.com/MasterShivnath007/ytps5-sponsorblock",
+      "name": "YouTube SponsorBlock",
+      "category": "Media & Apps",
+      "description": "Ad blocking and SponsorBlock for the official YouTube app."
+    },
+    {
+      "source": "https://github.com/Forte500/ps5-youtube-update-blocker",
+      "name": "YouTube Update Blocker",
+      "category": "Media & Apps",
+      "description": "Blocks YouTube app updates by patching the app database (US/EU/JP)."
+    },
+    {
+      "source": "https://github.com/Epinorr/y2jb-update-blocker",
+      "name": "YouTube Update Blocker (Y2JB)",
+      "category": "Media & Apps",
+      "description": "Blocks YouTube app updates so the Y2JB jailbreak keeps working."
+    },
+    {
+      "source": "https://github.com/rodri0x/ps5-airplay",
+      "name": "AirPlay Receiver",
+      "category": "Network & Remote",
+      "description": "Mirror an iPhone, iPad or Mac screen to the TV through the console, with sound."
+    },
+    {
+      "source": "https://github.com/barisyild/airpsx",
+      "name": "AirPSX",
+      "category": "Network & Remote",
+      "description": "AirDroid-style web desktop for managing the console: files, apps and system."
+    },
+    {
+      "source": "https://github.com/ItsJokerZz/BetterLAN-Client",
+      "name": "BetterLAN",
+      "category": "Network & Remote",
+      "description": "System Link (LAN play) over the internet.",
+      "asset": "ps5"
+    },
+    {
+      "source": "https://github.com/azurejelly/ps5-discord-rpc",
+      "name": "Discord RPC",
+      "category": "Network & Remote",
+      "description": "Shows what you're playing on your Discord profile."
+    },
+    {
+      "source": "https://github.com/percdotdev/ps5-discord-rpc",
+      "name": "Discord RPC (standalone)",
+      "category": "Network & Remote",
+      "description": "Standalone payload that shows the running game on your Discord profile."
+    },
+    {
+      "source": "https://github.com/Phynix88/ps5-hass-payload",
+      "name": "Home Assistant",
+      "category": "Network & Remote",
+      "description": "Connects the console to Home Assistant: state, apps, launching, play time, notifications and power control."
+    },
+    {
+      "source": "https://github.com/Marice/ps5-homeassistant",
+      "name": "Home Assistant (MQTT)",
+      "category": "Network & Remote",
+      "description": "Makes the console a Home Assistant device over MQTT: temperatures, power, FPS, the game, and notifications on the TV."
+    },
+    {
+      "source": "https://github.com/marioRelajao/ps5-hue-ambient",
+      "name": "Hue Ambient",
+      "category": "Network & Remote",
+      "description": "Philips Hue ambient lighting from the console's screen, no PC or sync box."
+    },
+    {
+      "source": "https://github.com/drakmor/nanoDNS",
+      "name": "nanoDNS",
+      "category": "Network & Remote",
+      "description": "Small DNS proxy on the console, for blocking update and telemetry servers.",
+      "asset": "^nanodns\\.elf$"
+    },
+    {
+      "source": "https://github.com/niakw/nanoDNS-Encore",
+      "name": "nanoDNS Encore",
+      "category": "Network & Remote",
+      "description": "Hardened nanoDNS alternative for 13.60 with a large built-in rule set and DNS failover.",
+      "asset": "^nanodns\\.elf$"
+    },
+    {
+      "source": "https://github.com/saawant12/orbit-play-ps5",
+      "name": "Orbit Play",
+      "category": "Network & Remote",
+      "description": "Remote Play on Mac, Windows and Linux without signing in to PSN, at home or away."
+    },
+    {
+      "source": "https://github.com/ramalhoboss/PlayBridge",
+      "name": "PlayBridge",
+      "category": "Network & Remote",
+      "description": "Streams your PS5 games, video and audio to a Windows PC at up to 4K."
+    },
+    {
+      "source": "https://github.com/Marice/ps5-exporter",
+      "name": "PS5 Exporter",
+      "category": "Network & Remote",
+      "description": "Prometheus metrics: temperatures, uptime, storage and ShadowMountPlus state."
+    },
+    {
+      "source": "https://github.com/heydemoura/ps5-web-stream",
+      "name": "PS5 Web Stream",
+      "category": "Network & Remote",
+      "description": "Encodes the HDMI picture and sound with the hardware encoder and streams it over RTMP, with a web preview."
+    },
+    {
+      "source": "https://github.com/earthonion/remoteplay_unlock",
+      "name": "Remote Play Unlock",
+      "category": "Network & Remote",
+      "description": "Lets Remote Play stream games and scenes that normally block it.",
+      "asset": "^remoteplay_unlock\\.elf$"
+    },
+    {
+      "source": "https://github.com/ps5-payload-dev/shsrv",
+      "name": "shsrv",
+      "category": "Network & Remote",
+      "description": "Telnet-style shell server on port 2323."
+    },
+    {
+      "source": "https://github.com/holdmysocks/ps5-tailscale",
+      "name": "Tailscale",
+      "category": "Network & Remote",
+      "description": "Puts the console on your Tailscale network, for Remote Play and streaming from anywhere."
+    },
+    {
+      "source": "https://github.com/ps5-payload-dev/websrv",
+      "name": "websrv",
+      "category": "Network & Remote",
+      "description": "Web server on port 8080 that serves the console's files and hosts homebrew web apps."
+    },
+    {
+      "source": "https://github.com/jinxcase000/zsshd",
+      "name": "zsshd",
+      "category": "Network & Remote",
+      "description": "Small SSH server with a root shell, built-in commands and scripting."
+    },
+    {
+      "source": "https://github.com/Storm21CH/PS5-BackupDB",
+      "name": "Backup DB",
+      "category": "System & Maintenance",
+      "description": "Copies the system database files to USB."
+    },
+    {
+      "source": "https://github.com/Storm21CH/PS5-BackupDbUser",
+      "name": "Backup DB + User",
+      "category": "System & Maintenance",
+      "description": "Copies the system database and user files to USB."
+    },
+    {
+      "source": "https://github.com/MiladRTX/Breeze",
+      "name": "Breeze",
+      "category": "System & Maintenance",
+      "description": "Custom fan curve with a web panel and home screen app, live temperatures and history."
+    },
+    {
+      "source": "https://github.com/Storm21CH/PS5_Browser_appCache_remove",
+      "name": "Browser appCache Remove",
+      "category": "System & Maintenance",
+      "description": "Removes the browser and User Guide app cache for all users."
+    },
+    {
+      "source": "https://github.com/Techsociology/ps5_appcache_remove",
+      "name": "Browser Cache Remove",
+      "category": "System & Maintenance",
+      "description": "Clears the web browser's cache, cookies and storage for every user."
+    },
+    {
+      "source": "https://github.com/strongt1me/ps5-cooling-system-center-pro",
+      "name": "Cooling System Center",
+      "category": "System & Maintenance",
+      "description": "Fan control and temperature monitoring with a browser app and a full-screen app."
+    },
+    {
+      "source": "https://github.com/kerrdec97/ps5-date-time-sync",
+      "name": "Date & Time Sync",
+      "category": "System & Maintenance",
+      "description": "Sets the system date and time from internet time servers."
+    },
+    {
+      "source": "https://github.com/Gl0ttis/ps5-disable-hdcp",
+      "name": "Disable HDCP",
+      "category": "System & Maintenance",
+      "description": "Turns HDCP off, for capture cards.",
+      "asset": "^ps5-disable-hdcp\\.elf$"
+    },
+    {
+      "source": "https://github.com/igorwojda/ps5-disk-space-analyzer",
+      "name": "Disk Space Analyzer",
+      "category": "System & Maintenance",
+      "description": "Shows what's using your storage."
+    },
+    {
+      "source": "https://github.com/owendswang/ps5-fan-control",
+      "name": "Fan Control",
+      "category": "System & Maintenance",
+      "description": "Keeps the fan temperature threshold you set."
+    },
+    {
+      "source": "https://git.etawen.dev/earthonion/garlic-worker",
+      "name": "Garlic Worker",
+      "category": "System & Maintenance",
+      "description": "Background helper for the Garlic tools.",
+      "asset": "ps5"
+    },
+    {
+      "source": "https://github.com/disco-trooper/hush",
+      "name": "Hush",
+      "category": "System & Maintenance",
+      "description": "Turns off the continuous gameplay recording."
+    },
+    {
+      "source": "https://github.com/mortyzip/KeepAwake",
+      "name": "KeepAwake",
+      "category": "System & Maintenance",
+      "description": "Stops the console going into rest mode while downloads or tasks run.",
+      "asset": "ps5"
+    },
+    {
+      "source": "https://git.etawen.dev/earthonion/np-fake-signin",
+      "name": "NP Fake Sign-in",
+      "category": "System & Maintenance",
+      "description": "Makes the console appear signed in to PSN, for apps that won't start otherwise.",
+      "asset": "ps5"
+    },
+    {
+      "source": "https://github.com/xXBneutzerNameXx/PS5-Cleanup",
+      "name": "PS5 Cleanup",
+      "category": "System & Maintenance",
+      "description": "Cleans the console up like new, without reinstalling."
+    },
+    {
+      "source": "https://github.com/strongt1me/ps5-medic-ui-tool",
+      "name": "PS5 Medic",
+      "category": "System & Maintenance",
+      "description": "Checks the console, explains problems in plain language, and offers safe repairs."
+    },
+    {
+      "source": "https://github.com/Marice/ps5-signal",
+      "name": "PS5 Signal",
+      "category": "System & Maintenance",
+      "description": "Beep tunes and LED colour patterns for homebrew to use.",
+      "asset": "^ps5-signal\\.elf$"
+    },
+    {
+      "source": "https://github.com/tojala1998/PS5Diag",
+      "name": "PS5Diag",
+      "category": "System & Maintenance",
+      "description": "Read-only hardware diagnostics, live monitoring and a full system report."
+    },
+    {
+      "source": "https://github.com/StonedModder/PS5-SystemStateManager",
+      "name": "System State Manager",
+      "category": "System & Maintenance",
+      "description": "Shutdown, reboot, rest mode and disc eject on demand."
+    },
+    {
+      "source": "https://github.com/StonedModder/TM44",
+      "name": "TM44",
+      "category": "System & Maintenance",
+      "description": "Puts the console into rest mode."
+    }
+  ]
+}
