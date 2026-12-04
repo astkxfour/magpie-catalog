@@ -406,15 +406,15 @@
     {
       "id": "strongt1me-ps5-cooling-system-center-pro",
       "name": "Cooling System Center",
-      "filename": "PS5_Cooling_System_Center_v2.5.1.elf",
-      "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.5.1/PS5_Cooling_System_Center_v2.5.1.elf",
+      "filename": "PS5_Cooling_System_Center_v2.5.3.elf",
+      "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.5.3/PS5_Cooling_System_Center_v2.5.3.elf",
       "source": "https://github.com/strongt1me/ps5-cooling-system-center-pro",
       "author": "strongt1me",
       "description": "Fan control and temperature monitoring with a browser app and a full-screen app.",
-      "version": "v2.5.1",
+      "version": "v2.5.3",
       "category": "System & Maintenance",
-      "checksum": "c2e878f2b636a34381fa75849fade536f87f497cdcf8a97cdb1f0d43bac03508",
-      "last_update": "2026-12-03T22:15:02Z"
+      "checksum": "c361a8a5f618da2d9954ab649dc961d89fdae175806f3f30f770526161e35295",
+      "last_update": "2026-12-04T10:57:24Z"
     },
     {
       "id": "davidalex95-ps5_custom_notifications",
@@ -510,15 +510,15 @@
     {
       "id": "igorwojda-ps5-disk-space-analyzer",
       "name": "Disk Space Analyzer",
-      "filename": "disk-space-analyzer-v1.6.1.elf",
-      "url": "https://github.com/igorwojda/ps5-disk-space-analyzer/releases/download/v1.6.1/disk-space-analyzer-v1.6.1.elf",
+      "filename": "disk-space-analyzer-v1.6.2.elf",
+      "url": "https://github.com/igorwojda/ps5-disk-space-analyzer/releases/download/v1.6.2/disk-space-analyzer-v1.6.2.elf",
       "source": "https://github.com/igorwojda/ps5-disk-space-analyzer",
       "author": "igorwojda",
       "description": "Shows what's using your storage.",
-      "version": "v1.6.1",
+      "version": "v1.6.2",
       "category": "System & Maintenance",
-      "checksum": "08ca66537d11b4141693eb94cd131f5f3b11df11fd22052126ca51e2a6591865",
-      "last_update": "2026-12-03T08:36:49Z"
+      "checksum": "06d94faabf2bebde1b6fd4733ecdb2cdca488717228a92a9b70f09acd6a906fc",
+      "last_update": "2026-12-04T01:44:33Z"
     },
     {
       "id": "techsociology-ps5_download_manager",
@@ -940,7 +940,7 @@
       "id": "coru182-ps5-kbm-bridge",
       "name": "KBM Bridge",
       "filename": "ps5-kbm-bridge-v019.elf",
-      "url": "https://github.com/coru182/PS5-KBM-Bridge/releases/download/v0.19/ps5-kbm-bridge-v019.elf",
+      "url": "https://github.com/coru182/PS5-Control-Hub/releases/download/v0.19/ps5-kbm-bridge-v019.elf",
       "source": "https://github.com/coru182/PS5-KBM-Bridge",
       "author": "coru182",
       "description": "Mouse and keyboard support for games that don't have it.",
@@ -1148,14 +1148,14 @@
       "id": "astkxfour-magpie",
       "name": "Magpie",
       "filename": "magpie.elf",
-      "url": "https://github.com/astkxfour/magpie/releases/download/v1.5.1/magpie.elf",
+      "url": "https://github.com/astkxfour/magpie/releases/download/v1.6.1/magpie.elf",
       "source": "https://github.com/astkxfour/magpie",
       "author": "astkxfour",
       "description": "Payload manager: watches GitHub releases and download links, keeps your payloads up to date, loads them at boot from ordered autoload lists, and shows what's running. Web UI on port 8890.",
-      "version": "v1.5.1",
+      "version": "v1.6.1",
       "category": "Loaders & Managers",
-      "checksum": "841823b708b86b7de1dfabe68b954b30bcef5699db23f6a3c64fcd852ce2afcf",
-      "last_update": "2026-12-03T21:59:43Z"
+      "checksum": "f34a5e45ae6f36f464b60de1e5b5e07b153ffe0e335006586e49122b220d7ae8",
+      "last_update": "2026-12-03T22:50:15Z"
     },
     {
       "id": "delfus77-maxpack-ps5",
@@ -1940,15 +1940,15 @@
     {
       "id": "phantomptr-ps5upload",
       "name": "ps5upload",
-      "filename": "ps5upload-13.0.22.elf",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.0.22/ps5upload-13.0.22.elf",
+      "filename": "ps5upload-13.1.2.elf",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.2/ps5upload-13.1.2.elf",
       "source": "https://github.com/phantomptr/ps5upload",
       "author": "phantomptr",
       "description": "Sends games, apps and homebrew to the console and manages it from a computer, phone or browser.",
-      "version": "v13.0.22",
+      "version": "v13.1.2",
       "category": "Files & Transfers",
-      "checksum": "834b5c2d94eca9d38857a42d5d869de43b77f940e3672df3e2846af3f9642e99",
-      "last_update": "2026-12-03T07:51:01Z"
+      "checksum": "c41363867c04f2e7e0bc269085c4deb5013f086859381b13fa2eee399e3f6fcc",
+      "last_update": "2026-12-04T11:13:19Z"
     },
     {
       "id": "brinootk-ps5x360",
@@ -2181,7 +2181,7 @@
       "description": "Minimal Bluetooth audio with a one-page web UI, for the built-in chip or a USB adapter (Chinese UI).",
       "version": "v0.1.2",
       "category": "Audio & Bluetooth",
-      "checksum": "9b5e002bc37d5f993599c57894f548cd13add26455c7cf5ae497a77539181797",
+      "checksum": "db87575829dd836c7d27a9b3d93b8c207a2b577555ae44331ad1d5a0a18e9f2d",
       "last_update": "2026-12-03T17:01:43Z"
     },
     {
@@ -2369,15 +2369,15 @@
     {
       "id": "hsgod-ps5-fpsunlocker-gta6",
       "name": "ViceTuner (GTA VI)",
-      "filename": "GTAVI.UnlockFPS_v1.32.elf",
-      "url": "https://github.com/HSgod/ps5-fpsunlocker-gta6/releases/download/v1.32/GTAVI.UnlockFPS_v1.32.elf",
+      "filename": "ViceTuner_v2.0.0.elf",
+      "url": "https://github.com/HSgod/ps5-fpsunlocker-gta6/releases/download/v2.0.0/ViceTuner_v2.0.0.elf",
       "source": "https://github.com/HSgod/ps5-fpsunlocker-gta6",
       "author": "HSgod",
       "description": "Frame rate unlock, frame generation and extra options for GTA VI.",
-      "version": "v1.32",
+      "version": "v2.0.0",
       "category": "Game Tools",
-      "checksum": "4bd91739f26f1ac02bd8ca89ff2daccf1131e7b15ef500e7b3c8a62bde320992",
-      "last_update": "2026-12-02T14:10:28Z"
+      "checksum": "a1053262b03730a0854be070f61cda08379a4201955bb2c2e248714b1ccfaba5",
+      "last_update": "2026-12-04T07:44:46Z"
     },
     {
       "id": "bps2414-visor-ps5",
