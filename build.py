@@ -29,10 +29,13 @@ OUTPUT = os.path.join(HERE, "payloads.json")
 # files in a release that are not the payload itself
 SKIP = re.compile(
     r"(ps4|orbis|stop|uninstall|status|check|diag|probe|restore|debug|testonly|"
-    r"[-_]dev\b|[-_]test|core\.elf$|esp32|\.sha256$)",
+    r"[-_]dev\b|[-_]test|core\.elf$|esp32|\.sha256$|[-_]src\b|[-_]source\b)",
     re.I,
 )
 PAYLOAD = re.compile(r"\.(elf|bin)$", re.I)
+# homebrew apps (most emulators) are released as a zip of the app's folder;
+# entries with "zip": true take the zip (or an .elf/.bin if there's no zip)
+APP = re.compile(r"\.zip$", re.I)
 
 
 def get(url):
@@ -56,8 +59,10 @@ def releases(source):
     return get(api), owner, repo
 
 
-def pick_asset(assets, pattern):
+def pick_asset(assets, pattern, zip_ok=False):
     files = [a for a in assets if PAYLOAD.search(a["name"])]
+    if zip_ok:
+        files = [a for a in assets if APP.search(a["name"])] or files
     if pattern:
         rx = re.compile(pattern, re.I)
         files = [a for a in files if rx.search(a["name"])]
@@ -65,7 +70,7 @@ def pick_asset(assets, pattern):
         files = [a for a in files if not SKIP.search(a["name"])] or files
         files.sort(key=lambda a: (
             not a["name"].lower().endswith(".elf"),
-            not re.search(r"ps5|prospero", a["name"], re.I),
+            not re.search(r"ps5|prospero|ppsa", a["name"], re.I),
             len(a["name"]),
         ))
     return files[0] if files else None
@@ -98,7 +103,7 @@ def build_one(src, previous):
     rels = [r for r in rels if not r.get("draft")]
     # a full release first; a pre-release only when there's nothing else
     for r in sorted(rels, key=lambda r: bool(r.get("prerelease"))):
-        a = pick_asset(r.get("assets") or [], src.get("asset"))
+        a = pick_asset(r.get("assets") or [], src.get("asset"), src.get("zip"))
         if not a:
             continue
         digest = a.get("digest") or ""

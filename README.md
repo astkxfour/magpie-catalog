@@ -1,12 +1,12 @@
 # Magpie Catalog
 
-A hand-picked list of **202 PS5 payloads**, each with a description and a category. [Magpie](https://github.com/astkxfour/magpie) shows it on its **Repositories** tab, and any app that reads the PS5 Payload Manager catalogue format can use it too:
+A hand-picked list of **240 PS5 payloads and emulators**, each with a description and a category. [Magpie](https://github.com/astkxfour/magpie) shows it on its **Repositories** tab, and any app that reads the PS5 Payload Manager catalogue format can use it too:
 
 ```
 https://raw.githubusercontent.com/astkxfour/magpie-catalog/main/payloads.json
 ```
 
-Every payload here publishes its `.elf` (or `.bin`) as a release on GitHub, Codeberg or a Gitea/Forgejo server. A GitHub Action looks up each one's newest release **every 6 hours** and updates `payloads.json` with its version, download link, SHA-256 and release date, so the list never needs to be edited just because a payload was updated.
+Every payload here publishes its `.elf` (or `.bin`) as a release on GitHub, Codeberg or a Gitea/Forgejo server. Most emulators are homebrew apps rather than payloads: their entry points to the release's `.zip` of the app, which you install the way the project's page describes. A GitHub Action looks up each one's newest release **every 6 hours** and updates `payloads.json` with its version, download link, SHA-256 and release date, so the list never needs to be edited just because a payload was updated.
 
 ## Categories
 
@@ -20,7 +20,8 @@ Every payload here publishes its `.elf` (or `.bin`) as a release on GitHub, Code
 | **Controllers** | 12 | other controllers, keyboards and mice as a DualSense |
 | **Audio & Bluetooth** | 14 | Bluetooth headphones and speakers, audio streaming and music services |
 | **Media & Apps** | 11 | video players, media servers, browsers and YouTube add-ons |
-| **Emulators & Linux** | 10 | Linux loaders, Android and emulators |
+| **Emulators** | 43 | consoles, arcade and computers: PS1, PS2, PSP, Xbox, Nintendo, Sega, retro and PC game launchers |
+| **Linux & Android** | 5 | Linux loaders and flashers, and Android |
 | **Customisation** | 18 | themes, wallpapers, home screen tweaks, overlays and language |
 | **System & Maintenance** | 20 | fans and temperatures, cleanup, backups, power and diagnostics |
 | **Developer Tools** | 7 | debuggers, logs and system information |
@@ -42,11 +43,12 @@ An entry in `sources.json`:
   "name": "Display name",
   "category": "Game Tools",
   "description": "One or two sentences on what it does.",
-  "asset": "^optional-regex\\.elf$"
+  "asset": "^optional-regex\\.elf$",
+  "zip": true
 }
 ```
 
-`asset` is only needed when a release has several payload files. Without it, `build.py` takes the `.elf` that is clearly the PS5 payload, skipping PS4 builds and files whose names say stop, uninstall, debug, test and so on. Full releases are preferred; a pre-release is used only when there's nothing else.
+`zip` is for homebrew apps released as a `.zip` (most emulators): the entry then points to the zip. `asset` is only needed when a release has several payload files. Without it, `build.py` takes the `.elf` that is clearly the PS5 payload, skipping PS4 builds and files whose names say stop, uninstall, debug, test and so on. Full releases are preferred; a pre-release is used only when there's nothing else.
 
 To try a change locally: `GITHUB_TOKEN=$(gh auth token) python3 build.py`
 
@@ -54,7 +56,7 @@ To try a change locally: `GITHUB_TOKEN=$(gh auth token) python3 build.py`
 
 Open an issue or a pull request with its repository. To be listed, a payload has to:
 
-- run on a jailbroken PS5 and publish its payload file as a release,
+- run on a jailbroken PS5 and publish its payload file (or, for an app, its `.zip`) as a release,
 - be the original project (not a mirror or a re-upload), and still be maintained (not archived).
 
 ## The payloads
@@ -230,18 +232,59 @@ Open an issue or a pull request with its repository. To be listed, a payload has
 - [**YouTube Update Blocker**](https://github.com/Forte500/ps5-youtube-update-blocker) – Blocks YouTube app updates by patching the app database (US/EU/JP).
 - [**YouTube Update Blocker (Y2JB)**](https://github.com/Epinorr/y2jb-update-blocker) – Blocks YouTube app updates so the Y2JB jailbreak keeps working.
 
-### Emulators & Linux
+### Emulators
 
-- [**FinalBurn Neo**](https://github.com/MisterTemaki/fbneo-ps5) – Arcade emulator (FinalBurn Neo).
+- [**Arcade Gallery**](https://github.com/zomavich-netizen/Arcade-PS5) – Arcade emulator with per-game save states and automatic screen orientation. No games or BIOS included.
+- [**Beetle PCE**](https://github.com/MisterTemaki/beetlepcePS5) – PC Engine / TurboGrafx-16, SuperGrafx and PC Engine CD emulator (Beetle PCE).
+- [**Breath of the Wild VR**](https://github.com/Papyszoo/botw-bettervr-ps5) – Plays your own Breath of the Wild dump in PS VR2 with Sense controllers, through BetterVR in Cemu. Experimental.
+- [**Capy Mobile**](https://github.com/khalifa007/CapyMobile) – Java (J2ME) phone games emulator as a native app.
+- [**Crux2**](https://github.com/Press5elect/Crux2) – PlayStation 2 emulator (PCSX2) with a Big Picture library, network shares, USB disc drives and RetroAchievements.
+- [**CycleStation**](https://github.com/JJBurtenshaw/CycleStation-PS5) – Cycle-accurate Super Nintendo / Super Famicom emulator.
+- [**EglantinePS5**](https://github.com/heydemoura/EglantinePS5) – Very experimental Nintendo Switch 2 emulator port.
+- [**fceuxs5**](https://github.com/Richie133/fceuxs5) – NES emulator based on FCEUX.
+- [**FinalBurn Neo**](https://github.com/MisterTemaki/fbneo-ps5) – Arcade emulator (FinalBurn Neo) as a native app.
+- [**ForgeNX**](https://github.com/KernelForgeLabs/ProsperoEden-Switch-UI) – Nintendo Switch emulator based on ProsperoEden, with a redesigned launcher, themes and a game library.
+- [**Furry5ZX**](https://github.com/RedHotBallBag/furry5zx-ps5) – ZX Spectrum emulator with USB keyboard support.
+- [**Genesis Plus GX**](https://github.com/MisterTemaki/genplusgxPS5) – Mega Drive / Genesis, Sega CD, Master System and Game Gear emulator.
+- [**MihawkOS**](https://github.com/mihawk-99/PS5_MihawkOS) – Windows-style homebrew desktop that runs 32- and 64-bit Windows games through its own Wine/Proton stack.
+- [**Mupen64Plus PS5**](https://github.com/TheRealRetro/mupen64plus-ps5) – Nintendo 64 emulator (Mupen64Plus) with dynarec, rumble, a cover shelf and save states.
+- [**OGBox**](https://github.com/Press5elect/OGBox) – Original Xbox emulator.
+- [**PC5**](https://github.com/bornaradusin/PC5) – Launcher for your own PC games through Wine, DXVK and VKD3D-Proton, with covers, DualSense support, up to four players and a web page.
+- [**PICO-8 for PS5**](https://github.com/RafaelNGP/pico8-ps5) – Loader that runs your own copy of PICO-8 (Linux build) as a native app.
+- [**Playden**](https://github.com/leolobato/playden-ps5) – Runs your own Steam games on the PS5: sign in, download Windows games and play each through Wine as its own title.
+- [**Porpoise**](https://github.com/elripalda/Porpoise-Dolphin-Emulator-for-PS5) – GameCube and Wii emulator (Dolphin) with a cover-flow library, box art and memory cards.
+- [**PS5-ECAM**](https://github.com/premohq/PlayTendoh) – Wii U, 3DS, DS and Switch emulation (Cemu, Azahar, melonDS and Eden) behind one launcher.
+- [**PS5SX2**](https://github.com/Swordpdf/PS5SX2) – PlayStation 2 emulator (PCSX2) with Vulkan, up to 6x resolution and settings from your phone. Bring your own BIOS.
+- [**PS5X360**](https://github.com/BrinooTk/PS5X360) – Experimental Xbox 360 emulator (Xenia Canary) with DualSense input; this is its helper payload.
+- [**PS64**](https://github.com/dantaipan/PS64) – Commodore 64 on the PS5: the built-in VICE emulator, or stream and control a C64 Ultimate, with Assembly64 search.
+- [**PSFlyCast**](https://github.com/Press5elect/PSFlycast) – Dreamcast, NAOMI and Atomiswave emulator (Flycast) with a controller-only interface.
+- [**PSGopher**](https://github.com/Press5elect/PSGopher) – Nintendo 64 emulator based on Gopher64.
+- [**PSP5**](https://github.com/tsuramatsu1/psp5) – PSP emulator based on PPSSPP.
+- [**PSSwanStation**](https://github.com/Press5elect/PSSwanStation) – PlayStation 1 emulator (SwanStation) with ES-DE themes, network shares, USB disc drives, CRT shaders and RetroAchievements.
+- [**PSXS5**](https://github.com/SynoPiia/PSXS5) – PlayStation 1 emulator based on PCSX-ReARMed, with a cover-flow shelf, xBR upscaling, RetroAchievements and cheats.
+- [**PX360**](https://github.com/suckerpunchjj/PX360) – Xbox 360 emulator, based on PS5X360 1.2.0.
+- [**RetroArch**](https://github.com/mihawk-99/PS5_RetroArch) – RetroArch with cores for NES, SNES, GBA, Genesis, arcade, PSP, GameCube/Wii and PS2.
+- [**RetroPapa**](https://github.com/zx0CF1/RetroPapaPS5-Beta) – Retro game front-end and emulator launcher.
+- [**Ruffle Flash**](https://github.com/ZiZc3/Ruffle-Flash-PS5) – Flash player emulator (Ruffle).
+- [**Seedee5**](https://github.com/mortaljinx/Seedee5) – Philips CD-i emulator with a cover-wheel library, NAS support and picture filters. Bring your own BIOS.
+- [**Snes9x**](https://github.com/MisterTemaki/snes9xPS5) – Super Nintendo emulator (Snes9x) as a native app.
+- [**Stella**](https://github.com/MisterTemaki/stellaPS5) – Atari 2600 emulator (Stella), plus Atari 5200, 7800 and Lynx.
+- [**SwanStationPS5**](https://github.com/darkxex/SwanStationPS5) – PlayStation 1 emulator using the SwanStation core.
+- [**TrinityX360**](https://github.com/grzegorz2047/TrinityX360) – Xbox 360 emulator (Xenia Canary, from PS5X360) adding phone-as-Kinect, 2x resolution, anti-aliasing and game fixes.
+- [**TrinityXSX**](https://github.com/grzegorz2047/TrinityXSX) – Runtime and library for DRM-free PC/GOG and Xbox Series (GDK) games, with an on-console GOG installer, mouse and keyboard, and a web companion.
+- [**TurboStation**](https://github.com/JJBurtenshaw/TurboStation-PS5) – PC Engine / TurboGrafx-16, CD-ROM² and SuperGrafx emulator.
+- [**XPS360**](https://github.com/ZiZc3/XPS360) – Xbox 360 emulator based on Xenia Edge.
+- [**XPSemu**](https://github.com/ZiZc3/XPSemu) – Original Xbox emulator based on xemu.
+- [**YmirPS5**](https://github.com/Wamphyre/YmirPS5) – Sega Saturn emulator (Ymir) with USB disc drive support, Vulkan, FSR upscaling and frame generation, cheats and save states.
+- [**YmirStation**](https://github.com/JJBurtenshaw/YmirStation-PS5) – Another port of the Ymir Sega Saturn emulator.
+
+### Linux & Android
+
 - [**Linux Flasher**](https://github.com/abrocoma/PS5-Linux-Flasher) – Writes a Linux image to a USB drive from the PS5 itself.
 - [**Linux Loader 12.xx**](https://github.com/Wigglez-sudo/12.xx-linux-loader) – Linux loader for firmware 12.00 to 12.70 (Phat and Slim).
 - [**M.2 Unmount**](https://github.com/shcheglovnd/ps5-m2unmount) – Keeps the M.2 drive unmounted so Linux on it needs no repair after use.
 - [**PS5 Linux Loader**](https://github.com/ps5-linux/ps5-linux-loader) – Boots Linux on the PS5 using hypervisor exploits.
 - [**PS5Droid**](https://github.com/aarvsn/PS5Droid) – Runs Android games on the console.
-- [**PS5X360**](https://github.com/BrinooTk/PS5X360) – Experimental Xbox 360 emulator (Xenia Canary) with DualSense input; this is its helper payload.
-- [**RetroPapa**](https://github.com/zx0CF1/RetroPapaPS5-Beta) – Retro game front-end and emulator launcher.
-- [**Ruffle Flash**](https://github.com/ZiZc3/Ruffle-Flash-PS5) – Flash player emulator (Ruffle).
-- [**Snes9x**](https://github.com/MisterTemaki/snes9xPS5) – Super Nintendo emulator (Snes9x 1.63).
 
 ### Customisation
 

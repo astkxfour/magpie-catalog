@@ -323,64 +323,300 @@
       "description": "Reports firmware, hardware, memory and process information."
     },
     {
+      "source": "https://github.com/zomavich-netizen/Arcade-PS5",
+      "name": "Arcade Gallery",
+      "category": "Emulators",
+      "description": "Arcade emulator with per-game save states and automatic screen orientation. No games or BIOS included.",
+      "zip": true
+    },
+    {
+      "source": "https://github.com/MisterTemaki/beetlepcePS5",
+      "name": "Beetle PCE",
+      "category": "Emulators",
+      "description": "PC Engine / TurboGrafx-16, SuperGrafx and PC Engine CD emulator (Beetle PCE).",
+      "zip": true
+    },
+    {
+      "source": "https://github.com/Papyszoo/botw-bettervr-ps5",
+      "name": "Breath of the Wild VR",
+      "category": "Emulators",
+      "description": "Plays your own Breath of the Wild dump in PS VR2 with Sense controllers, through BetterVR in Cemu. Experimental.",
+      "zip": true
+    },
+    {
+      "source": "https://github.com/khalifa007/CapyMobile",
+      "name": "Capy Mobile",
+      "category": "Emulators",
+      "description": "Java (J2ME) phone games emulator as a native app.",
+      "zip": true
+    },
+    {
+      "source": "https://github.com/Press5elect/Crux2",
+      "name": "Crux2",
+      "category": "Emulators",
+      "description": "PlayStation 2 emulator (PCSX2) with a Big Picture library, network shares, USB disc drives and RetroAchievements.",
+      "zip": true
+    },
+    {
+      "source": "https://github.com/JJBurtenshaw/CycleStation-PS5",
+      "name": "CycleStation",
+      "category": "Emulators",
+      "description": "Cycle-accurate Super Nintendo / Super Famicom emulator.",
+      "zip": true
+    },
+    {
+      "source": "https://github.com/heydemoura/EglantinePS5",
+      "name": "EglantinePS5",
+      "category": "Emulators",
+      "description": "Very experimental Nintendo Switch 2 emulator port.",
+      "zip": true
+    },
+    {
+      "source": "https://github.com/Richie133/fceuxs5",
+      "name": "fceuxs5",
+      "category": "Emulators",
+      "description": "NES emulator based on FCEUX.",
+      "zip": true
+    },
+    {
       "source": "https://github.com/MisterTemaki/fbneo-ps5",
       "name": "FinalBurn Neo",
-      "category": "Emulators & Linux",
-      "description": "Arcade emulator (FinalBurn Neo)."
+      "category": "Emulators",
+      "description": "Arcade emulator (FinalBurn Neo) as a native app."
     },
     {
-      "source": "https://github.com/abrocoma/PS5-Linux-Flasher",
-      "name": "Linux Flasher",
-      "category": "Emulators & Linux",
-      "description": "Writes a Linux image to a USB drive from the PS5 itself."
+      "source": "https://github.com/KernelForgeLabs/ProsperoEden-Switch-UI",
+      "name": "ForgeNX",
+      "category": "Emulators",
+      "description": "Nintendo Switch emulator based on ProsperoEden, with a redesigned launcher, themes and a game library.",
+      "zip": true
     },
     {
-      "source": "https://github.com/Wigglez-sudo/12.xx-linux-loader",
-      "name": "Linux Loader 12.xx",
-      "category": "Emulators & Linux",
-      "description": "Linux loader for firmware 12.00 to 12.70 (Phat and Slim)."
+      "source": "https://github.com/RedHotBallBag/furry5zx-ps5",
+      "name": "Furry5ZX",
+      "category": "Emulators",
+      "description": "ZX Spectrum emulator with USB keyboard support.",
+      "zip": true
     },
     {
-      "source": "https://github.com/shcheglovnd/ps5-m2unmount",
-      "name": "M.2 Unmount",
-      "category": "Emulators & Linux",
-      "description": "Keeps the M.2 drive unmounted so Linux on it needs no repair after use."
+      "source": "https://github.com/MisterTemaki/genplusgxPS5",
+      "name": "Genesis Plus GX",
+      "category": "Emulators",
+      "description": "Mega Drive / Genesis, Sega CD, Master System and Game Gear emulator.",
+      "zip": true
     },
     {
-      "source": "https://github.com/ps5-linux/ps5-linux-loader",
-      "name": "PS5 Linux Loader",
-      "category": "Emulators & Linux",
-      "description": "Boots Linux on the PS5 using hypervisor exploits."
+      "source": "https://github.com/mihawk-99/PS5_MihawkOS",
+      "name": "MihawkOS",
+      "category": "Emulators",
+      "description": "Windows-style homebrew desktop that runs 32- and 64-bit Windows games through its own Wine/Proton stack.",
+      "zip": true
     },
     {
-      "source": "https://github.com/aarvsn/PS5Droid",
-      "name": "PS5Droid",
-      "category": "Emulators & Linux",
-      "description": "Runs Android games on the console."
+      "source": "https://github.com/TheRealRetro/mupen64plus-ps5",
+      "name": "Mupen64Plus PS5",
+      "category": "Emulators",
+      "description": "Nintendo 64 emulator (Mupen64Plus) with dynarec, rumble, a cover shelf and save states.",
+      "zip": true
+    },
+    {
+      "source": "https://github.com/Press5elect/OGBox",
+      "name": "OGBox",
+      "category": "Emulators",
+      "description": "Original Xbox emulator.",
+      "zip": true
+    },
+    {
+      "source": "https://github.com/bornaradusin/PC5",
+      "name": "PC5",
+      "category": "Emulators",
+      "description": "Launcher for your own PC games through Wine, DXVK and VKD3D-Proton, with covers, DualSense support, up to four players and a web page.",
+      "zip": true
+    },
+    {
+      "source": "https://github.com/RafaelNGP/pico8-ps5",
+      "name": "PICO-8 for PS5",
+      "category": "Emulators",
+      "description": "Loader that runs your own copy of PICO-8 (Linux build) as a native app.",
+      "zip": true
+    },
+    {
+      "source": "https://github.com/leolobato/playden-ps5",
+      "name": "Playden",
+      "category": "Emulators",
+      "description": "Runs your own Steam games on the PS5: sign in, download Windows games and play each through Wine as its own title.",
+      "zip": true
+    },
+    {
+      "source": "https://github.com/elripalda/Porpoise-Dolphin-Emulator-for-PS5",
+      "name": "Porpoise",
+      "category": "Emulators",
+      "description": "GameCube and Wii emulator (Dolphin) with a cover-flow library, box art and memory cards.",
+      "zip": true
+    },
+    {
+      "source": "https://github.com/premohq/PlayTendoh",
+      "name": "PS5-ECAM",
+      "category": "Emulators",
+      "description": "Wii U, 3DS, DS and Switch emulation (Cemu, Azahar, melonDS and Eden) behind one launcher.",
+      "zip": true
+    },
+    {
+      "source": "https://github.com/Swordpdf/PS5SX2",
+      "name": "PS5SX2",
+      "category": "Emulators",
+      "description": "PlayStation 2 emulator (PCSX2) with Vulkan, up to 6x resolution and settings from your phone. Bring your own BIOS.",
+      "zip": true
     },
     {
       "source": "https://github.com/BrinooTk/PS5X360",
       "name": "PS5X360",
-      "category": "Emulators & Linux",
+      "category": "Emulators",
       "description": "Experimental Xbox 360 emulator (Xenia Canary) with DualSense input; this is its helper payload."
+    },
+    {
+      "source": "https://github.com/dantaipan/PS64",
+      "name": "PS64",
+      "category": "Emulators",
+      "description": "Commodore 64 on the PS5: the built-in VICE emulator, or stream and control a C64 Ultimate, with Assembly64 search.",
+      "zip": true
+    },
+    {
+      "source": "https://github.com/Press5elect/PSFlycast",
+      "name": "PSFlyCast",
+      "category": "Emulators",
+      "description": "Dreamcast, NAOMI and Atomiswave emulator (Flycast) with a controller-only interface.",
+      "zip": true
+    },
+    {
+      "source": "https://github.com/Press5elect/PSGopher",
+      "name": "PSGopher",
+      "category": "Emulators",
+      "description": "Nintendo 64 emulator based on Gopher64.",
+      "zip": true
+    },
+    {
+      "source": "https://github.com/tsuramatsu1/psp5",
+      "name": "PSP5",
+      "category": "Emulators",
+      "description": "PSP emulator based on PPSSPP.",
+      "zip": true
+    },
+    {
+      "source": "https://github.com/Press5elect/PSSwanStation",
+      "name": "PSSwanStation",
+      "category": "Emulators",
+      "description": "PlayStation 1 emulator (SwanStation) with ES-DE themes, network shares, USB disc drives, CRT shaders and RetroAchievements.",
+      "zip": true
+    },
+    {
+      "source": "https://github.com/SynoPiia/PSXS5",
+      "name": "PSXS5",
+      "category": "Emulators",
+      "description": "PlayStation 1 emulator based on PCSX-ReARMed, with a cover-flow shelf, xBR upscaling, RetroAchievements and cheats.",
+      "zip": true
+    },
+    {
+      "source": "https://github.com/suckerpunchjj/PX360",
+      "name": "PX360",
+      "category": "Emulators",
+      "description": "Xbox 360 emulator, based on PS5X360 1.2.0.",
+      "zip": true
+    },
+    {
+      "source": "https://github.com/mihawk-99/PS5_RetroArch",
+      "name": "RetroArch",
+      "category": "Emulators",
+      "description": "RetroArch with cores for NES, SNES, GBA, Genesis, arcade, PSP, GameCube/Wii and PS2.",
+      "zip": true
     },
     {
       "source": "https://github.com/zx0CF1/RetroPapaPS5-Beta",
       "name": "RetroPapa",
-      "category": "Emulators & Linux",
+      "category": "Emulators",
       "description": "Retro game front-end and emulator launcher."
     },
     {
       "source": "https://github.com/ZiZc3/Ruffle-Flash-PS5",
       "name": "Ruffle Flash",
-      "category": "Emulators & Linux",
+      "category": "Emulators",
       "description": "Flash player emulator (Ruffle)."
+    },
+    {
+      "source": "https://github.com/mortaljinx/Seedee5",
+      "name": "Seedee5",
+      "category": "Emulators",
+      "description": "Philips CD-i emulator with a cover-wheel library, NAS support and picture filters. Bring your own BIOS.",
+      "zip": true
     },
     {
       "source": "https://github.com/MisterTemaki/snes9xPS5",
       "name": "Snes9x",
-      "category": "Emulators & Linux",
-      "description": "Super Nintendo emulator (Snes9x 1.63)."
+      "category": "Emulators",
+      "description": "Super Nintendo emulator (Snes9x) as a native app."
+    },
+    {
+      "source": "https://github.com/MisterTemaki/stellaPS5",
+      "name": "Stella",
+      "category": "Emulators",
+      "description": "Atari 2600 emulator (Stella), plus Atari 5200, 7800 and Lynx.",
+      "zip": true
+    },
+    {
+      "source": "https://github.com/darkxex/SwanStationPS5",
+      "name": "SwanStationPS5",
+      "category": "Emulators",
+      "description": "PlayStation 1 emulator using the SwanStation core.",
+      "zip": true
+    },
+    {
+      "source": "https://github.com/grzegorz2047/TrinityX360",
+      "name": "TrinityX360",
+      "category": "Emulators",
+      "description": "Xbox 360 emulator (Xenia Canary, from PS5X360) adding phone-as-Kinect, 2x resolution, anti-aliasing and game fixes.",
+      "zip": true
+    },
+    {
+      "source": "https://github.com/grzegorz2047/TrinityXSX",
+      "name": "TrinityXSX",
+      "category": "Emulators",
+      "description": "Runtime and library for DRM-free PC/GOG and Xbox Series (GDK) games, with an on-console GOG installer, mouse and keyboard, and a web companion.",
+      "zip": true
+    },
+    {
+      "source": "https://github.com/JJBurtenshaw/TurboStation-PS5",
+      "name": "TurboStation",
+      "category": "Emulators",
+      "description": "PC Engine / TurboGrafx-16, CD-ROM² and SuperGrafx emulator.",
+      "zip": true
+    },
+    {
+      "source": "https://github.com/ZiZc3/XPS360",
+      "name": "XPS360",
+      "category": "Emulators",
+      "description": "Xbox 360 emulator based on Xenia Edge.",
+      "zip": true
+    },
+    {
+      "source": "https://github.com/ZiZc3/XPSemu",
+      "name": "XPSemu",
+      "category": "Emulators",
+      "description": "Original Xbox emulator based on xemu.",
+      "zip": true
+    },
+    {
+      "source": "https://github.com/Wamphyre/YmirPS5",
+      "name": "YmirPS5",
+      "category": "Emulators",
+      "description": "Sega Saturn emulator (Ymir) with USB disc drive support, Vulkan, FSR upscaling and frame generation, cheats and save states.",
+      "zip": true
+    },
+    {
+      "source": "https://github.com/JJBurtenshaw/YmirStation-PS5",
+      "name": "YmirStation",
+      "category": "Emulators",
+      "description": "Another port of the Ymir Sega Saturn emulator.",
+      "zip": true
     },
     {
       "source": "https://github.com/owendswang/ps5-aria2",
@@ -866,6 +1102,36 @@
       "name": "PIZZA HEN",
       "category": "Jailbreak & HEN",
       "description": "Experimental all-in-one homebrew environment with its own Toolbox."
+    },
+    {
+      "source": "https://github.com/abrocoma/PS5-Linux-Flasher",
+      "name": "Linux Flasher",
+      "category": "Linux & Android",
+      "description": "Writes a Linux image to a USB drive from the PS5 itself."
+    },
+    {
+      "source": "https://github.com/Wigglez-sudo/12.xx-linux-loader",
+      "name": "Linux Loader 12.xx",
+      "category": "Linux & Android",
+      "description": "Linux loader for firmware 12.00 to 12.70 (Phat and Slim)."
+    },
+    {
+      "source": "https://github.com/shcheglovnd/ps5-m2unmount",
+      "name": "M.2 Unmount",
+      "category": "Linux & Android",
+      "description": "Keeps the M.2 drive unmounted so Linux on it needs no repair after use."
+    },
+    {
+      "source": "https://github.com/ps5-linux/ps5-linux-loader",
+      "name": "PS5 Linux Loader",
+      "category": "Linux & Android",
+      "description": "Boots Linux on the PS5 using hypervisor exploits."
+    },
+    {
+      "source": "https://github.com/aarvsn/PS5Droid",
+      "name": "PS5Droid",
+      "category": "Linux & Android",
+      "description": "Runs Android games on the console."
     },
     {
       "source": "https://github.com/MiyukyShiro/AutoInject",

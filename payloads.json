@@ -92,6 +92,19 @@
       "last_update": "2026-08-29T09:54:19Z"
     },
     {
+      "id": "zomavich-netizen-arcade-ps5",
+      "name": "Arcade Gallery",
+      "filename": "Arcade-v0.2.1-PS5.zip",
+      "url": "https://github.com/zomavich-netizen/Arcade-PS5/releases/download/v0.2.1/Arcade-v0.2.1-PS5.zip",
+      "source": "https://github.com/zomavich-netizen/Arcade-PS5",
+      "author": "zomavich-netizen",
+      "description": "Arcade emulator with per-game save states and automatic screen orientation. No games or BIOS included.",
+      "version": "v0.2.1",
+      "category": "Emulators",
+      "checksum": "81cf6cd98d294806822bb9aa4a69aa6a15929c023b322504e03fb7233db951e2",
+      "last_update": "2026-10-28T12:20:53Z"
+    },
+    {
       "id": "owendswang-ps5-aria2",
       "name": "aria2",
       "filename": "aria2-v1.37.0-3.elf",
@@ -196,6 +209,19 @@
       "last_update": "2026-10-31T21:00:16Z"
     },
     {
+      "id": "mistertemaki-beetlepceps5",
+      "name": "Beetle PCE",
+      "filename": "BeetlePCEPS5-v1.1.1-PPSA99925.zip",
+      "url": "https://github.com/MisterTemaki/beetlepcePS5/releases/download/v1.1.1/BeetlePCEPS5-v1.1.1-PPSA99925.zip",
+      "source": "https://github.com/MisterTemaki/beetlepcePS5",
+      "author": "MisterTemaki",
+      "description": "PC Engine / TurboGrafx-16, SuperGrafx and PC Engine CD emulator (Beetle PCE).",
+      "version": "v1.1.1",
+      "category": "Emulators",
+      "checksum": "ce29038a8f1e43a063cd1c0bb1881df9d73a7611c97abeff0bd7928882d7874c",
+      "last_update": "2026-10-24T12:44:35Z"
+    },
+    {
       "id": "itsjokerzz-betterlan-client",
       "name": "BetterLAN",
       "filename": "betterlan-ps5.elf",
@@ -274,6 +300,19 @@
       "last_update": "2026-11-09T20:20:32Z"
     },
     {
+      "id": "papyszoo-botw-bettervr-ps5",
+      "name": "Breath of the Wild VR",
+      "filename": "BotW-VR-v0.8.0.zip",
+      "url": "https://github.com/Papyszoo/botw-bettervr-ps5/releases/download/v0.8.0/BotW-VR-v0.8.0.zip",
+      "source": "https://github.com/Papyszoo/botw-bettervr-ps5",
+      "author": "Papyszoo",
+      "description": "Plays your own Breath of the Wild dump in PS VR2 with Sense controllers, through BetterVR in Cemu. Experimental.",
+      "version": "v0.8.0",
+      "category": "Emulators",
+      "checksum": "702bcda4f8d16fe74ad099b8cc2cb91fff7191c3a00e0be0b65c7502b10f3463",
+      "last_update": "2026-12-03T19:17:55Z"
+    },
+    {
       "id": "miladrtx-breeze",
       "name": "Breeze",
       "filename": "breeze.elf",
@@ -324,6 +363,19 @@
       "category": "Media & Apps",
       "checksum": "61a5cb6848dcb3c145c22e24a1433b66801d7770b8331f00b25a2fea3f80a575",
       "last_update": "2026-11-18T20:21:40Z"
+    },
+    {
+      "id": "khalifa007-capymobile",
+      "name": "Capy Mobile",
+      "filename": "CapyMobile-00.005.000.zip",
+      "url": "https://github.com/khalifa007/CapyMobile/releases/download/v0.5.0/CapyMobile-00.005.000.zip",
+      "source": "https://github.com/khalifa007/CapyMobile",
+      "author": "khalifa007",
+      "description": "Java (J2ME) phone games emulator as a native app.",
+      "version": "v0.5.0",
+      "category": "Emulators",
+      "checksum": "80b14507838cd835fca794a493cde6b4cf0e7ca923afafaa1bc37c08f8fca6ec",
+      "last_update": "2026-10-05T17:20:43Z"
     },
     {
       "id": "notmaj0r-cheatrunner",
@@ -417,6 +469,19 @@
       "last_update": "2026-12-04T10:57:24Z"
     },
     {
+      "id": "press5elect-crux2",
+      "name": "Crux2",
+      "filename": "Crux2-v1.0.26.zip",
+      "url": "https://github.com/Press5elect/Crux2/releases/download/v1.0.26/Crux2-v1.0.26.zip",
+      "source": "https://github.com/Press5elect/Crux2",
+      "author": "Press5elect",
+      "description": "PlayStation 2 emulator (PCSX2) with a Big Picture library, network shares, USB disc drives and RetroAchievements.",
+      "version": "v1.0.26",
+      "category": "Emulators",
+      "checksum": "c7257da4a0743487ade019a51e1d25fcc2950db06e9425689d891f38ef048c5d",
+      "last_update": "2026-12-01T19:34:20Z"
+    },
+    {
       "id": "davidalex95-ps5_custom_notifications",
       "name": "Custom Notifications",
       "filename": "ps5_notify.elf",
@@ -428,6 +493,19 @@
       "category": "Customisation",
       "checksum": "7b898f977db5729c0b3558610ac87f2e2962f6525db74d0840e41b333dfbe5b5",
       "last_update": "2026-10-11T20:11:29Z"
+    },
+    {
+      "id": "jjburtenshaw-cyclestation-ps5",
+      "name": "CycleStation",
+      "filename": "CycleStation-PS5-v1.0.0.zip",
+      "url": "https://github.com/JJBurtenshaw/CycleStation-PS5/releases/download/v1.0.0/CycleStation-PS5-v1.0.0.zip",
+      "source": "https://github.com/JJBurtenshaw/CycleStation-PS5",
+      "author": "JJBurtenshaw",
+      "description": "Cycle-accurate Super Nintendo / Super Famicom emulator.",
+      "version": "v1.0.0",
+      "category": "Emulators",
+      "checksum": "24571c8dff18f4ff6d228fa3b82908f54dc37c1c3cd6a9a8b733f0a41b75a14b",
+      "last_update": "2026-12-01T21:39:49Z"
     },
     {
       "id": "kerrdec97-ps5-date-time-sync",
@@ -560,6 +638,19 @@
       "last_update": "2026-10-04T14:53:02Z"
     },
     {
+      "id": "heydemoura-eglantineps5",
+      "name": "EglantinePS5",
+      "filename": "EglantinePS5-v1.000.004.zip",
+      "url": "https://github.com/heydemoura/EglantinePS5/releases/download/v1.000.004/EglantinePS5-v1.000.004.zip",
+      "source": "https://github.com/heydemoura/EglantinePS5",
+      "author": "heydemoura",
+      "description": "Very experimental Nintendo Switch 2 emulator port.",
+      "version": "v1.000.004",
+      "category": "Emulators",
+      "checksum": "8b7c5121858b19c5142ac67639bf3e91e741370b99617caa2efd1bda77502f79",
+      "last_update": "2026-11-24T01:14:41Z"
+    },
+    {
       "id": "x-f1reball-x-elf-launcher",
       "name": "ELF Launcher",
       "filename": "elf-launcher.elf",
@@ -625,6 +716,19 @@
       "last_update": "2026-08-08T16:39:00Z"
     },
     {
+      "id": "richie133-fceuxs5",
+      "name": "fceuxs5",
+      "filename": "fceuxs5-v1.2-PPSA51855.zip",
+      "url": "https://github.com/Richie133/fceuxs5/releases/download/01.002.000/fceuxs5-v1.2-PPSA51855.zip",
+      "source": "https://github.com/Richie133/fceuxs5",
+      "author": "Richie133",
+      "description": "NES emulator based on FCEUX.",
+      "version": "01.002.000",
+      "category": "Emulators",
+      "checksum": "c1179846d7ad37d9b2eb67cef2b1aed9d79044bd16f9d9f18d17c07b12b6f3cf",
+      "last_update": "2026-12-04T05:45:05Z"
+    },
+    {
       "id": "reallesiedd-fileden",
       "name": "FileDen",
       "filename": "fileden.elf",
@@ -644,11 +748,24 @@
       "url": "https://github.com/MisterTemaki/fbneo-ps5/releases/download/v2.4/FBNeoPS5-v2.4.elf",
       "source": "https://github.com/MisterTemaki/fbneo-ps5",
       "author": "MisterTemaki",
-      "description": "Arcade emulator (FinalBurn Neo).",
+      "description": "Arcade emulator (FinalBurn Neo) as a native app.",
       "version": "v2.4",
-      "category": "Emulators & Linux",
+      "category": "Emulators",
       "checksum": "cc666b4a6282ad3c49182e28e7356934b444d661372d450a42521a34ce39a41e",
       "last_update": "2026-11-10T12:44:22Z"
+    },
+    {
+      "id": "kernelforgelabs-prosperoeden-switch-ui",
+      "name": "ForgeNX",
+      "filename": "ProsperoEden-v6.000.000.zip",
+      "url": "https://github.com/KernelForgeLabs/ProsperoEden-Switch-UI/releases/download/v6.000.000/ProsperoEden-v6.000.000.zip",
+      "source": "https://github.com/KernelForgeLabs/ProsperoEden-Switch-UI",
+      "author": "KernelForgeLabs",
+      "description": "Nintendo Switch emulator based on ProsperoEden, with a redesigned launcher, themes and a game library.",
+      "version": "v6.000.000",
+      "category": "Emulators",
+      "checksum": "e18ce297a1834f98e4faad58f83f03b064b797d956ccc46138b5a8ad257399a3",
+      "last_update": "2026-10-20T19:42:33Z"
     },
     {
       "id": "eladharels-ps5-60fps",
@@ -688,6 +805,19 @@
       "category": "Files & Transfers",
       "checksum": "771cdf86d89ec3b4cd115411fc82919b55a0adb9107e1b6540494f0a5ca1d15f",
       "last_update": "2026-10-21T12:27:11Z"
+    },
+    {
+      "id": "redhotballbag-furry5zx-ps5",
+      "name": "Furry5ZX",
+      "filename": "Furry5ZX-v0.9.0-beta.zip",
+      "url": "https://github.com/RedHotBallBag/furry5zx-ps5/releases/download/v0.9.0-beta/Furry5ZX-v0.9.0-beta.zip",
+      "source": "https://github.com/RedHotBallBag/furry5zx-ps5",
+      "author": "RedHotBallBag",
+      "description": "ZX Spectrum emulator with USB keyboard support.",
+      "version": "v0.9.0-beta",
+      "category": "Emulators",
+      "checksum": "b4b1e2b472d6941321c74e1e979c6abac01471c62a5abbb1dcd13df7be8e3c91",
+      "last_update": "2026-11-29T16:14:22Z"
     },
     {
       "id": "leedsy90-game-library-manager-ps5",
@@ -779,6 +909,19 @@
       "category": "Developer Tools",
       "checksum": "80952d75f423768b95385f0944e5a5c2f417dcc10c22c1bb6516a923ad8894e5",
       "last_update": "2026-08-02T16:50:41Z"
+    },
+    {
+      "id": "mistertemaki-genplusgxps5",
+      "name": "Genesis Plus GX",
+      "filename": "GenesisPlusGXPS5-v2.2.2-PPSA99921.zip",
+      "url": "https://github.com/MisterTemaki/genplusgxPS5/releases/download/v2.2.2/GenesisPlusGXPS5-v2.2.2-PPSA99921.zip",
+      "source": "https://github.com/MisterTemaki/genplusgxPS5",
+      "author": "MisterTemaki",
+      "description": "Mega Drive / Genesis, Sega CD, Master System and Game Gear emulator.",
+      "version": "v2.2.2",
+      "category": "Emulators",
+      "checksum": "8c2b7224a3bef5e6ba3756d5b8a6a088ae72fe51adeb316a311de9c4b88b4ed9",
+      "last_update": "2026-11-29T14:55:24Z"
     },
     {
       "id": "rynmrde-ghost-tooth-ui",
@@ -1075,7 +1218,7 @@
       "author": "abrocoma",
       "description": "Writes a Linux image to a USB drive from the PS5 itself.",
       "version": "v1.6.5",
-      "category": "Emulators & Linux",
+      "category": "Linux & Android",
       "checksum": "702aca9c448cc92412dc3e785a4528bb08e9c4d2c3f0d6d7510a3286a007778a",
       "last_update": "2026-11-25T03:20:25Z"
     },
@@ -1088,7 +1231,7 @@
       "author": "Wigglez-sudo",
       "description": "Linux loader for firmware 12.00 to 12.70 (Phat and Slim).",
       "version": "12.xx",
-      "category": "Emulators & Linux",
+      "category": "Linux & Android",
       "checksum": "42349dd534b3779e6b94e0c5679f984f3ec0266dd4e0dcd8640875f680ec2450",
       "last_update": "2026-10-24T20:13:51Z"
     },
@@ -1140,7 +1283,7 @@
       "author": "shcheglovnd",
       "description": "Keeps the M.2 drive unmounted so Linux on it needs no repair after use.",
       "version": "v1.3",
-      "category": "Emulators & Linux",
+      "category": "Linux & Android",
       "checksum": "75898982c77084b399f73c54b2d9f2aab9a8f461c93261501dd75478b108badc",
       "last_update": "2026-10-19T00:34:33Z"
     },
@@ -1182,6 +1325,32 @@
       "category": "Developer Tools",
       "checksum": "d2d8565c7c83b1d1dfe5d66471b5941b164d21854eee6a1b2e1d945eed383cbb",
       "last_update": "2026-11-13T01:53:22Z"
+    },
+    {
+      "id": "mihawk-99-ps5_mihawkos",
+      "name": "MihawkOS",
+      "filename": "PS5_MihawkOS-v10.0.0-alpha-10.zip",
+      "url": "https://github.com/mihawk-99/PS5_MihawkOS/releases/download/v10.0.0-alpha-10/PS5_MihawkOS-v10.0.0-alpha-10.zip",
+      "source": "https://github.com/mihawk-99/PS5_MihawkOS",
+      "author": "mihawk-99",
+      "description": "Windows-style homebrew desktop that runs 32- and 64-bit Windows games through its own Wine/Proton stack.",
+      "version": "v10.0.0-alpha-10",
+      "category": "Emulators",
+      "checksum": "e5786b8e342d81e22b145f08078b3b12ed20646df4846fe28aea97baaee58d3f",
+      "last_update": "2026-11-27T18:02:56Z"
+    },
+    {
+      "id": "therealretro-mupen64plus-ps5",
+      "name": "Mupen64Plus PS5",
+      "filename": "Mupen64PlusPS5.zip",
+      "url": "https://github.com/TheRealRetro/mupen64plus-ps5/releases/download/0.7.5/Mupen64PlusPS5.zip",
+      "source": "https://github.com/TheRealRetro/mupen64plus-ps5",
+      "author": "TheRealRetro",
+      "description": "Nintendo 64 emulator (Mupen64Plus) with dynarec, rumble, a cover shelf and save states.",
+      "version": "0.7.5",
+      "category": "Emulators",
+      "checksum": "4c6d2fab14c696304527bdf3123647fd543b5b91edbec80607833ee9bf25eaaa",
+      "last_update": "2026-10-18T01:32:23Z"
     },
     {
       "id": "devveda-n-zik-ps5",
@@ -1314,6 +1483,19 @@
       "last_update": "2026-12-03T12:38:29Z"
     },
     {
+      "id": "press5elect-ogbox",
+      "name": "OGBox",
+      "filename": "OGBox-v1.0.6.zip",
+      "url": "https://github.com/Press5elect/OGBox/releases/download/v1.0.6/OGBox-v1.0.6.zip",
+      "source": "https://github.com/Press5elect/OGBox",
+      "author": "Press5elect",
+      "description": "Original Xbox emulator.",
+      "version": "v1.0.6",
+      "category": "Emulators",
+      "checksum": "ceb99920c467a295cb3b4e10fb9c80b2c480d748e227987d288491c700896866",
+      "last_update": "2026-11-30T15:12:10Z"
+    },
+    {
       "id": "thecriicom-omega-dashboard",
       "name": "Omega Dashboard",
       "filename": "omega-installer.elf",
@@ -1418,6 +1600,19 @@
       "last_update": "2026-11-14T12:10:44Z"
     },
     {
+      "id": "bornaradusin-pc5",
+      "name": "PC5",
+      "filename": "PPSA11018.zip",
+      "url": "https://github.com/bornaradusin/PC5/releases/download/v2.6.1/PPSA11018.zip",
+      "source": "https://github.com/bornaradusin/PC5",
+      "author": "bornaradusin",
+      "description": "Launcher for your own PC games through Wine, DXVK and VKD3D-Proton, with covers, DualSense support, up to four players and a web page.",
+      "version": "v2.6.1",
+      "category": "Emulators",
+      "checksum": "7a75d2a93f8e3f5c426652776c1f97f672b094918777609e8b36c759d269a2cf",
+      "last_update": "2026-11-30T11:33:37Z"
+    },
+    {
       "id": "rastafairy-ps5-permission-broker",
       "name": "Permission Broker",
       "filename": "permission_broker.elf",
@@ -1429,6 +1624,19 @@
       "category": "Jailbreak & HEN",
       "checksum": "e9effcb04244ab5ebb1fdad3dde5afb9263dc1c11d99e273d644b3238d7de4ee",
       "last_update": "2026-11-03T18:10:51Z"
+    },
+    {
+      "id": "rafaelngp-pico8-ps5",
+      "name": "PICO-8 for PS5",
+      "filename": "PPSA99808.zip",
+      "url": "https://github.com/RafaelNGP/pico8-ps5/releases/download/v0.1.2/PPSA99808.zip",
+      "source": "https://github.com/RafaelNGP/pico8-ps5",
+      "author": "RafaelNGP",
+      "description": "Loader that runs your own copy of PICO-8 (Linux build) as a native app.",
+      "version": "v0.1.2",
+      "category": "Emulators",
+      "checksum": "d76e2bd55ea3cb465da4943938bbeb575abde54fdd3ecefa09fb251f58e1382d",
+      "last_update": "2026-10-02T21:17:14Z"
     },
     {
       "id": "michele-m-media-pizza-hen",
@@ -1509,6 +1717,19 @@
       "last_update": "2026-11-17T14:58:54Z"
     },
     {
+      "id": "leolobato-playden-ps5",
+      "name": "Playden",
+      "filename": "playden-ps5-0.12.0.zip",
+      "url": "https://github.com/leolobato/playden-ps5/releases/download/v0.12.0/playden-ps5-0.12.0.zip",
+      "source": "https://github.com/leolobato/playden-ps5",
+      "author": "leolobato",
+      "description": "Runs your own Steam games on the PS5: sign in, download Windows games and play each through Wine as its own title.",
+      "version": "v0.12.0",
+      "category": "Emulators",
+      "checksum": "05c620fe9e6ce3b6efd08631df64a1912bf74097d21f40a57f51647070477a1f",
+      "last_update": "2026-11-27T09:24:33Z"
+    },
+    {
       "id": "fggstore-fgg-playpods",
       "name": "PlayPods",
       "filename": "fgg-playpods.elf",
@@ -1559,6 +1780,19 @@
       "category": "Controllers",
       "checksum": "c5f257ca2bf2f95949d09f95dd6feb3353b2ad37e24c972d09fccc3beb11301c",
       "last_update": "2026-10-21T02:59:15Z"
+    },
+    {
+      "id": "elripalda-porpoise-dolphin-emulator-for-ps5",
+      "name": "Porpoise",
+      "filename": "Porpoise-5.0.zip",
+      "url": "https://github.com/elripalda/Porpoise-Dolphin-Emulator-for-PS5/releases/download/v5.0/Porpoise-5.0.zip",
+      "source": "https://github.com/elripalda/Porpoise-Dolphin-Emulator-for-PS5",
+      "author": "elripalda",
+      "description": "GameCube and Wii emulator (Dolphin) with a cover-flow library, box art and memory cards.",
+      "version": "v5.0",
+      "category": "Emulators",
+      "checksum": "e373d6f7e83d4a892141928b9f1c25ab7918cd320db262c9fdcd1767345d5b3a",
+      "last_update": "2026-11-30T16:01:11Z"
     },
     {
       "id": "x1nons-prefbar",
@@ -1751,7 +1985,7 @@
       "author": "ps5-linux",
       "description": "Boots Linux on the PS5 using hypervisor exploits.",
       "version": "v2.5",
-      "category": "Emulators & Linux",
+      "category": "Linux & Android",
       "checksum": "9fc48733077145d1d204a4c9cdb879baaab1e711a604dd73af0dd4a807d6bc49",
       "last_update": "2026-09-05T08:40:09Z"
     },
@@ -1847,6 +2081,19 @@
       "last_update": "2026-11-19T19:08:04Z"
     },
     {
+      "id": "premohq-playtendoh",
+      "name": "PS5-ECAM",
+      "filename": "PS5-ECAM-v5.1.0.zip",
+      "url": "https://github.com/premohq/PlayTendoh/releases/download/v5.1.0/PS5-ECAM-v5.1.0.zip",
+      "source": "https://github.com/premohq/PlayTendoh",
+      "author": "premohq",
+      "description": "Wii U, 3DS, DS and Switch emulation (Cemu, Azahar, melonDS and Eden) behind one launcher.",
+      "version": "v5.1.0",
+      "category": "Emulators",
+      "checksum": "c6a0c0b50617d923a5e7a5cb37d799c746118342cd850d5bca634c3670a6562f",
+      "last_update": "2026-10-28T06:08:12Z"
+    },
+    {
       "id": "marice-ps5-smbd",
       "name": "ps5-smbd",
       "filename": "ps5-smbd.elf",
@@ -1907,7 +2154,7 @@
       "author": "aarvsn",
       "description": "Runs Android games on the console.",
       "version": "v1.0.7",
-      "category": "Emulators & Linux",
+      "category": "Linux & Android",
       "checksum": "cd39f39c70aa535da901f3efe967905bd5a2da1f1c172ba2c663742e7059d867",
       "last_update": "2026-11-29T12:55:35Z"
     },
@@ -1938,6 +2185,19 @@
       "last_update": "2026-11-29T14:59:46Z"
     },
     {
+      "id": "swordpdf-ps5sx2",
+      "name": "PS5SX2",
+      "filename": "PS5SX2-vk-285-355.zip",
+      "url": "https://github.com/Swordpdf/PS5SX2/releases/download/vk-285-355/PS5SX2-vk-285-355.zip",
+      "source": "https://github.com/Swordpdf/PS5SX2",
+      "author": "Swordpdf",
+      "description": "PlayStation 2 emulator (PCSX2) with Vulkan, up to 6x resolution and settings from your phone. Bring your own BIOS.",
+      "version": "vk-285-355",
+      "category": "Emulators",
+      "checksum": "ebd1eec529c7ea2fe846c880e7f2edcd189efc22d8b1318f226a4cc047d8eab5",
+      "last_update": "2026-11-29T13:48:48Z"
+    },
+    {
       "id": "phantomptr-ps5upload",
       "name": "ps5upload",
       "filename": "ps5upload-13.1.3.elf",
@@ -1959,9 +2219,22 @@
       "author": "BrinooTk",
       "description": "Experimental Xbox 360 emulator (Xenia Canary) with DualSense input; this is its helper payload.",
       "version": "v1.0.2",
-      "category": "Emulators & Linux",
+      "category": "Emulators",
       "checksum": "4a0250329e63b376f620511c4b6e2c6a2eb959e056824abde27947bf53f07b59",
       "last_update": "2026-10-22T23:27:57Z"
+    },
+    {
+      "id": "dantaipan-ps64",
+      "name": "PS64",
+      "filename": "PPSA06464.zip",
+      "url": "https://github.com/dantaipan/PS64/releases/download/01.000.007/PPSA06464.zip",
+      "source": "https://github.com/dantaipan/PS64",
+      "author": "dantaipan",
+      "description": "Commodore 64 on the PS5: the built-in VICE emulator, or stream and control a C64 Ultimate, with Assembly64 search.",
+      "version": "01.000.007",
+      "category": "Emulators",
+      "checksum": "2825a7f334535832b5321ce6545bd141f3a70e5f7fe2d3e67b16bff6d2c5d015",
+      "last_update": "2026-11-19T18:17:15Z"
     },
     {
       "id": "bc160201983-ps5-cloud-save",
@@ -1975,6 +2248,84 @@
       "category": "Game Tools",
       "checksum": "4298b70ed5262bc2acdf03a88e835ea01f0c7e081fbde2a0566841f4508dd271",
       "last_update": "2026-10-15T19:14:27Z"
+    },
+    {
+      "id": "press5elect-psflycast",
+      "name": "PSFlyCast",
+      "filename": "PSFlyCast-v1.4.3.zip",
+      "url": "https://github.com/Press5elect/PSFlycast/releases/download/v1.4.3/PSFlyCast-v1.4.3.zip",
+      "source": "https://github.com/Press5elect/PSFlycast",
+      "author": "Press5elect",
+      "description": "Dreamcast, NAOMI and Atomiswave emulator (Flycast) with a controller-only interface.",
+      "version": "v1.4.3",
+      "category": "Emulators",
+      "checksum": "6c276ff9210a251748960302d37cd42313dace21ec9e64607f1b3f7e858ea772",
+      "last_update": "2026-11-30T06:54:32Z"
+    },
+    {
+      "id": "press5elect-psgopher",
+      "name": "PSGopher",
+      "filename": "PSGopher-v0.0.3.zip",
+      "url": "https://github.com/Press5elect/PSGopher/releases/download/v0.0.3/PSGopher-v0.0.3.zip",
+      "source": "https://github.com/Press5elect/PSGopher",
+      "author": "Press5elect",
+      "description": "Nintendo 64 emulator based on Gopher64.",
+      "version": "v0.0.3",
+      "category": "Emulators",
+      "checksum": "a171487b36747fa4eee418f2e5211abdf08cfbeaa1ad33119c41f287e7e44227",
+      "last_update": "2026-11-29T19:43:38Z"
+    },
+    {
+      "id": "tsuramatsu1-psp5",
+      "name": "PSP5",
+      "filename": "PPSA99131.zip",
+      "url": "https://github.com/tsuramatsu1/psp5/releases/download/v1.000.100/PPSA99131.zip",
+      "source": "https://github.com/tsuramatsu1/psp5",
+      "author": "tsuramatsu1",
+      "description": "PSP emulator based on PPSSPP.",
+      "version": "v1.000.100",
+      "category": "Emulators",
+      "checksum": "7944efe11211fe0299d4c68234fe3739e0f43f5ef076ee02c55c314828762c97",
+      "last_update": "2026-10-12T15:26:25Z"
+    },
+    {
+      "id": "press5elect-psswanstation",
+      "name": "PSSwanStation",
+      "filename": "PSSwanStation-PS5-PPSA99248-build29.zip",
+      "url": "https://github.com/Press5elect/PSSwanStation/releases/download/build29/PSSwanStation-PS5-PPSA99248-build29.zip",
+      "source": "https://github.com/Press5elect/PSSwanStation",
+      "author": "Press5elect",
+      "description": "PlayStation 1 emulator (SwanStation) with ES-DE themes, network shares, USB disc drives, CRT shaders and RetroAchievements.",
+      "version": "build29",
+      "category": "Emulators",
+      "checksum": "14428f28443647ab74f7e784f11170a77565258148bee6ea8f935fcfad959f49",
+      "last_update": "2026-11-29T20:12:34Z"
+    },
+    {
+      "id": "synopiia-psxs5",
+      "name": "PSXS5",
+      "filename": "PSXS5-v2.2.0.zip",
+      "url": "https://github.com/SynoPiia/PSXS5/releases/download/v2.2.0/PSXS5-v2.2.0.zip",
+      "source": "https://github.com/SynoPiia/PSXS5",
+      "author": "SynoPiia",
+      "description": "PlayStation 1 emulator based on PCSX-ReARMed, with a cover-flow shelf, xBR upscaling, RetroAchievements and cheats.",
+      "version": "v2.2.0",
+      "category": "Emulators",
+      "checksum": "8904a734f99ecd837071f78167214cb2fa867870936afe996f6f3c95f7b4af60",
+      "last_update": "2026-10-09T00:32:18Z"
+    },
+    {
+      "id": "suckerpunchjj-px360",
+      "name": "PX360",
+      "filename": "PX360-v3.3.0-PPSA50360-ProsperoStore.zip",
+      "url": "https://github.com/suckerpunchjj/PX360/releases/download/v3.3.0/PX360-v3.3.0-PPSA50360-ProsperoStore.zip",
+      "source": "https://github.com/suckerpunchjj/PX360",
+      "author": "suckerpunchjj",
+      "description": "Xbox 360 emulator, based on PS5X360 1.2.0.",
+      "version": "v3.3.0",
+      "category": "Emulators",
+      "checksum": "2026c57701cdf672f518d2a08fafff6128e0fcfcd8473dc71d54c37c73d71c20",
+      "last_update": "2026-12-02T04:14:18Z"
     },
     {
       "id": "zhengyuechushi-quark-dl-native",
@@ -2055,6 +2406,19 @@
       "last_update": "2026-11-29T01:32:03Z"
     },
     {
+      "id": "mihawk-99-ps5_retroarch",
+      "name": "RetroArch",
+      "filename": "PS5_RetroArch-v4.7.0-beta-4.zip",
+      "url": "https://github.com/mihawk-99/PS5_RetroArch/releases/download/v4.7.0-beta-4/PS5_RetroArch-v4.7.0-beta-4.zip",
+      "source": "https://github.com/mihawk-99/PS5_RetroArch",
+      "author": "mihawk-99",
+      "description": "RetroArch with cores for NES, SNES, GBA, Genesis, arcade, PSP, GameCube/Wii and PS2.",
+      "version": "v4.7.0-beta-4",
+      "category": "Emulators",
+      "checksum": "31510fb32b1e0b2b3c41d1232f5730ec9d8e4c248c7d6b5a63adddd5f880a455",
+      "last_update": "2026-11-22T02:34:08Z"
+    },
+    {
       "id": "zx0cf1-retropapaps5-beta",
       "name": "RetroPapa",
       "filename": "RetroPapa-Installer.elf",
@@ -2063,7 +2427,7 @@
       "author": "zx0CF1",
       "description": "Retro game front-end and emulator launcher.",
       "version": "v1.1.44b",
-      "category": "Emulators & Linux",
+      "category": "Emulators",
       "checksum": "8d0af3d4223cb620004292fbdd5bf0495446bb4bbe51ef1a91e7a60a294a7b0c",
       "last_update": "2026-08-27T22:36:08Z"
     },
@@ -2089,7 +2453,7 @@
       "author": "ZiZc3",
       "description": "Flash player emulator (Ruffle).",
       "version": "1.2.0",
-      "category": "Emulators & Linux",
+      "category": "Emulators",
       "checksum": "29c271432859a394d433329c7a58c7df27912ad7fa5551cd2ac0374f834bf716",
       "last_update": "2026-10-04T18:15:56Z"
     },
@@ -2105,6 +2469,19 @@
       "category": "Media & Apps",
       "checksum": "729ebd301b2641ba1c70eea238edf4b0a332441a701b62a5dc825c3aa9d4e84b",
       "last_update": "2026-10-28T10:12:42Z"
+    },
+    {
+      "id": "mortaljinx-seedee5",
+      "name": "Seedee5",
+      "filename": "Seedee5-1.24.zip",
+      "url": "https://github.com/mortaljinx/Seedee5/releases/download/v1.24/Seedee5-1.24.zip",
+      "source": "https://github.com/mortaljinx/Seedee5",
+      "author": "mortaljinx",
+      "description": "Philips CD-i emulator with a cover-wheel library, NAS support and picture filters. Bring your own BIOS.",
+      "version": "v1.24",
+      "category": "Emulators",
+      "checksum": "2573d8acd4b4f0ab692068975115c5c24f98292ebdf310805a59a860a1036e33",
+      "last_update": "2026-11-01T14:46:55Z"
     },
     {
       "id": "drakmor-shadowmountplus",
@@ -2152,9 +2529,9 @@
       "url": "https://github.com/MisterTemaki/snes9xPS5/releases/download/v2.11/Snes9xPS5-v2.11.elf",
       "source": "https://github.com/MisterTemaki/snes9xPS5",
       "author": "MisterTemaki",
-      "description": "Super Nintendo emulator (Snes9x 1.63).",
+      "description": "Super Nintendo emulator (Snes9x) as a native app.",
       "version": "v2.11",
-      "category": "Emulators & Linux",
+      "category": "Emulators",
       "checksum": "bb3d2fcb53500551bf9b0314444939fee08970c29ef11f07bbe12737bd8c9c83",
       "last_update": "2026-10-31T13:38:26Z"
     },
@@ -2211,6 +2588,19 @@
       "last_update": "2026-10-19T20:58:20Z"
     },
     {
+      "id": "mistertemaki-stellaps5",
+      "name": "Stella",
+      "filename": "StellaPS5-v1.0.2-PPSA99927.zip",
+      "url": "https://github.com/MisterTemaki/stellaPS5/releases/download/v1.0.2/StellaPS5-v1.0.2-PPSA99927.zip",
+      "source": "https://github.com/MisterTemaki/stellaPS5",
+      "author": "MisterTemaki",
+      "description": "Atari 2600 emulator (Stella), plus Atari 5200, 7800 and Lynx.",
+      "version": "v1.0.2",
+      "category": "Emulators",
+      "checksum": "071432ec2cba130390cb1d7ba0e15f60284934f46d1aa4d3749e3c44f3b09693",
+      "last_update": "2026-10-30T14:13:21Z"
+    },
+    {
       "id": "freefelt-storetilehider-ps5",
       "name": "Store Tile Hider",
       "filename": "StoreTileHider-0.1.elf",
@@ -2222,6 +2612,19 @@
       "category": "Customisation",
       "checksum": "a992f2ae64af06c6273d9baecbc3a5881aa1937d58493c5c7af8bac9870c3ca6",
       "last_update": "2026-10-31T11:31:29Z"
+    },
+    {
+      "id": "darkxex-swanstationps5",
+      "name": "SwanStationPS5",
+      "filename": "PPSA98510.zip",
+      "url": "https://github.com/darkxex/SwanStationPS5/releases/download/1.6.6/PPSA98510.zip",
+      "source": "https://github.com/darkxex/SwanStationPS5",
+      "author": "darkxex",
+      "description": "PlayStation 1 emulator using the SwanStation core.",
+      "version": "1.6.6",
+      "category": "Emulators",
+      "checksum": "de4d05545858d6bdafb00574ae7598e468a243cc1eff6c20e46162c0514a8ecf",
+      "last_update": "2026-11-17T00:19:29Z"
     },
     {
       "id": "owendswang-ps5-syslang",
@@ -2315,6 +2718,32 @@
       "last_update": "2026-11-11T08:20:20Z"
     },
     {
+      "id": "grzegorz2047-trinityx360",
+      "name": "TrinityX360",
+      "filename": "PPSA83600.zip",
+      "url": "https://github.com/grzegorz2047/TrinityX360/releases/download/v1.0.9/PPSA83600.zip",
+      "source": "https://github.com/grzegorz2047/TrinityX360",
+      "author": "grzegorz2047",
+      "description": "Xbox 360 emulator (Xenia Canary, from PS5X360) adding phone-as-Kinect, 2x resolution, anti-aliasing and game fixes.",
+      "version": "v1.0.9",
+      "category": "Emulators",
+      "checksum": "eeb2b1eb05cb0845da014db971cf26fecb7f7b716c5e616f38415fb8b73a846d",
+      "last_update": "2026-12-04T13:36:59Z"
+    },
+    {
+      "id": "grzegorz2047-trinityxsx",
+      "name": "TrinityXSX",
+      "filename": "PPSA83601.zip",
+      "url": "https://github.com/grzegorz2047/TrinityXSX/releases/download/v0.2.21/PPSA83601.zip",
+      "source": "https://github.com/grzegorz2047/TrinityXSX",
+      "author": "grzegorz2047",
+      "description": "Runtime and library for DRM-free PC/GOG and Xbox Series (GDK) games, with an on-console GOG installer, mouse and keyboard, and a web companion.",
+      "version": "v0.2.21",
+      "category": "Emulators",
+      "checksum": "96ae9e74120799022e20abfc3e294a9267ed64b9e524a8c59259f0bfc156e359",
+      "last_update": "2026-11-28T18:00:14Z"
+    },
+    {
       "id": "heydemoura-ps5-trophy-share",
       "name": "Trophy Share",
       "filename": "ps5-trophy-share.elf",
@@ -2326,6 +2755,19 @@
       "category": "Game Tools",
       "checksum": "dd9c3f62ce7309ad7409d29ed29823358dfaf5cb491fa236f27d775d1d563bfe",
       "last_update": "2026-11-23T08:40:34Z"
+    },
+    {
+      "id": "jjburtenshaw-turbostation-ps5",
+      "name": "TurboStation",
+      "filename": "TurboStation-PS5-v1.0.0.zip",
+      "url": "https://github.com/JJBurtenshaw/TurboStation-PS5/releases/download/v1.0.0/TurboStation-PS5-v1.0.0.zip",
+      "source": "https://github.com/JJBurtenshaw/TurboStation-PS5",
+      "author": "JJBurtenshaw",
+      "description": "PC Engine / TurboGrafx-16, CD-ROM² and SuperGrafx emulator.",
+      "version": "v1.0.0",
+      "category": "Emulators",
+      "checksum": "8abd879390feb3d6877152f779c56d0bb4b86896180e1a1526da38397ca30de1",
+      "last_update": "2026-12-01T21:38:51Z"
     },
     {
       "id": "bizkut-unrar-ps5",
@@ -2523,6 +2965,19 @@
       "last_update": "2026-10-20T18:46:45Z"
     },
     {
+      "id": "zizc3-xps360",
+      "name": "XPS360",
+      "filename": "PPSA93442.zip",
+      "url": "https://github.com/ZiZc3/XPS360/releases/download/v1.4/PPSA93442.zip",
+      "source": "https://github.com/ZiZc3/XPS360",
+      "author": "ZiZc3",
+      "description": "Xbox 360 emulator based on Xenia Edge.",
+      "version": "v1.4",
+      "category": "Emulators",
+      "checksum": "13d528adfdbfd790495aba0b2b47ec8b4b9e9bd0b0655fa471c6c0818b259c6c",
+      "last_update": "2026-12-04T19:53:46Z"
+    },
+    {
       "id": "ramalhoboss-xps5",
       "name": "XPS5",
       "filename": "XPS5.elf",
@@ -2536,6 +2991,19 @@
       "last_update": "2026-11-21T13:10:56Z"
     },
     {
+      "id": "zizc3-xpsemu",
+      "name": "XPSemu",
+      "filename": "PPSA97358.zip",
+      "url": "https://github.com/ZiZc3/XPSemu/releases/download/v3.6/PPSA97358.zip",
+      "source": "https://github.com/ZiZc3/XPSemu",
+      "author": "ZiZc3",
+      "description": "Original Xbox emulator based on xemu.",
+      "version": "v3.6",
+      "category": "Emulators",
+      "checksum": "7dd34570d6288b1e5fd64064c91fbbe9bbc870f49152defa8b52c54f8f50e524",
+      "last_update": "2026-11-16T16:36:05Z"
+    },
+    {
       "id": "megacadedev-yetanothercontrollerenabler",
       "name": "YetAnotherControllerEnabler",
       "filename": "YetAnotherControllerEnabler.elf",
@@ -2547,6 +3015,32 @@
       "category": "Controllers",
       "checksum": "77cdae56b7d965f7e26d15ffc5841c064e0785067d98dc9e3be20e1ab5cb1b5e",
       "last_update": "2026-10-03T16:32:11Z"
+    },
+    {
+      "id": "wamphyre-ymirps5",
+      "name": "YmirPS5",
+      "filename": "YmirPS5-0.7.5-PPSA98567.zip",
+      "url": "https://github.com/Wamphyre/YmirPS5/releases/download/v0.7.5/YmirPS5-0.7.5-PPSA98567.zip",
+      "source": "https://github.com/Wamphyre/YmirPS5",
+      "author": "Wamphyre",
+      "description": "Sega Saturn emulator (Ymir) with USB disc drive support, Vulkan, FSR upscaling and frame generation, cheats and save states.",
+      "version": "v0.7.5",
+      "category": "Emulators",
+      "checksum": "341679651b5504ea757d782c9a639287742fd2cb6548991d81f7460352d26bf9",
+      "last_update": "2026-12-03T21:39:01Z"
+    },
+    {
+      "id": "jjburtenshaw-ymirstation-ps5",
+      "name": "YmirStation",
+      "filename": "YmirStation-PS5-v1.0.0.zip",
+      "url": "https://github.com/JJBurtenshaw/YmirStation-PS5/releases/download/v1.0.0/YmirStation-PS5-v1.0.0.zip",
+      "source": "https://github.com/JJBurtenshaw/YmirStation-PS5",
+      "author": "JJBurtenshaw",
+      "description": "Another port of the Ymir Sega Saturn emulator.",
+      "version": "v1.0.0",
+      "category": "Emulators",
+      "checksum": "70b30cd6c0d74854daff46c788e31bacfa1174bdcfc3353f2fe5f70b66902301",
+      "last_update": "2026-12-01T21:38:25Z"
     },
     {
       "id": "mastershivnath007-ytps5-sponsorblock",
