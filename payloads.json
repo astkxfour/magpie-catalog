@@ -458,15 +458,15 @@
     {
       "id": "strongt1me-ps5-cooling-system-center-pro",
       "name": "Cooling System Center",
-      "filename": "PS5_Cooling_System_Center_v2.5.3.elf",
-      "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.5.3/PS5_Cooling_System_Center_v2.5.3.elf",
+      "filename": "PS5_Cooling_System_Center_v2.5.4.elf",
+      "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.5.4/PS5_Cooling_System_Center_v2.5.4.elf",
       "source": "https://github.com/strongt1me/ps5-cooling-system-center-pro",
       "author": "strongt1me",
       "description": "Fan control and temperature monitoring with a browser app and a full-screen app.",
-      "version": "v2.5.3",
+      "version": "v2.5.4",
       "category": "System & Maintenance",
-      "checksum": "c361a8a5f618da2d9954ab649dc961d89fdae175806f3f30f770526161e35295",
-      "last_update": "2026-12-04T10:57:24Z"
+      "checksum": "1ecf5e069cf16be42a7a26573a40d34ef032f41486207e5e3d61304f464f6e3f",
+      "last_update": "2026-12-05T13:29:15Z"
     },
     {
       "id": "press5elect-crux2",
@@ -654,14 +654,14 @@
       "id": "x-f1reball-x-elf-launcher",
       "name": "ELF Launcher",
       "filename": "elf-launcher.elf",
-      "url": "https://github.com/X-F1REBALL-X/elf-launcher/releases/download/v2.1.6/elf-launcher.elf",
+      "url": "https://github.com/X-F1REBALL-X/elf-launcher/releases/download/v2.1.7/elf-launcher.elf",
       "source": "https://github.com/X-F1REBALL-X/elf-launcher",
       "author": "X-F1REBALL-X",
       "description": "Starts ELF payloads from a home screen tile or the browser.",
-      "version": "v2.1.6",
+      "version": "v2.1.7",
       "category": "Loaders & Managers",
-      "checksum": "5c4a9c3146cf7ac14ce0dab35358eb5ab9cd17c647735d9fcd0932913ac2a9d2",
-      "last_update": "2026-11-12T18:07:29Z"
+      "checksum": "0baa8d3c550250fba120aa5d583e90aa31bcf2b2fd2d763709085bbff41fa4d9",
+      "last_update": "2026-12-05T09:37:10Z"
     },
     {
       "id": "ps5-payload-dev-elfldr",
@@ -1304,14 +1304,14 @@
       "id": "delfus77-maxpack-ps5",
       "name": "MaxPack",
       "filename": "maxpack.elf",
-      "url": "https://github.com/DeLFuS77/maxpack-ps5/releases/download/v1.1.0/maxpack.elf",
+      "url": "https://github.com/DeLFuS77/maxpack-ps5/releases/download/v1.4.0/maxpack.elf",
       "source": "https://github.com/DeLFuS77/maxpack-ps5",
       "author": "DeLFuS77",
       "description": "Mounts, installs and plays your games, including .p5z packs played as they are without unpacking.",
-      "version": "v1.1.0",
+      "version": "v1.4.0",
       "category": "Game Tools",
-      "checksum": "3aad9ecdf055952049e4f930652de3c89e76bb89d86a497bffaf6ebec5a0e5a2",
-      "last_update": "2026-11-28T06:34:24Z"
+      "checksum": "7aeac38ee012ebdc9d600185d10b33cbfd7c2391db86e47dec23908f4599dd24",
+      "last_update": "2026-12-05T10:18:13Z"
     },
     {
       "id": "seregonwar-memdbg",
@@ -1888,15 +1888,15 @@
     {
       "id": "xxbneutzernamexx-ps5-cleanup",
       "name": "PS5 Cleanup",
-      "filename": "ps5cleanup_v1.4.elf",
-      "url": "https://github.com/xXBneutzerNameXx/PS5-Cleanup/releases/download/v1.4/ps5cleanup_v1.4.elf",
+      "filename": "ps5cleanup_v1.5.elf",
+      "url": "https://github.com/xXBneutzerNameXx/PS5-Cleanup/releases/download/v1.5/ps5cleanup_v1.5.elf",
       "source": "https://github.com/xXBneutzerNameXx/PS5-Cleanup",
       "author": "xXBneutzerNameXx",
       "description": "Cleans the console up like new, without reinstalling.",
-      "version": "v1.4",
+      "version": "v1.5",
       "category": "System & Maintenance",
-      "checksum": "b696f850b31dabd63b3942327a58c0ca65056bda8b3fe74c695e1792f80cb114",
-      "last_update": "2026-11-28T17:50:13Z"
+      "checksum": "ae0a35f9dfc7097ea5d7f2de3bb70b06376895fd77de9aae9570508c556476bb",
+      "last_update": "2026-12-05T10:09:36Z"
     },
     {
       "id": "junleb-ps5console",
@@ -1927,15 +1927,15 @@
     {
       "id": "quer3q-ps5-dump-forge",
       "name": "PS5 Dump Forge",
-      "filename": "ps5-dump-forge-0.6.1-ps5.elf",
-      "url": "https://github.com/quer3q/ps5-dump-forge/releases/download/v0.6.1/ps5-dump-forge-0.6.1-ps5.elf",
+      "filename": "ps5-dump-forge-0.6.2-ps5.elf",
+      "url": "https://github.com/quer3q/ps5-dump-forge/releases/download/v0.6.2/ps5-dump-forge-0.6.2-ps5.elf",
       "source": "https://github.com/quer3q/ps5-dump-forge",
       "author": "quer3q",
       "description": "Toolkit for working with game dumps, which also runs on the PS5 itself.",
-      "version": "v0.6.1",
+      "version": "v0.6.2",
       "category": "Game Tools",
-      "checksum": "58de06dfbdc47d31b5b920431fb81505a25776acb35f6276cd3f2b43a5385bac",
-      "last_update": "2026-11-29T12:24:33Z"
+      "checksum": "8923c555485134a77d1c860e998a279432a41d7ed39d29dcd0bd2f79caa152ec",
+      "last_update": "2026-12-05T13:57:38Z"
     },
     {
       "id": "marice-ps5-exporter",
@@ -2200,15 +2200,15 @@
     {
       "id": "phantomptr-ps5upload",
       "name": "ps5upload",
-      "filename": "ps5upload-13.1.3.elf",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.3/ps5upload-13.1.3.elf",
+      "filename": "ps5upload-13.1.6.elf",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.6/ps5upload-13.1.6.elf",
       "source": "https://github.com/phantomptr/ps5upload",
       "author": "phantomptr",
       "description": "Sends games, apps and homebrew to the console and manages it from a computer, phone or browser.",
-      "version": "v13.1.3",
+      "version": "v13.1.6",
       "category": "Files & Transfers",
-      "checksum": "135174cab1633a35aa0c34811cbd2b0a3b11346cb74d31a4890eb6de22f9a53a",
-      "last_update": "2026-12-04T22:39:27Z"
+      "checksum": "719e5faca9f8f55d20821bbf5da2d850abb10d0b3ab34e825ae03cfbbc48448e",
+      "last_update": "2026-12-05T14:15:39Z"
     },
     {
       "id": "brinootk-ps5x360",
