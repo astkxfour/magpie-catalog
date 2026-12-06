@@ -458,15 +458,15 @@
     {
       "id": "strongt1me-ps5-cooling-system-center-pro",
       "name": "Cooling System Center",
-      "filename": "PS5_Cooling_System_Center_v2.5.4.elf",
-      "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.5.4/PS5_Cooling_System_Center_v2.5.4.elf",
+      "filename": "PS5_Cooling_System_Center_v2.6.0.elf",
+      "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.6.0/PS5_Cooling_System_Center_v2.6.0.elf",
       "source": "https://github.com/strongt1me/ps5-cooling-system-center-pro",
       "author": "strongt1me",
       "description": "Fan control and temperature monitoring with a browser app and a full-screen app.",
-      "version": "v2.5.4",
+      "version": "v2.6.0",
       "category": "System & Maintenance",
-      "checksum": "1ecf5e069cf16be42a7a26573a40d34ef032f41486207e5e3d61304f464f6e3f",
-      "last_update": "2026-12-05T13:29:15Z"
+      "checksum": "ff96e6417f29904b0d6b84486010180705a8a70f25d7e9452fffdbb513efa289",
+      "last_update": "2026-12-05T20:18:58Z"
     },
     {
       "id": "press5elect-crux2",
@@ -1304,14 +1304,14 @@
       "id": "delfus77-maxpack-ps5",
       "name": "MaxPack",
       "filename": "maxpack.elf",
-      "url": "https://github.com/DeLFuS77/maxpack-ps5/releases/download/v1.4.0/maxpack.elf",
+      "url": "https://github.com/DeLFuS77/maxpack-ps5/releases/download/v1.4.1/maxpack.elf",
       "source": "https://github.com/DeLFuS77/maxpack-ps5",
       "author": "DeLFuS77",
       "description": "Mounts, installs and plays your games, including .p5z packs played as they are without unpacking.",
-      "version": "v1.4.0",
+      "version": "v1.4.1",
       "category": "Game Tools",
-      "checksum": "7aeac38ee012ebdc9d600185d10b33cbfd7c2391db86e47dec23908f4599dd24",
-      "last_update": "2026-12-05T10:18:13Z"
+      "checksum": "0b992ba7cd55dcbc57301315fc43004a485ecd944b876e2b29253a28ef096198",
+      "last_update": "2026-12-05T15:45:22Z"
     },
     {
       "id": "seregonwar-memdbg",
@@ -1668,14 +1668,14 @@
       "id": "xavyprod-git-pkg-mutant-shop",
       "name": "PKG Mutant Shop",
       "filename": "PKG-MUTANT-SHOP.elf",
-      "url": "https://github.com/XavyProd-Git/pkg-mutant-shop/releases/download/v4.0.0/PKG-MUTANT-SHOP.elf",
+      "url": "https://github.com/XavyProd-Git/pkg-mutant-shop/releases/download/v4.0.1/PKG-MUTANT-SHOP.elf",
       "source": "https://github.com/XavyProd-Git/pkg-mutant-shop",
       "author": "XavyProd-Git",
       "description": "Homebrew package manager and store front-end, usable from the console, a PC or a phone.",
-      "version": "v4.0.0",
+      "version": "v4.0.1",
       "category": "Game Tools",
-      "checksum": "b83bf0f620f6c59f9223dfd179483cbf7261d1ee751f9a041c08b1ba79f9fa8d",
-      "last_update": "2026-12-04T16:09:29Z"
+      "checksum": "f209d766199ec6c2b7d163422835d20b0c57cc04418191e955f9428f75a214a8",
+      "last_update": "2026-12-05T15:38:12Z"
     },
     {
       "id": "loopayeh-pkg-sender",
@@ -2200,15 +2200,15 @@
     {
       "id": "phantomptr-ps5upload",
       "name": "ps5upload",
-      "filename": "ps5upload-13.1.6.elf",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.6/ps5upload-13.1.6.elf",
+      "filename": "ps5upload-13.1.7.elf",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.7/ps5upload-13.1.7.elf",
       "source": "https://github.com/phantomptr/ps5upload",
       "author": "phantomptr",
       "description": "Sends games, apps and homebrew to the console and manages it from a computer, phone or browser.",
-      "version": "v13.1.6",
+      "version": "v13.1.7",
       "category": "Files & Transfers",
-      "checksum": "719e5faca9f8f55d20821bbf5da2d850abb10d0b3ab34e825ae03cfbbc48448e",
-      "last_update": "2026-12-05T14:15:39Z"
+      "checksum": "b8d29139a03fba5c811c8bd429b449f42dcc55b858a4d62824133cceb11319de",
+      "last_update": "2026-12-05T19:57:54Z"
     },
     {
       "id": "brinootk-ps5x360",
@@ -2525,15 +2525,15 @@
     {
       "id": "mistertemaki-snes9xps5",
       "name": "Snes9x",
-      "filename": "Snes9xPS5-v2.11.elf",
-      "url": "https://github.com/MisterTemaki/snes9xPS5/releases/download/v2.11/Snes9xPS5-v2.11.elf",
+      "filename": "Snes9xPS5-v2.12.elf",
+      "url": "https://github.com/MisterTemaki/snes9xPS5/releases/download/v2.12/Snes9xPS5-v2.12.elf",
       "source": "https://github.com/MisterTemaki/snes9xPS5",
       "author": "MisterTemaki",
       "description": "Super Nintendo emulator (Snes9x) as a native app.",
-      "version": "v2.11",
+      "version": "v2.12",
       "category": "Emulators",
-      "checksum": "bb3d2fcb53500551bf9b0314444939fee08970c29ef11f07bbe12737bd8c9c83",
-      "last_update": "2026-10-31T13:38:26Z"
+      "checksum": "2a7143dfe4c8c4071a1e7e50c59e841c8ff68dc15e1342c92bcd2788be10cfd3",
+      "last_update": "2026-12-05T21:31:20Z"
     },
     {
       "id": "hebiii994-ps5-solobridge",
@@ -2850,14 +2850,14 @@
     {
       "id": "voxdon3-vox-launcher",
       "name": "VoX Launcher",
-      "filename": "vox-launcher.elf",
-      "url": "https://github.com/VoxDon3/vox-launcher/releases/download/v1.1.0/vox-launcher.elf",
+      "filename": "Vox.Launcher.elf",
+      "url": "https://github.com/VoxDon3/vox-launcher/releases/download/v1.1.0/Vox.Launcher.elf",
       "source": "https://github.com/VoxDon3/vox-launcher",
       "author": "VoxDon3",
       "description": "Payload launcher with a web UI.",
       "version": "v1.1.0",
       "category": "Loaders & Managers",
-      "checksum": "0fb2f275caba10c1d6f9341973cf34780ebdad2a1c9f062976282f78b3adeb97",
+      "checksum": "1dfb4b0068cceba38899e59f6d6113b237a4175a8bb2a7aa4d7508d40258e06e",
       "last_update": "2026-11-27T13:48:16Z"
     },
     {
