@@ -965,15 +965,15 @@
     {
       "id": "x-f1reball-x-hearbridge-ps5",
       "name": "HearBridge",
-      "filename": "HearBridge-1.4.3.elf",
-      "url": "https://github.com/X-F1REBALL-X/HearBridge-PS5/releases/download/v1.4.3/HearBridge-1.4.3.elf",
+      "filename": "HearBridge-1.4.4.elf",
+      "url": "https://github.com/X-F1REBALL-X/HearBridge-PS5/releases/download/v1.4.4/HearBridge-1.4.4.elf",
       "source": "https://github.com/X-F1REBALL-X/HearBridge-PS5",
       "author": "X-F1REBALL-X",
       "description": "Game audio on any Bluetooth headphones or earbuds.",
-      "version": "v1.4.3",
+      "version": "v1.4.4",
       "category": "Audio & Bluetooth",
-      "checksum": "cc3ed39ee208ab76d0da2b3e99596a7037474f6d7238f98452c23130bdc7f379",
-      "last_update": "2026-11-19T19:48:23Z"
+      "checksum": "25ae2e73a2ec0627c4d45f61a5f7c420fe688cbb4a7de2cf4167764d95d0f3d8",
+      "last_update": "2026-12-06T17:04:11Z"
     },
     {
       "id": "x-f1reball-x-hearbridge-browser",
@@ -1551,14 +1551,14 @@
       "id": "0xz3n0x-orangehud",
       "name": "OrangeHUD",
       "filename": "OrangeHUD.elf",
-      "url": "https://github.com/0xZ3n0x/orangehud/releases/download/v1.0.0/OrangeHUD.elf",
+      "url": "https://github.com/0xZ3n0x/orangehud/releases/download/v1.2.0/OrangeHUD.elf",
       "source": "https://github.com/0xZ3n0x/orangehud",
       "author": "0xZ3n0x",
       "description": "MangoHud-style performance overlay.",
-      "version": "v1.0.0",
+      "version": "v1.2.0",
       "category": "Customisation",
-      "checksum": "b27e9456060db84d3ab99486cda943c2f68e8836d1d0c7c1439b71b4ab1c81e5",
-      "last_update": "2026-11-06T17:48:05Z"
+      "checksum": "d88b6ee16fc81dad6432dca1928b325128c4851601303978c65d332dbaa209b2",
+      "last_update": "2026-12-06T20:22:55Z"
     },
     {
       "id": "saawant12-orbit-play-ps5",
@@ -1719,15 +1719,15 @@
     {
       "id": "leolobato-playden-ps5",
       "name": "Playden",
-      "filename": "playden-ps5-0.12.0.zip",
-      "url": "https://github.com/leolobato/playden-ps5/releases/download/v0.12.0/playden-ps5-0.12.0.zip",
+      "filename": "playden-ps5-0.13.0.zip",
+      "url": "https://github.com/leolobato/playden-ps5/releases/download/v0.13.0/playden-ps5-0.13.0.zip",
       "source": "https://github.com/leolobato/playden-ps5",
       "author": "leolobato",
       "description": "Runs your own Steam games on the PS5: sign in, download Windows games and play each through Wine as its own title.",
-      "version": "v0.12.0",
+      "version": "v0.13.0",
       "category": "Emulators",
-      "checksum": "05c620fe9e6ce3b6efd08631df64a1912bf74097d21f40a57f51647070477a1f",
-      "last_update": "2026-11-27T09:24:33Z"
+      "checksum": "c540010826d020f73d2a7815a2cf1428b565a6cee570e0480790f0b2c5889f75",
+      "last_update": "2026-12-06T19:06:31Z"
     },
     {
       "id": "fggstore-fgg-playpods",
@@ -2200,15 +2200,15 @@
     {
       "id": "phantomptr-ps5upload",
       "name": "ps5upload",
-      "filename": "ps5upload-13.1.8.elf",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.8/ps5upload-13.1.8.elf",
+      "filename": "ps5upload-13.1.10.elf",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.10/ps5upload-13.1.10.elf",
       "source": "https://github.com/phantomptr/ps5upload",
       "author": "phantomptr",
       "description": "Sends games, apps and homebrew to the console and manages it from a computer, phone or browser.",
-      "version": "v13.1.8",
+      "version": "v13.1.10",
       "category": "Files & Transfers",
-      "checksum": "c763621f2e606c2a5e93da3611bfe71459d17342d24064e2db060e3d320756b4",
-      "last_update": "2026-12-06T01:47:56Z"
+      "checksum": "6bf0789e619a249e8fdc6af278491859c63810b75bdb391ea5fa8cb622e975ed",
+      "last_update": "2026-12-06T15:51:37Z"
     },
     {
       "id": "brinootk-ps5x360",
@@ -2811,28 +2811,28 @@
     {
       "id": "hsgod-ps5-fpsunlocker-gta6",
       "name": "ViceTuner (GTA VI)",
-      "filename": "ViceTuner_v2.0.0.elf",
-      "url": "https://github.com/HSgod/ps5-fpsunlocker-gta6/releases/download/v2.0.0/ViceTuner_v2.0.0.elf",
+      "filename": "ViceTuner_v2.1.0.elf",
+      "url": "https://github.com/HSgod/ps5-fpsunlocker-gta6/releases/download/v2.1.0/ViceTuner_v2.1.0.elf",
       "source": "https://github.com/HSgod/ps5-fpsunlocker-gta6",
       "author": "HSgod",
       "description": "Frame rate unlock, frame generation and extra options for GTA VI.",
-      "version": "v2.0.0",
+      "version": "v2.1.0",
       "category": "Game Tools",
-      "checksum": "a1053262b03730a0854be070f61cda08379a4201955bb2c2e248714b1ccfaba5",
-      "last_update": "2026-12-04T07:44:46Z"
+      "checksum": "96fa56c7915721136f6270efa15aefb833fe765363f57b12b42246f78c16a505",
+      "last_update": "2026-12-06T09:57:50Z"
     },
     {
       "id": "bps2414-visor-ps5",
       "name": "Visor",
       "filename": "visor.elf",
-      "url": "https://github.com/bps2414/visor-ps5/releases/download/v0.2.1/visor.elf",
+      "url": "https://github.com/bps2414/visor-ps5/releases/download/v0.3.0/visor.elf",
       "source": "https://github.com/bps2414/visor-ps5",
       "author": "bps2414",
       "description": "Mirrors a Meta Quest 2 headset to the TV over Wi-Fi, with no PC in between.",
-      "version": "v0.2.1",
+      "version": "v0.3.0",
       "category": "Media & Apps",
-      "checksum": "629c2bc4486ac5b7fb2de5c021a78edc41f246a78d8f455fb983d01441a00924",
-      "last_update": "2026-10-11T21:37:51Z"
+      "checksum": "cec6030d4802778f80621a2d9a664328babe0936b1398822075c1014e952930e",
+      "last_update": "2026-12-06T16:37:13Z"
     },
     {
       "id": "zizc3-vlc",
@@ -2928,15 +2928,15 @@
     {
       "id": "owendswang-wfm-7zip-helper",
       "name": "WFM 7-Zip Helper",
-      "filename": "wfm-7zip-helper-v26.04-0.elf",
-      "url": "https://github.com/owendswang/wfm-7zip-helper/releases/download/v26.04-0/wfm-7zip-helper-v26.04-0.elf",
+      "filename": "wfm-7zip-helper-v26.06-0.elf",
+      "url": "https://github.com/owendswang/wfm-7zip-helper/releases/download/v26.06-0/wfm-7zip-helper-v26.06-0.elf",
       "source": "https://github.com/owendswang/wfm-7zip-helper",
       "author": "owendswang",
       "description": "7-Zip extraction helper for Web File Manager.",
-      "version": "v26.04-0",
+      "version": "v26.06-0",
       "category": "Files & Transfers",
-      "checksum": "6acc2972d358dfc92b5ac66cf8cb9ca8613c096bde56ce790077a6831fb17825",
-      "last_update": "2026-10-22T15:27:06Z"
+      "checksum": "61d75c566a6dfa9e61f1bcbc3992a5ea19d00e52f2477772d46612e85b44573d",
+      "last_update": "2026-12-06T18:19:50Z"
     },
     {
       "id": "slashbot28-ps5-xbox360-wireless-receiver",
