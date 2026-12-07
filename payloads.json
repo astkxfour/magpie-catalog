@@ -913,15 +913,15 @@
     {
       "id": "mistertemaki-genplusgxps5",
       "name": "Genesis Plus GX",
-      "filename": "GenesisPlusGXPS5-v2.2.2-PPSA99921.zip",
-      "url": "https://github.com/MisterTemaki/genplusgxPS5/releases/download/v2.2.2/GenesisPlusGXPS5-v2.2.2-PPSA99921.zip",
+      "filename": "GenesisPlusGXPS5-v2.4.0-PPSA99921.zip",
+      "url": "https://github.com/MisterTemaki/genplusgxPS5/releases/download/v2.4.0/GenesisPlusGXPS5-v2.4.0-PPSA99921.zip",
       "source": "https://github.com/MisterTemaki/genplusgxPS5",
       "author": "MisterTemaki",
       "description": "Mega Drive / Genesis, Sega CD, Master System and Game Gear emulator.",
-      "version": "v2.2.2",
+      "version": "v2.4.0",
       "category": "Emulators",
-      "checksum": "8c2b7224a3bef5e6ba3756d5b8a6a088ae72fe51adeb316a311de9c4b88b4ed9",
-      "last_update": "2026-11-29T14:55:24Z"
+      "checksum": "4116820711a118d011370b7194abcaac992672cf615d84b4e675e0e1375f3428",
+      "last_update": "2026-12-06T21:38:54Z"
     },
     {
       "id": "rynmrde-ghost-tooth-ui",
@@ -1252,14 +1252,14 @@
       "id": "lilpez-lpz-framegen",
       "name": "LPZ Framegen",
       "filename": "lpz_framegen.elf",
-      "url": "https://github.com/Lilpez/LPZ-Framegen/releases/download/v1.3.3/lpz_framegen.elf",
+      "url": "https://github.com/Lilpez/LPZ-Framegen/releases/download/v1.3.4/lpz_framegen.elf",
       "source": "https://github.com/Lilpez/LPZ-Framegen",
       "author": "Lilpez",
       "description": "Frame generation that takes one specific title (PPSA38500) from 30 to 60 FPS.",
-      "version": "v1.3.3",
+      "version": "v1.3.4",
       "category": "Game Tools",
-      "checksum": "5eec7e41b02d955b07a0c2c146a424a6ba47f5770d4c8f8e2ed782cbdfada04b",
-      "last_update": "2026-12-03T18:44:00Z"
+      "checksum": "54c70f0a5ffacb02e5ee70db0d74e5b5532d6145d340924e58ab57699865c635",
+      "last_update": "2026-12-07T00:13:36Z"
     },
     {
       "id": "theghostonline-ps5-lz4-compression",
@@ -1525,14 +1525,14 @@
       "id": "aydencharles-onionhen",
       "name": "OnionHEN",
       "filename": "OnionHEN.elf",
-      "url": "https://github.com/aydencharles/onionHEN/releases/download/v1.0.0-beta2/OnionHEN.elf",
+      "url": "https://github.com/aydencharles/onionHEN/releases/download/v1.0.0-beta3/OnionHEN.elf",
       "source": "https://github.com/aydencharles/onionHEN",
       "author": "aydencharles",
       "description": "A homebrew enabler for jailbroken PS5s, an alternative to etaHEN.",
-      "version": "v1.0.0-beta2",
+      "version": "v1.0.0-beta3",
       "category": "Jailbreak & HEN",
-      "checksum": "1b9d2714729440f52a9e637f626027fa3ccfc8f3ebd56c723095ad4d6b31b922",
-      "last_update": "2026-12-03T14:07:32Z"
+      "checksum": "a9c75ee700950cfc1ed29639b7a6200ae9b2c0c43e20c832f8f594c7e3b1f6d8",
+      "last_update": "2026-12-07T05:02:28Z"
     },
     {
       "id": "marcelorsdd-openpsapp",
@@ -2200,15 +2200,15 @@
     {
       "id": "phantomptr-ps5upload",
       "name": "ps5upload",
-      "filename": "ps5upload-13.1.10.elf",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.10/ps5upload-13.1.10.elf",
+      "filename": "ps5upload-13.1.12.elf",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.12/ps5upload-13.1.12.elf",
       "source": "https://github.com/phantomptr/ps5upload",
       "author": "phantomptr",
       "description": "Sends games, apps and homebrew to the console and manages it from a computer, phone or browser.",
-      "version": "v13.1.10",
+      "version": "v13.1.12",
       "category": "Files & Transfers",
-      "checksum": "6bf0789e619a249e8fdc6af278491859c63810b75bdb391ea5fa8cb622e975ed",
-      "last_update": "2026-12-06T15:51:37Z"
+      "checksum": "0f64c1cc9f638e5945f89d95092b0620a44d48cb97821db0fa3cb4acc2ff241d",
+      "last_update": "2026-12-07T06:37:25Z"
     },
     {
       "id": "brinootk-ps5x360",
@@ -2876,15 +2876,15 @@
     {
       "id": "owendswang-ps5-web-file-manager",
       "name": "Web File Manager",
-      "filename": "web-file-mgr-v1.15.elf",
-      "url": "https://github.com/owendswang/ps5-web-file-manager/releases/download/v1.15/web-file-mgr-v1.15.elf",
+      "filename": "web-file-mgr-v1.15b.elf",
+      "url": "https://github.com/owendswang/ps5-web-file-manager/releases/download/v1.15b/web-file-mgr-v1.15b.elf",
       "source": "https://github.com/owendswang/ps5-web-file-manager",
       "author": "owendswang",
       "description": "File manager with a web UI: browse, copy, move, upload and unpack.",
-      "version": "v1.15",
+      "version": "v1.15b",
       "category": "Files & Transfers",
-      "checksum": "a3527dff53bfc783b4321ae42a8a691944f8d7ac4246c2a3c46ea31b6dc1d4ff",
-      "last_update": "2026-11-26T14:19:41Z"
+      "checksum": "3acdc0dd415ba6929fdca84d8c6698d92c72111847aae3f27c5a698d0235d8b5",
+      "last_update": "2026-12-07T04:59:34Z"
     },
     {
       "id": "itsplk-ps5-webkit-autoloader",
