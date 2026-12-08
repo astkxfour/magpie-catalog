@@ -1388,7 +1388,7 @@
       "description": "Hardened nanoDNS alternative for 13.60 with a large built-in rule set and DNS failover.",
       "version": "v0.4-13.60.4",
       "category": "Network & Remote",
-      "checksum": "abf3c18274acd01fc270dda23db5679da7444937c169accaccd1bbed7cc065c3",
+      "checksum": "76405103421879f55e5cd1d26143700099dbde1577d6561343456e91096d6418",
       "last_update": "2026-11-28T15:32:20Z"
     },
     {
@@ -1408,14 +1408,14 @@
       "id": "gasb07-neoenabler",
       "name": "NeoEnabler",
       "filename": "neo-manager.elf",
-      "url": "https://github.com/gasb07/NeoEnabler/releases/download/0.7.0/neo-manager.elf",
+      "url": "https://github.com/gasb07/NeoEnabler/releases/download/v0.8.0/neo-manager.elf",
       "source": "https://github.com/gasb07/NeoEnabler",
       "author": "gasb07",
       "description": "Lets PS4 games without PS4 Pro support take PS Patch System patches that unlock higher resolutions.",
-      "version": "0.7.0",
+      "version": "v0.8.0",
       "category": "Game Tools",
-      "checksum": "4195e02fa9f1d3d6ecacdf37149db1ba4ba3e6261d6a10d47d3c92b56ce9d4c6",
-      "last_update": "2026-11-16T10:20:02Z"
+      "checksum": "1004116f467bad96c75623f1992317cc55c6196db0cd72830a3a5369fa554852",
+      "last_update": "2026-12-08T05:39:14Z"
     },
     {
       "id": "zerodayofficial-noupdate",
@@ -1485,15 +1485,15 @@
     {
       "id": "press5elect-ogbox",
       "name": "OGBox",
-      "filename": "OGBox-v1.0.8.zip",
-      "url": "https://github.com/Press5elect/OGBox/releases/download/v1.0.8/OGBox-v1.0.8.zip",
+      "filename": "OGBox-v1.0.9.zip",
+      "url": "https://github.com/Press5elect/OGBox/releases/download/v1.0.9/OGBox-v1.0.9.zip",
       "source": "https://github.com/Press5elect/OGBox",
       "author": "Press5elect",
       "description": "Original Xbox emulator.",
-      "version": "v1.0.8",
+      "version": "v1.0.9",
       "category": "Emulators",
-      "checksum": "7584546ba08ed52d57d8c076a0b81c2e102833772e1da4a31636b1e66df173ab",
-      "last_update": "2026-12-07T10:57:20Z"
+      "checksum": "71a9bbc89d3d257bae74ef4653d94348ea0b183c7271716babc2e665b8956f6a",
+      "last_update": "2026-12-08T09:55:38Z"
     },
     {
       "id": "thecriicom-omega-dashboard",
@@ -1824,14 +1824,14 @@
       "id": "illusionyy-ps-patch-system",
       "name": "PS Patch System",
       "filename": "patch-bundle-loader-prospero.elf",
-      "url": "https://github.com/illusionyy/ps-patch-system/releases/download/38108724867/patch-bundle-loader-prospero.elf",
+      "url": "https://github.com/illusionyy/ps-patch-system/releases/download/48007192576/patch-bundle-loader-prospero.elf",
       "source": "https://github.com/illusionyy/ps-patch-system",
       "author": "illusionyy",
       "description": "Patching system for PS4 and PS5 apps: loads patch bundles into games as they start.",
-      "version": "38108724867",
+      "version": "48007192576",
       "category": "Game Tools",
-      "checksum": "10d8636e1b0f07f3f046aadb5c050a24ed9b0fae3585ec29a1ecabec07035589",
-      "last_update": "2026-10-11T03:33:58Z"
+      "checksum": "9d0efb2f842ae820b378199269253a008cde8c303dd4494a15c9fc48ad9db489",
+      "last_update": "2026-12-08T07:05:21Z"
     },
     {
       "id": "mounirhero-ps-play",
@@ -2200,15 +2200,15 @@
     {
       "id": "phantomptr-ps5upload",
       "name": "ps5upload",
-      "filename": "ps5upload-13.1.14.elf",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.14/ps5upload-13.1.14.elf",
+      "filename": "ps5upload-13.1.18.elf",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.18/ps5upload-13.1.18.elf",
       "source": "https://github.com/phantomptr/ps5upload",
       "author": "phantomptr",
       "description": "Sends games, apps and homebrew to the console and manages it from a computer, phone or browser.",
-      "version": "v13.1.14",
+      "version": "v13.1.18",
       "category": "Files & Transfers",
-      "checksum": "a4191c475f291b91985d7c0c7365cb6dd783bcb06a4098a548b135aeb42ea629",
-      "last_update": "2026-12-07T21:55:10Z"
+      "checksum": "3a6380953e4b81642b08e9886f658ba76ebd34c88d408c1f262b52e36b85dfe5",
+      "last_update": "2026-12-08T13:34:08Z"
     },
     {
       "id": "brinootk-ps5x360",
@@ -2552,14 +2552,14 @@
       "id": "diyforfun-sono-ps5",
       "name": "Sono",
       "filename": "sono.elf",
-      "url": "https://github.com/diyforfun/Sono-PS5/releases/download/v0.1.3/sono.elf",
+      "url": "https://github.com/diyforfun/Sono-PS5/releases/download/v0.1.5/sono.elf",
       "source": "https://github.com/diyforfun/Sono-PS5",
       "author": "diyforfun",
       "description": "Minimal Bluetooth audio with a one-page web UI, for the built-in chip or a USB adapter (Chinese UI).",
-      "version": "v0.1.3",
+      "version": "v0.1.5",
       "category": "Audio & Bluetooth",
-      "checksum": "a286a938730c112d7f07e4e3048b2bf74ec8fe1f4c6a61045c0f3faa3cbb2829",
-      "last_update": "2026-12-07T14:59:13Z"
+      "checksum": "cec59c786d4b702b1eaace066ac94989784bc741c70cef8cf3b5aa616f42afed",
+      "last_update": "2026-12-08T04:48:39Z"
     },
     {
       "id": "xnos666-soundbridge-ps5",
