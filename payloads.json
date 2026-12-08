@@ -458,15 +458,15 @@
     {
       "id": "strongt1me-ps5-cooling-system-center-pro",
       "name": "Cooling System Center",
-      "filename": "PS5_Cooling_System_Center_v2.6.0.elf",
-      "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.6.0/PS5_Cooling_System_Center_v2.6.0.elf",
+      "filename": "PS5_Cooling_System_Center_v2.7.0.elf",
+      "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.7.0/PS5_Cooling_System_Center_v2.7.0.elf",
       "source": "https://github.com/strongt1me/ps5-cooling-system-center-pro",
       "author": "strongt1me",
       "description": "Fan control and temperature monitoring with a browser app and a full-screen app.",
-      "version": "v2.6.0",
+      "version": "v2.7.0",
       "category": "System & Maintenance",
-      "checksum": "ff96e6417f29904b0d6b84486010180705a8a70f25d7e9452fffdbb513efa289",
-      "last_update": "2026-12-05T20:18:58Z"
+      "checksum": "24c45096ba378b3818cf96523098c06ac5f8a8f6830117e7ece245f3b77604b5",
+      "last_update": "2026-12-08T01:04:36Z"
     },
     {
       "id": "press5elect-crux2",
@@ -1252,14 +1252,14 @@
       "id": "lilpez-lpz-framegen",
       "name": "LPZ Framegen",
       "filename": "lpz_framegen.elf",
-      "url": "https://github.com/Lilpez/LPZ-Framegen/releases/download/v1.3.4/lpz_framegen.elf",
+      "url": "https://github.com/Lilpez/LPZ-Framegen/releases/download/v1.3.6/lpz_framegen.elf",
       "source": "https://github.com/Lilpez/LPZ-Framegen",
       "author": "Lilpez",
       "description": "Frame generation that takes one specific title (PPSA38500) from 30 to 60 FPS.",
-      "version": "v1.3.4",
+      "version": "v1.3.6",
       "category": "Game Tools",
-      "checksum": "54c70f0a5ffacb02e5ee70db0d74e5b5532d6145d340924e58ab57699865c635",
-      "last_update": "2026-12-07T00:13:36Z"
+      "checksum": "87f1f738122a23fc37b543da516c816c67ddd1788959be7d8dcc67bf00b6e0fa",
+      "last_update": "2026-12-08T01:35:21Z"
     },
     {
       "id": "theghostonline-ps5-lz4-compression",
@@ -1304,14 +1304,14 @@
       "id": "delfus77-maxpack-ps5",
       "name": "MaxPack",
       "filename": "maxpack.elf",
-      "url": "https://github.com/DeLFuS77/maxpack-ps5/releases/download/v1.4.1/maxpack.elf",
+      "url": "https://github.com/DeLFuS77/maxpack-ps5/releases/download/v1.5.0/maxpack.elf",
       "source": "https://github.com/DeLFuS77/maxpack-ps5",
       "author": "DeLFuS77",
       "description": "Mounts, installs and plays your games, including .p5z packs played as they are without unpacking.",
-      "version": "v1.4.1",
+      "version": "v1.5.0",
       "category": "Game Tools",
-      "checksum": "0b992ba7cd55dcbc57301315fc43004a485ecd944b876e2b29253a28ef096198",
-      "last_update": "2026-12-05T15:45:22Z"
+      "checksum": "eca276c266873a3bfae5c0f2fe444406c248a63cbb6512b2ec97e97ea5e578a7",
+      "last_update": "2026-12-07T13:21:39Z"
     },
     {
       "id": "seregonwar-memdbg",
@@ -1485,15 +1485,15 @@
     {
       "id": "press5elect-ogbox",
       "name": "OGBox",
-      "filename": "OGBox-v1.0.7.zip",
-      "url": "https://github.com/Press5elect/OGBox/releases/download/v1.0.7/OGBox-v1.0.7.zip",
+      "filename": "OGBox-v1.0.8.zip",
+      "url": "https://github.com/Press5elect/OGBox/releases/download/v1.0.8/OGBox-v1.0.8.zip",
       "source": "https://github.com/Press5elect/OGBox",
       "author": "Press5elect",
       "description": "Original Xbox emulator.",
-      "version": "v1.0.7",
+      "version": "v1.0.8",
       "category": "Emulators",
-      "checksum": "1081b8e55012102a31e7c97662f29582a03ecc05918bd1ce260ab36a6c189c22",
-      "last_update": "2026-12-06T03:20:08Z"
+      "checksum": "7584546ba08ed52d57d8c076a0b81c2e102833772e1da4a31636b1e66df173ab",
+      "last_update": "2026-12-07T10:57:20Z"
     },
     {
       "id": "thecriicom-omega-dashboard",
@@ -1888,15 +1888,15 @@
     {
       "id": "xxbneutzernamexx-ps5-cleanup",
       "name": "PS5 Cleanup",
-      "filename": "ps5cleanup_v1.5.elf",
-      "url": "https://github.com/xXBneutzerNameXx/PS5-Cleanup/releases/download/v1.5/ps5cleanup_v1.5.elf",
+      "filename": "ps5cleanup_v1.6.elf",
+      "url": "https://github.com/xXBneutzerNameXx/PS5-Cleanup/releases/download/v1.6/ps5cleanup_v1.6.elf",
       "source": "https://github.com/xXBneutzerNameXx/PS5-Cleanup",
       "author": "xXBneutzerNameXx",
       "description": "Cleans the console up like new, without reinstalling.",
-      "version": "v1.5",
+      "version": "v1.6",
       "category": "System & Maintenance",
-      "checksum": "ae0a35f9dfc7097ea5d7f2de3bb70b06376895fd77de9aae9570508c556476bb",
-      "last_update": "2026-12-05T10:09:36Z"
+      "checksum": "41e4bea53f211b99a5611d82a7c77ff356d89849a141833380307e2be1b36e81",
+      "last_update": "2026-12-07T21:57:14Z"
     },
     {
       "id": "junleb-ps5console",
@@ -2200,15 +2200,15 @@
     {
       "id": "phantomptr-ps5upload",
       "name": "ps5upload",
-      "filename": "ps5upload-13.1.12.elf",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.12/ps5upload-13.1.12.elf",
+      "filename": "ps5upload-13.1.14.elf",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.14/ps5upload-13.1.14.elf",
       "source": "https://github.com/phantomptr/ps5upload",
       "author": "phantomptr",
       "description": "Sends games, apps and homebrew to the console and manages it from a computer, phone or browser.",
-      "version": "v13.1.12",
+      "version": "v13.1.14",
       "category": "Files & Transfers",
-      "checksum": "0f64c1cc9f638e5945f89d95092b0620a44d48cb97821db0fa3cb4acc2ff241d",
-      "last_update": "2026-12-07T06:37:25Z"
+      "checksum": "a4191c475f291b91985d7c0c7365cb6dd783bcb06a4098a548b135aeb42ea629",
+      "last_update": "2026-12-07T21:55:10Z"
     },
     {
       "id": "brinootk-ps5x360",
@@ -2552,14 +2552,14 @@
       "id": "diyforfun-sono-ps5",
       "name": "Sono",
       "filename": "sono.elf",
-      "url": "https://github.com/diyforfun/Sono-PS5/releases/download/v0.1.2/sono.elf",
+      "url": "https://github.com/diyforfun/Sono-PS5/releases/download/v0.1.3/sono.elf",
       "source": "https://github.com/diyforfun/Sono-PS5",
       "author": "diyforfun",
       "description": "Minimal Bluetooth audio with a one-page web UI, for the built-in chip or a USB adapter (Chinese UI).",
-      "version": "v0.1.2",
+      "version": "v0.1.3",
       "category": "Audio & Bluetooth",
-      "checksum": "db87575829dd836c7d27a9b3d93b8c207a2b577555ae44331ad1d5a0a18e9f2d",
-      "last_update": "2026-12-03T17:01:43Z"
+      "checksum": "a286a938730c112d7f07e4e3048b2bf74ec8fe1f4c6a61045c0f3faa3cbb2829",
+      "last_update": "2026-12-07T14:59:13Z"
     },
     {
       "id": "xnos666-soundbridge-ps5",
@@ -2811,15 +2811,15 @@
     {
       "id": "hsgod-ps5-fpsunlocker-gta6",
       "name": "ViceTuner (GTA VI)",
-      "filename": "ViceTuner_v2.1.0.elf",
-      "url": "https://github.com/HSgod/ps5-fpsunlocker-gta6/releases/download/v2.1.0/ViceTuner_v2.1.0.elf",
+      "filename": "ViceTuner_v2.1.1.elf",
+      "url": "https://github.com/HSgod/ps5-fpsunlocker-gta6/releases/download/v2.1.1/ViceTuner_v2.1.1.elf",
       "source": "https://github.com/HSgod/ps5-fpsunlocker-gta6",
       "author": "HSgod",
       "description": "Frame rate unlock, frame generation and extra options for GTA VI.",
-      "version": "v2.1.0",
+      "version": "v2.1.1",
       "category": "Game Tools",
-      "checksum": "96fa56c7915721136f6270efa15aefb833fe765363f57b12b42246f78c16a505",
-      "last_update": "2026-12-06T09:57:50Z"
+      "checksum": "8378200a9e42f173d530dd6a0f5ba1970518712f2a8f32e0c2dc1cb53661e639",
+      "last_update": "2026-12-07T10:42:26Z"
     },
     {
       "id": "bps2414-visor-ps5",
@@ -2889,15 +2889,15 @@
     {
       "id": "itsplk-ps5-webkit-autoloader",
       "name": "WebKit Autoloader",
-      "filename": "webkit-autoloader-installer_v0.8.4.elf",
-      "url": "https://github.com/itsPLK/ps5-webkit-autoloader/releases/download/v0.8.4/webkit-autoloader-installer_v0.8.4.elf",
+      "filename": "webkit-autoloader-installer_v0.9.0.elf",
+      "url": "https://github.com/itsPLK/ps5-webkit-autoloader/releases/download/v0.9.0/webkit-autoloader-installer_v0.9.0.elf",
       "source": "https://github.com/itsPLK/ps5-webkit-autoloader",
       "author": "itsPLK",
       "description": "Jailbreaks the console from its web browser and loads the payloads listed in autoload.txt, automatically, from a home screen icon.",
-      "version": "v0.8.4",
+      "version": "v0.9.0",
       "category": "Loaders & Managers",
-      "checksum": "6224b1d4e221b3dcae1f198883ee998f16c824e518112e64189c5d1d376ed8d6",
-      "last_update": "2026-11-23T01:00:21Z"
+      "checksum": "64a06c787918d2eb8822545e98a8a187dee3e3a21d5e2485c30512719300fdbe",
+      "last_update": "2026-12-07T17:53:09Z"
     },
     {
       "id": "ps5-payload-dev-websrv",
@@ -2968,14 +2968,14 @@
       "id": "zizc3-xps360",
       "name": "XPS360",
       "filename": "PPSA93442.zip",
-      "url": "https://github.com/ZiZc3/XPS360/releases/download/v1.4/PPSA93442.zip",
+      "url": "https://github.com/ZiZc3/XPS360/releases/download/v1.5/PPSA93442.zip",
       "source": "https://github.com/ZiZc3/XPS360",
       "author": "ZiZc3",
       "description": "Xbox 360 emulator based on Xenia Edge.",
-      "version": "v1.4",
+      "version": "v1.5",
       "category": "Emulators",
-      "checksum": "13d528adfdbfd790495aba0b2b47ec8b4b9e9bd0b0655fa471c6c0818b259c6c",
-      "last_update": "2026-12-04T19:53:46Z"
+      "checksum": "eb43876cedffd8efe8b4482e76bd6e62a902d2f16c43e519a2d56a10b9d99196",
+      "last_update": "2026-12-07T21:26:47Z"
     },
     {
       "id": "ramalhoboss-xps5",
@@ -3019,15 +3019,15 @@
     {
       "id": "wamphyre-ymirps5",
       "name": "YmirPS5",
-      "filename": "YmirPS5-0.7.5-PPSA98567.zip",
-      "url": "https://github.com/Wamphyre/YmirPS5/releases/download/v0.7.5/YmirPS5-0.7.5-PPSA98567.zip",
+      "filename": "YmirPS5-0.7.6-PPSA98567.zip",
+      "url": "https://github.com/Wamphyre/YmirPS5/releases/download/v0.7.6/YmirPS5-0.7.6-PPSA98567.zip",
       "source": "https://github.com/Wamphyre/YmirPS5",
       "author": "Wamphyre",
       "description": "Sega Saturn emulator (Ymir) with USB disc drive support, Vulkan, FSR upscaling and frame generation, cheats and save states.",
-      "version": "v0.7.5",
+      "version": "v0.7.6",
       "category": "Emulators",
-      "checksum": "341679651b5504ea757d782c9a639287742fd2cb6548991d81f7460352d26bf9",
-      "last_update": "2026-12-03T21:39:01Z"
+      "checksum": "e06e625de583843220a27044e3cc7a9bceb834d4756e0e561fdb860b5de55179",
+      "last_update": "2026-12-07T13:44:37Z"
     },
     {
       "id": "jjburtenshaw-ymirstation-ps5",
