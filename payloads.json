@@ -458,15 +458,15 @@
     {
       "id": "strongt1me-ps5-cooling-system-center-pro",
       "name": "Cooling System Center",
-      "filename": "PS5_Cooling_System_Center_v2.7.0.elf",
-      "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.7.0/PS5_Cooling_System_Center_v2.7.0.elf",
+      "filename": "PS5_Cooling_System_Center_v2.8.0.elf",
+      "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.8.0/PS5_Cooling_System_Center_v2.8.0.elf",
       "source": "https://github.com/strongt1me/ps5-cooling-system-center-pro",
       "author": "strongt1me",
       "description": "Fan control and temperature monitoring with a browser app and a full-screen app.",
-      "version": "v2.7.0",
+      "version": "v2.8.0",
       "category": "System & Maintenance",
-      "checksum": "24c45096ba378b3818cf96523098c06ac5f8a8f6830117e7ece245f3b77604b5",
-      "last_update": "2026-12-08T01:04:36Z"
+      "checksum": "9f75cae02fa7cc7bd481d18151eaae02775c379abc7558b5df87b4ffde697ef7",
+      "last_update": "2026-12-08T19:05:15Z"
     },
     {
       "id": "press5elect-crux2",
@@ -939,15 +939,15 @@
     {
       "id": "kh-mitya-ghostcontrol-8bitdo",
       "name": "GhostControl 8BitDo",
-      "filename": "GC_v0.4_8bitdo.elf",
-      "url": "https://github.com/kh-mitya/ghostcontrol-8bitdo/releases/download/v0.4/GC_v0.4_8bitdo.elf",
+      "filename": "GC_v0.5_8bitdo.elf",
+      "url": "https://github.com/kh-mitya/ghostcontrol-8bitdo/releases/download/v0.5/GC_v0.5_8bitdo.elf",
       "source": "https://github.com/kh-mitya/ghostcontrol-8bitdo",
       "author": "kh-mitya",
       "description": "Xbox controllers through the 8BitDo USB Adapter 2 or by wire, as virtual DualSense pads.",
-      "version": "v0.4",
+      "version": "v0.5",
       "category": "Controllers",
-      "checksum": "9d6dce7f639444b981ee63cf71b8eab0d3d448c675e43dea394cbc4ef08aa5fc",
-      "last_update": "2026-11-13T22:46:52Z"
+      "checksum": "f9dfacff10fda6b35ce00710f0120f01fccdf18cb3f474818485a13c4b6f05a0",
+      "last_update": "2026-12-08T23:53:17Z"
     },
     {
       "id": "thegl0w-gta6-true-1440p",
@@ -1382,14 +1382,14 @@
       "id": "niakw-nanodns-encore",
       "name": "nanoDNS Encore",
       "filename": "nanodns.elf",
-      "url": "https://github.com/niakw/nanoDNS-Encore/releases/download/v0.4-13.60.4/nanodns.elf",
+      "url": "https://github.com/niakw/nanoDNS-Encore/releases/download/v0.4-13.60.5/nanodns.elf",
       "source": "https://github.com/niakw/nanoDNS-Encore",
       "author": "niakw",
       "description": "Hardened nanoDNS alternative for 13.60 with a large built-in rule set and DNS failover.",
-      "version": "v0.4-13.60.4",
+      "version": "v0.4-13.60.5",
       "category": "Network & Remote",
-      "checksum": "76405103421879f55e5cd1d26143700099dbde1577d6561343456e91096d6418",
-      "last_update": "2026-11-28T15:32:20Z"
+      "checksum": "22122bd8c0a7f31e249e05849cc27182534c23e02fd0c34b3ae738b7ea439dde",
+      "last_update": "2026-12-08T22:23:10Z"
     },
     {
       "id": "ivanmzcom-navistation5",
@@ -1888,15 +1888,15 @@
     {
       "id": "xxbneutzernamexx-ps5-cleanup",
       "name": "PS5 Cleanup",
-      "filename": "ps5cleanup_v1.6.elf",
-      "url": "https://github.com/xXBneutzerNameXx/PS5-Cleanup/releases/download/v1.6/ps5cleanup_v1.6.elf",
+      "filename": "ps5cleanup_v1.7.elf",
+      "url": "https://github.com/xXBneutzerNameXx/PS5-Cleanup/releases/download/v1.7/ps5cleanup_v1.7.elf",
       "source": "https://github.com/xXBneutzerNameXx/PS5-Cleanup",
       "author": "xXBneutzerNameXx",
       "description": "Cleans the console up like new, without reinstalling.",
-      "version": "v1.6",
+      "version": "v1.7",
       "category": "System & Maintenance",
-      "checksum": "41e4bea53f211b99a5611d82a7c77ff356d89849a141833380307e2be1b36e81",
-      "last_update": "2026-12-07T21:57:14Z"
+      "checksum": "95805443e3a1bd5e4187dcdd4b30d6edab26e865b7d05590b9d98e1759cb0a3e",
+      "last_update": "2026-12-09T00:41:14Z"
     },
     {
       "id": "junleb-ps5console",
@@ -1941,14 +1941,14 @@
       "id": "marice-ps5-exporter",
       "name": "PS5 Exporter",
       "filename": "ps5-exporter.elf",
-      "url": "https://github.com/Marice/ps5-exporter/releases/download/v0.3.1/ps5-exporter.elf",
+      "url": "https://github.com/Marice/ps5-exporter/releases/download/v0.3.2/ps5-exporter.elf",
       "source": "https://github.com/Marice/ps5-exporter",
       "author": "Marice",
       "description": "Prometheus metrics: temperatures, uptime, storage and ShadowMountPlus state.",
-      "version": "v0.3.1",
+      "version": "v0.3.2",
       "category": "Network & Remote",
-      "checksum": "ff0c36333ba44da20a05039f148b644225edfeeac80e7c12006f767681739862",
-      "last_update": "2026-10-19T17:10:18Z"
+      "checksum": "89f73c67fd9e3ed0c8239bafb9aac89e3c4e3359ed07a5ae8595e44e7883b131",
+      "last_update": "2026-12-09T08:00:34Z"
     },
     {
       "id": "juma-sayeh-ps5-file-explorer",
@@ -2200,15 +2200,15 @@
     {
       "id": "phantomptr-ps5upload",
       "name": "ps5upload",
-      "filename": "ps5upload-13.1.18.elf",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.18/ps5upload-13.1.18.elf",
+      "filename": "ps5upload-13.1.20.elf",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.20/ps5upload-13.1.20.elf",
       "source": "https://github.com/phantomptr/ps5upload",
       "author": "phantomptr",
       "description": "Sends games, apps and homebrew to the console and manages it from a computer, phone or browser.",
-      "version": "v13.1.18",
+      "version": "v13.1.20",
       "category": "Files & Transfers",
-      "checksum": "3a6380953e4b81642b08e9886f658ba76ebd34c88d408c1f262b52e36b85dfe5",
-      "last_update": "2026-12-08T13:34:08Z"
+      "checksum": "082574651a2e67444c0d45eb13d51d1c688d58545ca37a01ac71619fa8d1daea",
+      "last_update": "2026-12-08T23:47:57Z"
     },
     {
       "id": "brinootk-ps5x360",
