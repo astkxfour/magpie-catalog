@@ -1485,15 +1485,15 @@
     {
       "id": "press5elect-ogbox",
       "name": "OGBox",
-      "filename": "OGBox-v1.0.9.zip",
-      "url": "https://github.com/Press5elect/OGBox/releases/download/v1.0.9/OGBox-v1.0.9.zip",
+      "filename": "OGBox-v1.1.0.zip",
+      "url": "https://github.com/Press5elect/OGBox/releases/download/v1.1.0/OGBox-v1.1.0.zip",
       "source": "https://github.com/Press5elect/OGBox",
       "author": "Press5elect",
       "description": "Original Xbox emulator.",
-      "version": "v1.0.9",
+      "version": "v1.1.0",
       "category": "Emulators",
-      "checksum": "71a9bbc89d3d257bae74ef4653d94348ea0b183c7271716babc2e665b8956f6a",
-      "last_update": "2026-12-08T09:55:38Z"
+      "checksum": "67793d4060673e97e12aa322332a80843a01c22122cf30a394c7f637e92b8e1c",
+      "last_update": "2026-12-09T11:42:57Z"
     },
     {
       "id": "thecriicom-omega-dashboard",
@@ -1525,14 +1525,14 @@
       "id": "aydencharles-onionhen",
       "name": "OnionHEN",
       "filename": "OnionHEN.elf",
-      "url": "https://github.com/aydencharles/onionHEN/releases/download/v1.0.0-beta3/OnionHEN.elf",
+      "url": "https://github.com/aydencharles/onionHEN/releases/download/v1.0.0-beta4/OnionHEN.elf",
       "source": "https://github.com/aydencharles/onionHEN",
       "author": "aydencharles",
       "description": "A homebrew enabler for jailbroken PS5s, an alternative to etaHEN.",
-      "version": "v1.0.0-beta3",
+      "version": "v1.0.0-beta4",
       "category": "Jailbreak & HEN",
-      "checksum": "a9c75ee700950cfc1ed29639b7a6200ae9b2c0c43e20c832f8f594c7e3b1f6d8",
-      "last_update": "2026-12-07T05:02:28Z"
+      "checksum": "3bc848afabb262ad35220dbe482bd5de16fbbf04c13369c1c5bfe1f3dffa68f0",
+      "last_update": "2026-12-09T14:58:16Z"
     },
     {
       "id": "marcelorsdd-openpsapp",
@@ -1589,15 +1589,15 @@
     {
       "id": "knutwurst-ps5-patchdl",
       "name": "PatchDL",
-      "filename": "patchdl_0.3.13.elf",
-      "url": "https://github.com/knutwurst/ps5-patchdl/releases/download/v0.3.13/patchdl_0.3.13.elf",
+      "filename": "patchdl_0.3.14.elf",
+      "url": "https://github.com/knutwurst/ps5-patchdl/releases/download/v0.3.14/patchdl_0.3.14.elf",
       "source": "https://github.com/knutwurst/ps5-patchdl",
       "author": "knutwurst",
       "description": "Finds the newest official update for every installed PS5 and PS4 game, downloads it with resume and installs it. Web UI and a home screen tile.",
-      "version": "v0.3.13",
+      "version": "v0.3.14",
       "category": "Game Tools",
-      "checksum": "257cce632b9ad701094dad3f8c0206ff87ab6b417415a57ebfd558c5ee3b0c50",
-      "last_update": "2026-11-14T12:10:44Z"
+      "checksum": "9fad5acfb60be984da6f401f559669153102fbb072f7f27de67ebed5161c1f10",
+      "last_update": "2026-12-09T13:05:54Z"
     },
     {
       "id": "bornaradusin-pc5",
@@ -1927,15 +1927,15 @@
     {
       "id": "quer3q-ps5-dump-forge",
       "name": "PS5 Dump Forge",
-      "filename": "ps5-dump-forge-0.6.2-ps5.elf",
-      "url": "https://github.com/quer3q/ps5-dump-forge/releases/download/v0.6.2/ps5-dump-forge-0.6.2-ps5.elf",
+      "filename": "ps5-dump-forge-0.6.3-ps5.elf",
+      "url": "https://github.com/quer3q/ps5-dump-forge/releases/download/v0.6.3/ps5-dump-forge-0.6.3-ps5.elf",
       "source": "https://github.com/quer3q/ps5-dump-forge",
       "author": "quer3q",
       "description": "Toolkit for working with game dumps, which also runs on the PS5 itself.",
-      "version": "v0.6.2",
+      "version": "v0.6.3",
       "category": "Game Tools",
-      "checksum": "8923c555485134a77d1c860e998a279432a41d7ed39d29dcd0bd2f79caa152ec",
-      "last_update": "2026-12-05T13:57:38Z"
+      "checksum": "c7791e158642e8be979f7892ccba1f2a8163b4e0490e8a6ccf261eabb4eb138b",
+      "last_update": "2026-12-09T14:33:40Z"
     },
     {
       "id": "marice-ps5-exporter",
@@ -2200,15 +2200,15 @@
     {
       "id": "phantomptr-ps5upload",
       "name": "ps5upload",
-      "filename": "ps5upload-13.1.20.elf",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.20/ps5upload-13.1.20.elf",
+      "filename": "ps5upload-13.1.22.elf",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.22/ps5upload-13.1.22.elf",
       "source": "https://github.com/phantomptr/ps5upload",
       "author": "phantomptr",
       "description": "Sends games, apps and homebrew to the console and manages it from a computer, phone or browser.",
-      "version": "v13.1.20",
+      "version": "v13.1.22",
       "category": "Files & Transfers",
-      "checksum": "082574651a2e67444c0d45eb13d51d1c688d58545ca37a01ac71619fa8d1daea",
-      "last_update": "2026-12-08T23:47:57Z"
+      "checksum": "bee91202e62a6e91c247fbfbc0f6530ecc6bfeb1884ac987e86de9fd059e4aac",
+      "last_update": "2026-12-10T01:26:00Z"
     },
     {
       "id": "brinootk-ps5x360",
@@ -2811,15 +2811,15 @@
     {
       "id": "hsgod-ps5-fpsunlocker-gta6",
       "name": "ViceTuner (GTA VI)",
-      "filename": "ViceTuner_v2.1.1.elf",
-      "url": "https://github.com/HSgod/ps5-fpsunlocker-gta6/releases/download/v2.1.1/ViceTuner_v2.1.1.elf",
+      "filename": "ViceTuner_v2.2.0.elf",
+      "url": "https://github.com/HSgod/ps5-fpsunlocker-gta6/releases/download/v2.2.0/ViceTuner_v2.2.0.elf",
       "source": "https://github.com/HSgod/ps5-fpsunlocker-gta6",
       "author": "HSgod",
       "description": "Frame rate unlock, frame generation and extra options for GTA VI.",
-      "version": "v2.1.1",
+      "version": "v2.2.0",
       "category": "Game Tools",
-      "checksum": "8378200a9e42f173d530dd6a0f5ba1970518712f2a8f32e0c2dc1cb53661e639",
-      "last_update": "2026-12-07T10:42:26Z"
+      "checksum": "8a3ddf04cc24740feee3da2be12aae299b74ce308fcb3d97ab1fde409b9d9b46",
+      "last_update": "2026-12-09T15:12:04Z"
     },
     {
       "id": "bps2414-visor-ps5",
@@ -2876,15 +2876,15 @@
     {
       "id": "owendswang-ps5-web-file-manager",
       "name": "Web File Manager",
-      "filename": "web-file-mgr-v1.15b.elf",
-      "url": "https://github.com/owendswang/ps5-web-file-manager/releases/download/v1.15b/web-file-mgr-v1.15b.elf",
+      "filename": "web-file-mgr-v1.16.elf",
+      "url": "https://github.com/owendswang/ps5-web-file-manager/releases/download/v1.16/web-file-mgr-v1.16.elf",
       "source": "https://github.com/owendswang/ps5-web-file-manager",
       "author": "owendswang",
       "description": "File manager with a web UI: browse, copy, move, upload and unpack.",
-      "version": "v1.15b",
+      "version": "v1.16",
       "category": "Files & Transfers",
-      "checksum": "3acdc0dd415ba6929fdca84d8c6698d92c72111847aae3f27c5a698d0235d8b5",
-      "last_update": "2026-12-07T04:59:34Z"
+      "checksum": "ffbcb33767ff746a6a756b2b2835b27b08e58678b054cab6f46fcb0769f15471",
+      "last_update": "2026-12-09T16:32:21Z"
     },
     {
       "id": "itsplk-ps5-webkit-autoloader",
