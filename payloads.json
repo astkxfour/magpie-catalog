@@ -458,15 +458,15 @@
     {
       "id": "strongt1me-ps5-cooling-system-center-pro",
       "name": "Cooling System Center",
-      "filename": "PS5_Cooling_System_Center_v2.8.0.elf",
-      "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.8.0/PS5_Cooling_System_Center_v2.8.0.elf",
+      "filename": "PS5_Cooling_System_Center_v2.10.1.elf",
+      "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.10.1/PS5_Cooling_System_Center_v2.10.1.elf",
       "source": "https://github.com/strongt1me/ps5-cooling-system-center-pro",
       "author": "strongt1me",
       "description": "Fan control and temperature monitoring with a browser app and a full-screen app.",
-      "version": "v2.8.0",
+      "version": "v2.10.1",
       "category": "System & Maintenance",
-      "checksum": "9f75cae02fa7cc7bd481d18151eaae02775c379abc7558b5df87b4ffde697ef7",
-      "last_update": "2026-12-08T19:05:15Z"
+      "checksum": "c09bf369b9ebc0db00deb7d7d04767431c6cd2c78ae7cadecc11af0fb15c7e21",
+      "last_update": "2026-12-10T19:28:59Z"
     },
     {
       "id": "press5elect-crux2",
@@ -497,15 +497,15 @@
     {
       "id": "jjburtenshaw-cyclestation-ps5",
       "name": "CycleStation",
-      "filename": "CycleStation-PS5-v1.0.0.zip",
-      "url": "https://github.com/JJBurtenshaw/CycleStation-PS5/releases/download/v1.0.0/CycleStation-PS5-v1.0.0.zip",
+      "filename": "CycleStation-PS5-v1.1.0.zip",
+      "url": "https://github.com/JJBurtenshaw/CycleStation-PS5/releases/download/v1.1.0/CycleStation-PS5-v1.1.0.zip",
       "source": "https://github.com/JJBurtenshaw/CycleStation-PS5",
       "author": "JJBurtenshaw",
       "description": "Cycle-accurate Super Nintendo / Super Famicom emulator.",
-      "version": "v1.0.0",
+      "version": "v1.1.0",
       "category": "Emulators",
-      "checksum": "24571c8dff18f4ff6d228fa3b82908f54dc37c1c3cd6a9a8b733f0a41b75a14b",
-      "last_update": "2026-12-01T21:39:49Z"
+      "checksum": "c5de2d0c04b4bb6aae88cc271410413993630d503b015977efac8c4e9d5073a2",
+      "last_update": "2026-12-10T22:21:49Z"
     },
     {
       "id": "kerrdec97-ps5-date-time-sync",
@@ -744,15 +744,15 @@
     {
       "id": "mistertemaki-fbneo-ps5",
       "name": "FinalBurn Neo",
-      "filename": "FBNeoPS5-v2.4.elf",
-      "url": "https://github.com/MisterTemaki/fbneo-ps5/releases/download/v2.4/FBNeoPS5-v2.4.elf",
+      "filename": "FBNeoPS5-v2.5.elf",
+      "url": "https://github.com/MisterTemaki/fbneo-ps5/releases/download/v2.5/FBNeoPS5-v2.5.elf",
       "source": "https://github.com/MisterTemaki/fbneo-ps5",
       "author": "MisterTemaki",
       "description": "Arcade emulator (FinalBurn Neo) as a native app.",
-      "version": "v2.4",
+      "version": "v2.5",
       "category": "Emulators",
-      "checksum": "cc666b4a6282ad3c49182e28e7356934b444d661372d450a42521a34ce39a41e",
-      "last_update": "2026-11-10T12:44:22Z"
+      "checksum": "9b46d59d982e4bf3aad240f1e0bd3070c72baf9c387a251a19fc30a9ebd77316",
+      "last_update": "2026-12-10T22:25:11Z"
     },
     {
       "id": "kernelforgelabs-prosperoeden-switch-ui",
@@ -939,15 +939,15 @@
     {
       "id": "kh-mitya-ghostcontrol-8bitdo",
       "name": "GhostControl 8BitDo",
-      "filename": "GC_v0.5_8bitdo.elf",
-      "url": "https://github.com/kh-mitya/ghostcontrol-8bitdo/releases/download/v0.5/GC_v0.5_8bitdo.elf",
+      "filename": "GC_v0.6_8bitdo.elf",
+      "url": "https://github.com/kh-mitya/ghostcontrol-8bitdo/releases/download/v0.6/GC_v0.6_8bitdo.elf",
       "source": "https://github.com/kh-mitya/ghostcontrol-8bitdo",
       "author": "kh-mitya",
       "description": "Xbox controllers through the 8BitDo USB Adapter 2 or by wire, as virtual DualSense pads.",
-      "version": "v0.5",
+      "version": "v0.6",
       "category": "Controllers",
-      "checksum": "f9dfacff10fda6b35ce00710f0120f01fccdf18cb3f474818485a13c4b6f05a0",
-      "last_update": "2026-12-08T23:53:17Z"
+      "checksum": "09747e8ac5ad45257f1b45bfb7f55a9324b3a6d9c2e985baeb86bb39f13ef637",
+      "last_update": "2026-12-10T13:02:47Z"
     },
     {
       "id": "thegl0w-gta6-true-1440p",
@@ -1122,14 +1122,14 @@
       "id": "quer3q-kraken-mount",
       "name": "Kraken Mount",
       "filename": "kraken-mount.elf",
-      "url": "https://github.com/quer3q/kraken-mount/releases/download/v0.4.4/kraken-mount.elf",
+      "url": "https://github.com/quer3q/kraken-mount/releases/download/v0.4.5/kraken-mount.elf",
       "source": "https://github.com/quer3q/kraken-mount",
       "author": "quer3q",
       "description": "A small, simple game mounter.",
-      "version": "v0.4.4",
+      "version": "v0.4.5",
       "category": "Game Tools",
-      "checksum": "196d13b899063901ddad9fa0b9f571a6db9c363874feceb2bbada1ad7b91e820",
-      "last_update": "2026-12-02T15:01:14Z"
+      "checksum": "aa60afbca183c9f3636a5a381e570af0feab6bb6d371f9acddd1220e8640460f",
+      "last_update": "2026-12-10T14:09:02Z"
     },
     {
       "id": "echostretch-kstuff-lite",
@@ -1485,15 +1485,15 @@
     {
       "id": "press5elect-ogbox",
       "name": "OGBox",
-      "filename": "OGBox-v1.1.0.zip",
-      "url": "https://github.com/Press5elect/OGBox/releases/download/v1.1.0/OGBox-v1.1.0.zip",
+      "filename": "OGBox-v1.1.1.zip",
+      "url": "https://github.com/Press5elect/OGBox/releases/download/v1.1.1/OGBox-v1.1.1.zip",
       "source": "https://github.com/Press5elect/OGBox",
       "author": "Press5elect",
       "description": "Original Xbox emulator.",
-      "version": "v1.1.0",
+      "version": "v1.1.1",
       "category": "Emulators",
-      "checksum": "67793d4060673e97e12aa322332a80843a01c22122cf30a394c7f637e92b8e1c",
-      "last_update": "2026-12-09T11:42:57Z"
+      "checksum": "da3e22925cd8a07be62a10587c1bcd981647cb862468ebbebfce29007c90fca4",
+      "last_update": "2026-12-10T10:06:51Z"
     },
     {
       "id": "thecriicom-omega-dashboard",
@@ -1525,14 +1525,14 @@
       "id": "aydencharles-onionhen",
       "name": "OnionHEN",
       "filename": "OnionHEN.elf",
-      "url": "https://github.com/aydencharles/onionHEN/releases/download/v1.0.0-beta4/OnionHEN.elf",
+      "url": "https://github.com/aydencharles/onionHEN/releases/download/v1.0.0-beta5/OnionHEN.elf",
       "source": "https://github.com/aydencharles/onionHEN",
       "author": "aydencharles",
       "description": "A homebrew enabler for jailbroken PS5s, an alternative to etaHEN.",
-      "version": "v1.0.0-beta4",
+      "version": "v1.0.0-beta5",
       "category": "Jailbreak & HEN",
-      "checksum": "3bc848afabb262ad35220dbe482bd5de16fbbf04c13369c1c5bfe1f3dffa68f0",
-      "last_update": "2026-12-09T14:58:16Z"
+      "checksum": "ee7335fc41cffdcd7702f0db141aaaba7c51fab96a1e485f6ec4f063e8bfa051",
+      "last_update": "2026-12-10T15:59:28Z"
     },
     {
       "id": "marcelorsdd-openpsapp",
@@ -1589,15 +1589,15 @@
     {
       "id": "knutwurst-ps5-patchdl",
       "name": "PatchDL",
-      "filename": "patchdl_0.3.14.elf",
-      "url": "https://github.com/knutwurst/ps5-patchdl/releases/download/v0.3.14/patchdl_0.3.14.elf",
+      "filename": "patchdl_0.3.15.elf",
+      "url": "https://github.com/knutwurst/ps5-patchdl/releases/download/v0.3.15/patchdl_0.3.15.elf",
       "source": "https://github.com/knutwurst/ps5-patchdl",
       "author": "knutwurst",
       "description": "Finds the newest official update for every installed PS5 and PS4 game, downloads it with resume and installs it. Web UI and a home screen tile.",
-      "version": "v0.3.14",
+      "version": "v0.3.15",
       "category": "Game Tools",
-      "checksum": "9fad5acfb60be984da6f401f559669153102fbb072f7f27de67ebed5161c1f10",
-      "last_update": "2026-12-09T13:05:54Z"
+      "checksum": "c992687dab04802df887213a745aa52035e62f31fa78f99b1b0dda1ac141c8ed",
+      "last_update": "2026-12-10T08:38:19Z"
     },
     {
       "id": "bornaradusin-pc5",
@@ -2200,15 +2200,15 @@
     {
       "id": "phantomptr-ps5upload",
       "name": "ps5upload",
-      "filename": "ps5upload-13.1.22.elf",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.22/ps5upload-13.1.22.elf",
+      "filename": "ps5upload-13.1.26.elf",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.26/ps5upload-13.1.26.elf",
       "source": "https://github.com/phantomptr/ps5upload",
       "author": "phantomptr",
       "description": "Sends games, apps and homebrew to the console and manages it from a computer, phone or browser.",
-      "version": "v13.1.22",
+      "version": "v13.1.26",
       "category": "Files & Transfers",
-      "checksum": "bee91202e62a6e91c247fbfbc0f6530ecc6bfeb1884ac987e86de9fd059e4aac",
-      "last_update": "2026-12-10T01:26:00Z"
+      "checksum": "fdfd94e3ce1815476352b66e14280298053fa8e81c89e00716d1a81b6eec4191",
+      "last_update": "2026-12-10T22:12:43Z"
     },
     {
       "id": "brinootk-ps5x360",
@@ -2629,15 +2629,15 @@
     {
       "id": "owendswang-ps5-syslang",
       "name": "System Language (English US)",
-      "filename": "syslang-en-US-v0.3.elf",
-      "url": "https://github.com/owendswang/ps5-syslang/releases/download/v0.3/syslang-en-US-v0.3.elf",
+      "filename": "syslang-en-US-v0.4.elf",
+      "url": "https://github.com/owendswang/ps5-syslang/releases/download/v0.4/syslang-en-US-v0.4.elf",
       "source": "https://github.com/owendswang/ps5-syslang",
       "author": "owendswang",
       "description": "Switches the system language; the repository has a payload for every language.",
-      "version": "v0.3",
+      "version": "v0.4",
       "category": "Customisation",
-      "checksum": "ad76285422965763a08ff63e000bf7af07eea38baf37f58c4dad99a8c610fec0",
-      "last_update": "2026-10-18T16:22:59Z"
+      "checksum": "99fdc0606d9835d3c6b2fb9824717c880b0b49e4a79f6279d1a9d10fe6db2d09",
+      "last_update": "2026-12-10T14:31:26Z"
     },
     {
       "id": "stonedmodder-ps5-systemstatemanager",
@@ -2759,15 +2759,15 @@
     {
       "id": "jjburtenshaw-turbostation-ps5",
       "name": "TurboStation",
-      "filename": "TurboStation-PS5-v1.0.0.zip",
-      "url": "https://github.com/JJBurtenshaw/TurboStation-PS5/releases/download/v1.0.0/TurboStation-PS5-v1.0.0.zip",
+      "filename": "TurboStation-PS5-v1.1.0.zip",
+      "url": "https://github.com/JJBurtenshaw/TurboStation-PS5/releases/download/v1.1.0/TurboStation-PS5-v1.1.0.zip",
       "source": "https://github.com/JJBurtenshaw/TurboStation-PS5",
       "author": "JJBurtenshaw",
       "description": "PC Engine / TurboGrafx-16, CD-ROM² and SuperGrafx emulator.",
-      "version": "v1.0.0",
+      "version": "v1.1.0",
       "category": "Emulators",
-      "checksum": "8abd879390feb3d6877152f779c56d0bb4b86896180e1a1526da38397ca30de1",
-      "last_update": "2026-12-01T21:38:51Z"
+      "checksum": "ffff5c22fabf7d4be05a8cd3f5eff4cc51b4df16498edb8ccac369ebe3f0411d",
+      "last_update": "2026-12-10T22:21:51Z"
     },
     {
       "id": "bizkut-unrar-ps5",
@@ -3032,15 +3032,15 @@
     {
       "id": "jjburtenshaw-ymirstation-ps5",
       "name": "YmirStation",
-      "filename": "YmirStation-PS5-v1.0.0.zip",
-      "url": "https://github.com/JJBurtenshaw/YmirStation-PS5/releases/download/v1.0.0/YmirStation-PS5-v1.0.0.zip",
+      "filename": "YmirStation-PS5-v1.1.0.zip",
+      "url": "https://github.com/JJBurtenshaw/YmirStation-PS5/releases/download/v1.1.0/YmirStation-PS5-v1.1.0.zip",
       "source": "https://github.com/JJBurtenshaw/YmirStation-PS5",
       "author": "JJBurtenshaw",
       "description": "Another port of the Ymir Sega Saturn emulator.",
-      "version": "v1.0.0",
+      "version": "v1.1.0",
       "category": "Emulators",
-      "checksum": "70b30cd6c0d74854daff46c788e31bacfa1174bdcfc3353f2fe5f70b66902301",
-      "last_update": "2026-12-01T21:38:25Z"
+      "checksum": "cf4b8894023cc8515a370489002ed2518d91e222626e15380ca2989b6e633cfe",
+      "last_update": "2026-12-10T22:22:03Z"
     },
     {
       "id": "mastershivnath007-ytps5-sponsorblock",
