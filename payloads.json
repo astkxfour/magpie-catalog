@@ -302,15 +302,15 @@
     {
       "id": "papyszoo-botw-bettervr-ps5",
       "name": "Breath of the Wild VR",
-      "filename": "BotW-VR-v0.8.0.zip",
-      "url": "https://github.com/Papyszoo/botw-bettervr-ps5/releases/download/v0.8.0/BotW-VR-v0.8.0.zip",
+      "filename": "BotW-VR-v0.9.0.zip",
+      "url": "https://github.com/Papyszoo/botw-bettervr-ps5/releases/download/v0.9.0/BotW-VR-v0.9.0.zip",
       "source": "https://github.com/Papyszoo/botw-bettervr-ps5",
       "author": "Papyszoo",
       "description": "Plays your own Breath of the Wild dump in PS VR2 with Sense controllers, through BetterVR in Cemu. Experimental.",
-      "version": "v0.8.0",
+      "version": "v0.9.0",
       "category": "Emulators",
-      "checksum": "702bcda4f8d16fe74ad099b8cc2cb91fff7191c3a00e0be0b65c7502b10f3463",
-      "last_update": "2026-12-03T19:17:55Z"
+      "checksum": "c6297e4425d4a7eaa0a93af0fe65eaa69a76bde37cec3ef4a8a28bffb41b105b",
+      "last_update": "2026-12-11T17:39:36Z"
     },
     {
       "id": "miladrtx-breeze",
@@ -458,15 +458,15 @@
     {
       "id": "strongt1me-ps5-cooling-system-center-pro",
       "name": "Cooling System Center",
-      "filename": "PS5_Cooling_System_Center_v2.11.0.elf",
-      "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.11.0/PS5_Cooling_System_Center_v2.11.0.elf",
+      "filename": "PS5_Cooling_System_Center_v2.12.0.elf",
+      "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.12.0/PS5_Cooling_System_Center_v2.12.0.elf",
       "source": "https://github.com/strongt1me/ps5-cooling-system-center-pro",
       "author": "strongt1me",
       "description": "Fan control and temperature monitoring with a browser app and a full-screen app.",
-      "version": "v2.11.0",
+      "version": "v2.12.0",
       "category": "System & Maintenance",
-      "checksum": "e73ea130ad1026b4564f1d323e9623fe5498a8216b2b655edb089de253b5fc7e",
-      "last_update": "2026-12-11T13:01:03Z"
+      "checksum": "919c284aa9973578d3fc2e59231af1d94e5417f1c1b67f4a1da96bc6ff51219f",
+      "last_update": "2026-12-11T20:38:34Z"
     },
     {
       "id": "press5elect-crux2",
@@ -965,15 +965,15 @@
     {
       "id": "x-f1reball-x-hearbridge-ps5",
       "name": "HearBridge",
-      "filename": "HearBridge-1.4.4.elf",
-      "url": "https://github.com/X-F1REBALL-X/HearBridge-PS5/releases/download/v1.4.4/HearBridge-1.4.4.elf",
+      "filename": "HearBridge-1.5.0.elf",
+      "url": "https://github.com/X-F1REBALL-X/HearBridge-PS5/releases/download/v1.5.0/HearBridge-1.5.0.elf",
       "source": "https://github.com/X-F1REBALL-X/HearBridge-PS5",
       "author": "X-F1REBALL-X",
       "description": "Game audio on any Bluetooth headphones or earbuds.",
-      "version": "v1.4.4",
+      "version": "v1.5.0",
       "category": "Audio & Bluetooth",
-      "checksum": "25ae2e73a2ec0627c4d45f61a5f7c420fe688cbb4a7de2cf4167764d95d0f3d8",
-      "last_update": "2026-12-06T17:04:11Z"
+      "checksum": "a99c94b742378e0abb6d432b7f73adb661d5d0a3e0d8b99b6f39411f7435dccf",
+      "last_update": "2026-12-12T05:05:25Z"
     },
     {
       "id": "x-f1reball-x-hearbridge-browser",
@@ -1485,15 +1485,15 @@
     {
       "id": "press5elect-ogbox",
       "name": "OGBox",
-      "filename": "OGBox-v1.1.2.zip",
-      "url": "https://github.com/Press5elect/OGBox/releases/download/v1.1.2/OGBox-v1.1.2.zip",
+      "filename": "OGBox-v1.1.3.zip",
+      "url": "https://github.com/Press5elect/OGBox/releases/download/v1.1.3/OGBox-v1.1.3.zip",
       "source": "https://github.com/Press5elect/OGBox",
       "author": "Press5elect",
       "description": "Original Xbox emulator.",
-      "version": "v1.1.2",
+      "version": "v1.1.3",
       "category": "Emulators",
-      "checksum": "ab9b6e62a96db54d853f4a6eeed716df8083e0cb465802718a6f0c9eada1dfd5",
-      "last_update": "2026-12-11T08:33:08Z"
+      "checksum": "eb4915e7698996ccadd7ab22686f6338a6d845ce310cbe50179c0bbe5bb18b16",
+      "last_update": "2026-12-12T08:25:08Z"
     },
     {
       "id": "thecriicom-omega-dashboard",
@@ -1603,14 +1603,14 @@
       "id": "bornaradusin-pc5",
       "name": "PC5",
       "filename": "PPSA11018.zip",
-      "url": "https://github.com/bornaradusin/PC5/releases/download/v2.6.1/PPSA11018.zip",
+      "url": "https://github.com/bornaradusin/PC5/releases/download/v2.6.2/PPSA11018.zip",
       "source": "https://github.com/bornaradusin/PC5",
       "author": "bornaradusin",
       "description": "Launcher for your own PC games through Wine, DXVK and VKD3D-Proton, with covers, DualSense support, up to four players and a web page.",
-      "version": "v2.6.1",
+      "version": "v2.6.2",
       "category": "Emulators",
-      "checksum": "7a75d2a93f8e3f5c426652776c1f97f672b094918777609e8b36c759d269a2cf",
-      "last_update": "2026-11-30T11:33:37Z"
+      "checksum": "8028730c856ce069fe8edf689dab9a507fe03f972c9eda226eea77332a57ff22",
+      "last_update": "2026-12-11T22:44:45Z"
     },
     {
       "id": "rastafairy-ps5-permission-broker",
@@ -2200,15 +2200,15 @@
     {
       "id": "phantomptr-ps5upload",
       "name": "ps5upload",
-      "filename": "ps5upload-13.1.29.elf",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.29/ps5upload-13.1.29.elf",
+      "filename": "ps5upload-13.1.31.elf",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.31/ps5upload-13.1.31.elf",
       "source": "https://github.com/phantomptr/ps5upload",
       "author": "phantomptr",
       "description": "Sends games, apps and homebrew to the console and manages it from a computer, phone or browser.",
-      "version": "v13.1.29",
+      "version": "v13.1.31",
       "category": "Files & Transfers",
-      "checksum": "745acf8058655393d52f9d37195f9c962d86675ea4e17cfe67c399e43cf0930e",
-      "last_update": "2026-12-11T14:51:40Z"
+      "checksum": "e6f69abd9a870e3eb87b2e1dd0925215c28c9b30658f6ce8cea4b1cad54c9388",
+      "last_update": "2026-12-12T07:43:35Z"
     },
     {
       "id": "brinootk-ps5x360",
