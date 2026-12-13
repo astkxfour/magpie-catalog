@@ -471,15 +471,15 @@
     {
       "id": "press5elect-crux2",
       "name": "Crux2",
-      "filename": "Crux2-v1.0.26.zip",
-      "url": "https://github.com/Press5elect/Crux2/releases/download/v1.0.26/Crux2-v1.0.26.zip",
+      "filename": "Crux2-v1.0.27.zip",
+      "url": "https://github.com/Press5elect/Crux2/releases/download/v1.0.27/Crux2-v1.0.27.zip",
       "source": "https://github.com/Press5elect/Crux2",
       "author": "Press5elect",
       "description": "PlayStation 2 emulator (PCSX2) with a Big Picture library, network shares, USB disc drives and RetroAchievements.",
-      "version": "v1.0.26",
+      "version": "v1.0.27",
       "category": "Emulators",
-      "checksum": "c7257da4a0743487ade019a51e1d25fcc2950db06e9425689d891f38ef048c5d",
-      "last_update": "2026-12-01T19:34:20Z"
+      "checksum": "33abb073435a345446156821fb75320b699ef2f083316935c6fb1c998a2d9150",
+      "last_update": "2026-12-13T07:36:16Z"
     },
     {
       "id": "davidalex95-ps5_custom_notifications",
@@ -1122,14 +1122,14 @@
       "id": "quer3q-kraken-mount",
       "name": "Kraken Mount",
       "filename": "kraken-mount.elf",
-      "url": "https://github.com/quer3q/kraken-mount/releases/download/v0.4.5/kraken-mount.elf",
+      "url": "https://github.com/quer3q/kraken-mount/releases/download/v0.5.0/kraken-mount.elf",
       "source": "https://github.com/quer3q/kraken-mount",
       "author": "quer3q",
       "description": "A small, simple game mounter.",
-      "version": "v0.4.5",
+      "version": "v0.5.0",
       "category": "Game Tools",
-      "checksum": "aa60afbca183c9f3636a5a381e570af0feab6bb6d371f9acddd1220e8640460f",
-      "last_update": "2026-12-10T14:09:02Z"
+      "checksum": "bc01e55c2f4dc7c65a3a2f4a1abadce2fb2695db836348766af551e2d1409482",
+      "last_update": "2026-12-13T11:42:21Z"
     },
     {
       "id": "echostretch-kstuff-lite",
@@ -1525,14 +1525,14 @@
       "id": "aydencharles-onionhen",
       "name": "OnionHEN",
       "filename": "OnionHEN.elf",
-      "url": "https://github.com/aydencharles/onionHEN/releases/download/v1.0.0-beta6/OnionHEN.elf",
+      "url": "https://github.com/aydencharles/onionHEN/releases/download/v1.0.0-beta7/OnionHEN.elf",
       "source": "https://github.com/aydencharles/onionHEN",
       "author": "aydencharles",
       "description": "A homebrew enabler for jailbroken PS5s, an alternative to etaHEN.",
-      "version": "v1.0.0-beta6",
+      "version": "v1.0.0-beta7",
       "category": "Jailbreak & HEN",
-      "checksum": "59df71ea09c878cd881c64ab727c57894ae02f50ca1dab1652df52c8dde0c4b8",
-      "last_update": "2026-12-11T12:51:20Z"
+      "checksum": "7a3dcbaef129e78a1bac3a5b7044ba8ff1fcb03a1e762a00ef32ab5a638e993b",
+      "last_update": "2026-12-13T12:19:33Z"
     },
     {
       "id": "marcelorsdd-openpsapp",
@@ -1888,15 +1888,15 @@
     {
       "id": "xxbneutzernamexx-ps5-cleanup",
       "name": "PS5 Cleanup",
-      "filename": "ps5cleanup_v1.7.elf",
-      "url": "https://github.com/xXBneutzerNameXx/PS5-Cleanup/releases/download/v1.7/ps5cleanup_v1.7.elf",
+      "filename": "ps5cleanup_v1.8.elf",
+      "url": "https://github.com/xXBneutzerNameXx/PS5-Cleanup/releases/download/v1.8/ps5cleanup_v1.8.elf",
       "source": "https://github.com/xXBneutzerNameXx/PS5-Cleanup",
       "author": "xXBneutzerNameXx",
       "description": "Cleans the console up like new, without reinstalling.",
-      "version": "v1.7",
+      "version": "v1.8",
       "category": "System & Maintenance",
-      "checksum": "95805443e3a1bd5e4187dcdd4b30d6edab26e865b7d05590b9d98e1759cb0a3e",
-      "last_update": "2026-12-09T00:41:14Z"
+      "checksum": "38d0424a4ca88fe922e97a3816e2fd07a57afe7e53b996df1fd88c8f484df0ad",
+      "last_update": "2026-12-13T15:24:13Z"
     },
     {
       "id": "junleb-ps5console",
@@ -2200,15 +2200,15 @@
     {
       "id": "phantomptr-ps5upload",
       "name": "ps5upload",
-      "filename": "ps5upload-13.1.34.elf",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.34/ps5upload-13.1.34.elf",
+      "filename": "ps5upload-13.1.35.elf",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.35/ps5upload-13.1.35.elf",
       "source": "https://github.com/phantomptr/ps5upload",
       "author": "phantomptr",
       "description": "Sends games, apps and homebrew to the console and manages it from a computer, phone or browser.",
-      "version": "v13.1.34",
+      "version": "v13.1.35",
       "category": "Files & Transfers",
-      "checksum": "4a135341d8efdc33d80302c858c7807a349aec0431aa7452895673af597e2a1c",
-      "last_update": "2026-12-13T01:45:47Z"
+      "checksum": "768636f80de90a17d496cd41ad0af71a670cec03127b46718d4e841498d98976",
+      "last_update": "2026-12-13T06:50:29Z"
     },
     {
       "id": "brinootk-ps5x360",
@@ -2291,15 +2291,15 @@
     {
       "id": "press5elect-psswanstation",
       "name": "PSSwanStation",
-      "filename": "PSSwanStation-PS5-PPSA99248-build29.zip",
-      "url": "https://github.com/Press5elect/PSSwanStation/releases/download/build29/PSSwanStation-PS5-PPSA99248-build29.zip",
+      "filename": "PSSwanStation-PS5-PPSA99248-build30.zip",
+      "url": "https://github.com/Press5elect/PSSwanStation/releases/download/build30/PSSwanStation-PS5-PPSA99248-build30.zip",
       "source": "https://github.com/Press5elect/PSSwanStation",
       "author": "Press5elect",
       "description": "PlayStation 1 emulator (SwanStation) with ES-DE themes, network shares, USB disc drives, CRT shaders and RetroAchievements.",
-      "version": "build29",
+      "version": "build30",
       "category": "Emulators",
-      "checksum": "14428f28443647ab74f7e784f11170a77565258148bee6ea8f935fcfad959f49",
-      "last_update": "2026-11-29T20:12:34Z"
+      "checksum": "ac7fc4213fc127a338992a2455be17269e43bd612a3aab3a0498aad972ad370c",
+      "last_update": "2026-12-13T13:59:47Z"
     },
     {
       "id": "synopiia-psxs5",
@@ -2811,15 +2811,15 @@
     {
       "id": "hsgod-ps5-fpsunlocker-gta6",
       "name": "ViceTuner (GTA VI)",
-      "filename": "ViceTuner_v2.3.0.elf",
-      "url": "https://github.com/HSgod/ViceTuner/releases/download/v2.3.0/ViceTuner_v2.3.0.elf",
+      "filename": "ViceTuner_v2.3.1.elf",
+      "url": "https://github.com/HSgod/ViceTuner/releases/download/v2.3.1/ViceTuner_v2.3.1.elf",
       "source": "https://github.com/HSgod/ps5-fpsunlocker-gta6",
       "author": "HSgod",
       "description": "Frame rate unlock, frame generation and extra options for GTA VI.",
-      "version": "v2.3.0",
+      "version": "v2.3.1",
       "category": "Game Tools",
-      "checksum": "61e41f3c9a4f1509611fc8e367fc96123b9d77dabb429dfbd9eb797cefe7ac63",
-      "last_update": "2026-12-11T12:57:45Z"
+      "checksum": "3d420197ae7cfdf60c49d12a2f5cd4dc2b1d72d5d42f8cc8d4b0e70d86f78c3f",
+      "last_update": "2026-12-13T13:13:36Z"
     },
     {
       "id": "bps2414-visor-ps5",
@@ -3046,14 +3046,14 @@
       "id": "mastershivnath007-ytps5-sponsorblock",
       "name": "YouTube SponsorBlock",
       "filename": "ytps5.elf",
-      "url": "https://github.com/MasterShivnath007/ytps5-sponsorblock/releases/download/v1.2.0/ytps5.elf",
+      "url": "https://github.com/MasterShivnath007/ytps5-sponsorblock/releases/download/v1.3.0/ytps5.elf",
       "source": "https://github.com/MasterShivnath007/ytps5-sponsorblock",
       "author": "MasterShivnath007",
       "description": "Ad blocking and SponsorBlock for the official YouTube app.",
-      "version": "v1.2.0",
+      "version": "v1.3.0",
       "category": "Media & Apps",
-      "checksum": "bbbf486e1e5c632916a22f86381e2948cbefd8d8bbd3ffa33978b954499b1036",
-      "last_update": "2026-11-05T07:29:27Z"
+      "checksum": "522327b90f73e28b1ae047fcdd7fb0b994087d32e312adaeda1c64f125ef89ac",
+      "last_update": "2026-12-13T06:22:51Z"
     },
     {
       "id": "forte500-ps5-youtube-update-blocker",
