@@ -1525,14 +1525,14 @@
       "id": "aydencharles-onionhen",
       "name": "OnionHEN",
       "filename": "OnionHEN.elf",
-      "url": "https://github.com/aydencharles/onionHEN/releases/download/v1.0.0-beta7/OnionHEN.elf",
+      "url": "https://github.com/aydencharles/onionHEN/releases/download/v1.0.0-beta8/OnionHEN.elf",
       "source": "https://github.com/aydencharles/onionHEN",
       "author": "aydencharles",
       "description": "A homebrew enabler for jailbroken PS5s, an alternative to etaHEN.",
-      "version": "v1.0.0-beta7",
+      "version": "v1.0.0-beta8",
       "category": "Jailbreak & HEN",
-      "checksum": "7a3dcbaef129e78a1bac3a5b7044ba8ff1fcb03a1e762a00ef32ab5a638e993b",
-      "last_update": "2026-12-13T12:19:33Z"
+      "checksum": "599f722ddceb07c9d7f926d9676f3bbddb8846c17adf51969d36e97f2cce8705",
+      "last_update": "2026-12-14T13:14:07Z"
     },
     {
       "id": "marcelorsdd-openpsapp",
@@ -1758,15 +1758,15 @@
     {
       "id": "gowithme-club-ps5-playtime-tracker",
       "name": "Playtime Tracker",
-      "filename": "gowithme.club_v1.5.0.elf",
-      "url": "https://github.com/gowithme-club/ps5-playtime-tracker/releases/download/v1.5.0/gowithme.club_v1.5.0.elf",
+      "filename": "gowithme.club_v1.6.0.elf",
+      "url": "https://github.com/gowithme-club/ps5-playtime-tracker/releases/download/v1.6.0/gowithme.club_v1.6.0.elf",
       "source": "https://github.com/gowithme-club/ps5-playtime-tracker",
       "author": "gowithme-club",
       "description": "Tracks play time and trophies for PS5 and PS4 games and syncs them to a gowithme.club profile, no PSN needed.",
-      "version": "v1.5.0",
+      "version": "v1.6.0",
       "category": "Game Tools",
-      "checksum": "a3fb28673c88d58c1566b75045335459e160c7a944ad719bd2e09e42dbf90e5c",
-      "last_update": "2026-12-05T00:06:20Z"
+      "checksum": "b8ee0aa99529750cc3967678341347d8826f312d50f70eec0d59f285e1845a17",
+      "last_update": "2026-12-14T02:33:14Z"
     },
     {
       "id": "itsblurf-poords4",
@@ -2200,15 +2200,15 @@
     {
       "id": "phantomptr-ps5upload",
       "name": "ps5upload",
-      "filename": "ps5upload-13.1.35.elf",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.35/ps5upload-13.1.35.elf",
+      "filename": "ps5upload-13.1.38.elf",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.38/ps5upload-13.1.38.elf",
       "source": "https://github.com/phantomptr/ps5upload",
       "author": "phantomptr",
       "description": "Sends games, apps and homebrew to the console and manages it from a computer, phone or browser.",
-      "version": "v13.1.35",
+      "version": "v13.1.38",
       "category": "Files & Transfers",
-      "checksum": "768636f80de90a17d496cd41ad0af71a670cec03127b46718d4e841498d98976",
-      "last_update": "2026-12-13T06:50:29Z"
+      "checksum": "5db9d90a1a1e9fdcd681dc5aee755ccd72cca87ca2e36a8818b7727f078b0720",
+      "last_update": "2026-12-14T12:35:12Z"
     },
     {
       "id": "brinootk-ps5x360",
@@ -2252,15 +2252,15 @@
     {
       "id": "press5elect-psflycast",
       "name": "PSFlyCast",
-      "filename": "PSFlyCast-v1.4.3.zip",
-      "url": "https://github.com/Press5elect/PSFlycast/releases/download/v1.4.3/PSFlyCast-v1.4.3.zip",
+      "filename": "PSFlyCast-v1.4.4.zip",
+      "url": "https://github.com/Press5elect/PSFlycast/releases/download/v1.4.4/PSFlyCast-v1.4.4.zip",
       "source": "https://github.com/Press5elect/PSFlycast",
       "author": "Press5elect",
       "description": "Dreamcast, NAOMI and Atomiswave emulator (Flycast) with a controller-only interface.",
-      "version": "v1.4.3",
+      "version": "v1.4.4",
       "category": "Emulators",
-      "checksum": "6c276ff9210a251748960302d37cd42313dace21ec9e64607f1b3f7e858ea772",
-      "last_update": "2026-11-30T06:54:32Z"
+      "checksum": "d137a610ab2cb7d7918563e4949ec1593febf0e5f829ee06bf5355427452fd10",
+      "last_update": "2026-12-14T06:25:45Z"
     },
     {
       "id": "press5elect-psgopher",
@@ -2721,14 +2721,14 @@
       "id": "grzegorz2047-trinityx360",
       "name": "TrinityX360",
       "filename": "PPSA83600.zip",
-      "url": "https://github.com/grzegorz2047/TrinityX360/releases/download/v1.0.9/PPSA83600.zip",
+      "url": "https://github.com/grzegorz2047/TrinityX360/releases/download/v1.0.10/PPSA83600.zip",
       "source": "https://github.com/grzegorz2047/TrinityX360",
       "author": "grzegorz2047",
       "description": "Xbox 360 emulator (Xenia Canary, from PS5X360) adding phone-as-Kinect, 2x resolution, anti-aliasing and game fixes.",
-      "version": "v1.0.9",
+      "version": "v1.0.10",
       "category": "Emulators",
-      "checksum": "eeb2b1eb05cb0845da014db971cf26fecb7f7b716c5e616f38415fb8b73a846d",
-      "last_update": "2026-12-04T13:36:59Z"
+      "checksum": "08512f58302cf551f53a5e0c43b520ad4c6745352daf5e828f64414683379770",
+      "last_update": "2026-12-14T13:29:04Z"
     },
     {
       "id": "grzegorz2047-trinityxsx",
@@ -2811,15 +2811,15 @@
     {
       "id": "hsgod-ps5-fpsunlocker-gta6",
       "name": "ViceTuner (GTA VI)",
-      "filename": "ViceTuner_v2.3.1.elf",
-      "url": "https://github.com/HSgod/ViceTuner/releases/download/v2.3.1/ViceTuner_v2.3.1.elf",
+      "filename": "ViceTuner_v2.3.2.elf",
+      "url": "https://github.com/HSgod/ViceTuner/releases/download/v2.3.2/ViceTuner_v2.3.2.elf",
       "source": "https://github.com/HSgod/ps5-fpsunlocker-gta6",
       "author": "HSgod",
       "description": "Frame rate unlock, frame generation and extra options for GTA VI.",
-      "version": "v2.3.1",
+      "version": "v2.3.2",
       "category": "Game Tools",
-      "checksum": "3d420197ae7cfdf60c49d12a2f5cd4dc2b1d72d5d42f8cc8d4b0e70d86f78c3f",
-      "last_update": "2026-12-13T13:13:36Z"
+      "checksum": "530488763e8f0dcc3c4013d84cacf8d1ddac845cfe45d3b687cf53b81fb53fb4",
+      "last_update": "2026-12-14T09:02:05Z"
     },
     {
       "id": "bps2414-visor-ps5",
@@ -3046,14 +3046,14 @@
       "id": "mastershivnath007-ytps5-sponsorblock",
       "name": "YouTube SponsorBlock",
       "filename": "ytps5.elf",
-      "url": "https://github.com/MasterShivnath007/ytps5-sponsorblock/releases/download/v1.3.0/ytps5.elf",
+      "url": "https://github.com/MasterShivnath007/ytps5-sponsorblock/releases/download/v1.4.0/ytps5.elf",
       "source": "https://github.com/MasterShivnath007/ytps5-sponsorblock",
       "author": "MasterShivnath007",
       "description": "Ad blocking and SponsorBlock for the official YouTube app.",
-      "version": "v1.3.0",
+      "version": "v1.4.0",
       "category": "Media & Apps",
-      "checksum": "522327b90f73e28b1ae047fcdd7fb0b994087d32e312adaeda1c64f125ef89ac",
-      "last_update": "2026-12-13T06:22:51Z"
+      "checksum": "b8b663587daa186e5978f724abe1f8bb3120bcedfd76b61c417c1fd59dbf990e",
+      "last_update": "2026-12-14T06:58:48Z"
     },
     {
       "id": "forte500-ps5-youtube-update-blocker",
