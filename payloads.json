@@ -458,15 +458,15 @@
     {
       "id": "strongt1me-ps5-cooling-system-center-pro",
       "name": "Cooling System Center",
-      "filename": "PS5_Cooling_System_Center_v2.13.0.elf",
-      "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.13.0/PS5_Cooling_System_Center_v2.13.0.elf",
+      "filename": "PS5_Cooling_System_Center_v2.14.0.elf",
+      "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.14.0/PS5_Cooling_System_Center_v2.14.0.elf",
       "source": "https://github.com/strongt1me/ps5-cooling-system-center-pro",
       "author": "strongt1me",
       "description": "Fan control and temperature monitoring with a browser app and a full-screen app.",
-      "version": "v2.13.0",
+      "version": "v2.14.0",
       "category": "System & Maintenance",
-      "checksum": "1911b07223f2e2c2366b566165b82b5563e2c4966ef490dd041cae088b7183c1",
-      "last_update": "2026-12-12T10:18:09Z"
+      "checksum": "8c87ef8eaade2df5c5e3f8304fc672d846715c9e0d1fdf24c101465a20133a78",
+      "last_update": "2026-12-14T17:53:17Z"
     },
     {
       "id": "press5elect-crux2",
@@ -497,15 +497,15 @@
     {
       "id": "jjburtenshaw-cyclestation-ps5",
       "name": "CycleStation",
-      "filename": "CycleStation-PS5-v1.1.1.zip",
-      "url": "https://github.com/JJBurtenshaw/CycleStation-PS5/releases/download/v1.1.1/CycleStation-PS5-v1.1.1.zip",
+      "filename": "CycleStation-PS5-v1.2.0.zip",
+      "url": "https://github.com/JJBurtenshaw/CycleStation-PS5/releases/download/v1.2.0/CycleStation-PS5-v1.2.0.zip",
       "source": "https://github.com/JJBurtenshaw/CycleStation-PS5",
       "author": "JJBurtenshaw",
       "description": "Cycle-accurate Super Nintendo / Super Famicom emulator.",
-      "version": "v1.1.1",
+      "version": "v1.2.0",
       "category": "Emulators",
-      "checksum": "fd5fda22f6b08b83cbc28c71c519574492fb1584ded8858be44a2291b5188a0d",
-      "last_update": "2026-12-11T13:05:28Z"
+      "checksum": "0dd9aec513f8b68cd10e398280f77eb2eb1717aa10dc790c8c77545d6d8b97ca",
+      "last_update": "2026-12-14T18:24:35Z"
     },
     {
       "id": "kerrdec97-ps5-date-time-sync",
@@ -576,14 +576,14 @@
       "id": "percdotdev-ps5-discord-rpc",
       "name": "Discord RPC (standalone)",
       "filename": "ps5-discord-rpc.elf",
-      "url": "https://github.com/percdotdev/ps5-discord-rpc/releases/download/v0.4.1/ps5-discord-rpc.elf",
+      "url": "https://github.com/percdotdev/ps5-discord-rpc/releases/download/v0.4.2/ps5-discord-rpc.elf",
       "source": "https://github.com/percdotdev/ps5-discord-rpc",
       "author": "percdotdev",
       "description": "Standalone payload that shows the running game on your Discord profile.",
-      "version": "v0.4.1",
+      "version": "v0.4.2",
       "category": "Network & Remote",
-      "checksum": "f4ae338fb6ae7292831488659fd9a6260e5dc18547729d85173198eaca820bb9",
-      "last_update": "2026-12-01T09:29:24Z"
+      "checksum": "e5bcf06525bd56a2253a8887ea304e1315dfb231fb9cf461692d426b3814d5ba",
+      "last_update": "2026-12-14T17:48:28Z"
     },
     {
       "id": "igorwojda-ps5-disk-space-analyzer",
@@ -1122,14 +1122,14 @@
       "id": "quer3q-kraken-mount",
       "name": "Kraken Mount",
       "filename": "kraken-mount.elf",
-      "url": "https://github.com/quer3q/kraken-mount/releases/download/v0.5.0/kraken-mount.elf",
+      "url": "https://github.com/quer3q/kraken-mount/releases/download/v0.5.1/kraken-mount.elf",
       "source": "https://github.com/quer3q/kraken-mount",
       "author": "quer3q",
       "description": "A small, simple game mounter.",
-      "version": "v0.5.0",
+      "version": "v0.5.1",
       "category": "Game Tools",
-      "checksum": "bc01e55c2f4dc7c65a3a2f4a1abadce2fb2695db836348766af551e2d1409482",
-      "last_update": "2026-12-13T11:42:21Z"
+      "checksum": "7afb715058e9dbf4c82b1d5523bac1a7a2d624812a85339c3375677ae79de642",
+      "last_update": "2026-12-14T15:24:34Z"
     },
     {
       "id": "echostretch-kstuff-lite",
@@ -2330,15 +2330,15 @@
     {
       "id": "zhengyuechushi-quark-dl-native",
       "name": "Quark Downloader",
-      "filename": "quark-dl_v0.12.8.elf",
-      "url": "https://github.com/zhengyuechushi/quark-dl-native/releases/download/v0.12.8/quark-dl_v0.12.8.elf",
+      "filename": "Pan-DL_v0.13.7.elf",
+      "url": "https://github.com/zhengyuechushi/pan-dl/releases/download/v0.13.7/Pan-DL_v0.13.7.elf",
       "source": "https://github.com/zhengyuechushi/quark-dl-native",
       "author": "zhengyuechushi",
       "description": "Logs in to Quark cloud drive by QR code and downloads files in bulk (Chinese UI).",
-      "version": "v0.12.8",
+      "version": "v0.13.7",
       "category": "Files & Transfers",
-      "checksum": "b846d393f1eb72ead06aac38b5a98fbbc62eedbda0b937d15be57240d429eda5",
-      "last_update": "2026-11-26T11:43:24Z"
+      "checksum": "0f4fb8bf9a534966a040e17925bdb4cff67e742dd090b73deb8fce8f00b08840",
+      "last_update": "2026-12-14T19:13:43Z"
     },
     {
       "id": "brunocprado-ps5jb-rb4-xboxguitar",
@@ -2759,15 +2759,15 @@
     {
       "id": "jjburtenshaw-turbostation-ps5",
       "name": "TurboStation",
-      "filename": "TurboStation-PS5-v1.1.1.zip",
-      "url": "https://github.com/JJBurtenshaw/TurboStation-PS5/releases/download/v1.1.1/TurboStation-PS5-v1.1.1.zip",
+      "filename": "TurboStation-PS5-v1.2.0.zip",
+      "url": "https://github.com/JJBurtenshaw/TurboStation-PS5/releases/download/v1.2.0/TurboStation-PS5-v1.2.0.zip",
       "source": "https://github.com/JJBurtenshaw/TurboStation-PS5",
       "author": "JJBurtenshaw",
       "description": "PC Engine / TurboGrafx-16, CD-ROM² and SuperGrafx emulator.",
-      "version": "v1.1.1",
+      "version": "v1.2.0",
       "category": "Emulators",
-      "checksum": "68252034d9e9f213efb2fddc24fed8149cf7486a3381e54f72ddda06edb44ab7",
-      "last_update": "2026-12-11T13:04:46Z"
+      "checksum": "006227504bd0ef0d738118faf12ba2cafef9d10ff45e5d772a9a84d025273952",
+      "last_update": "2026-12-14T18:23:36Z"
     },
     {
       "id": "bizkut-unrar-ps5",
@@ -3032,15 +3032,15 @@
     {
       "id": "jjburtenshaw-ymirstation-ps5",
       "name": "YmirStation",
-      "filename": "YmirStation-PS5-v1.1.1.zip",
-      "url": "https://github.com/JJBurtenshaw/YmirStation-PS5/releases/download/v1.1.1/YmirStation-PS5-v1.1.1.zip",
+      "filename": "YmirStation-PS5-v1.2.0.zip",
+      "url": "https://github.com/JJBurtenshaw/YmirStation-PS5/releases/download/v1.2.0/YmirStation-PS5-v1.2.0.zip",
       "source": "https://github.com/JJBurtenshaw/YmirStation-PS5",
       "author": "JJBurtenshaw",
       "description": "Another port of the Ymir Sega Saturn emulator.",
-      "version": "v1.1.1",
+      "version": "v1.2.0",
       "category": "Emulators",
-      "checksum": "ada86ea2370eafb1bdf74cfd5fcfb7e0b25837559149c627b3676218ab13f4a6",
-      "last_update": "2026-12-11T13:04:27Z"
+      "checksum": "2d48767d6546a69156ee612257d084d8f6533880a33ea32c8d3509adecf4f618",
+      "last_update": "2026-12-14T18:23:08Z"
     },
     {
       "id": "mastershivnath007-ytps5-sponsorblock",
