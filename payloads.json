@@ -784,14 +784,14 @@
       "id": "ps5-payload-dev-ftpsrv",
       "name": "ftpsrv",
       "filename": "ftpsrv-ps5.elf",
-      "url": "https://github.com/ps5-payload-dev/ftpsrv/releases/download/v0.22/ftpsrv-ps5.elf",
+      "url": "https://github.com/ps5-payload-dev/ftpsrv/releases/download/v0.23/ftpsrv-ps5.elf",
       "source": "https://github.com/ps5-payload-dev/ftpsrv",
       "author": "ps5-payload-dev",
       "description": "FTP server on port 2121 for copying files to and from the console.",
-      "version": "v0.22",
+      "version": "v0.23",
       "category": "Files & Transfers",
-      "checksum": "41148c2c1cad1ea9e7cfde03e389fa918e3338e896d06167346de09adbdc8757",
-      "last_update": "2026-11-08T21:40:53Z"
+      "checksum": "93a20d6279e41af4a3d7c5d19edfa7954711a30e6dee921f7a33f3e447ef2ab9",
+      "last_update": "2026-12-16T20:57:02Z"
     },
     {
       "id": "ruinelson-ftpsrv-streamextract",
@@ -1265,14 +1265,14 @@
       "id": "theghostonline-ps5-lz4-compression",
       "name": "LZ4 Compression",
       "filename": "lz4-compression.elf",
-      "url": "https://theghostonline.dev/theghostonline/PS5-LZ4-Compression/releases/download/v1.6.4/lz4-compression.elf",
+      "url": "https://theghostonline.dev/theghostonline/PS5-LZ4-Compression/releases/download/v1.6.5/lz4-compression.elf",
       "source": "https://theghostonline.dev/theghostonline/ps5-lz4-compression",
       "author": "theghostonline",
       "description": "Shrinks games on the console with LZ4 packs and .ffpfsc compression.",
-      "version": "v1.6.4",
+      "version": "v1.6.5",
       "category": "Game Tools",
       "checksum": "",
-      "last_update": "2026-10-26T02:34:12Z"
+      "last_update": "2026-12-16T20:19:38Z"
     },
     {
       "id": "shcheglovnd-ps5-m2unmount",
@@ -1797,15 +1797,15 @@
     {
       "id": "x1nons-prefbar",
       "name": "PrefBar",
-      "filename": "Prefbar_V0.3.1.elf",
-      "url": "https://github.com/X1NONs/PrefBar/releases/download/v0.3.1/Prefbar_V0.3.1.elf",
+      "filename": "Prefbar_V0.4.0.elf",
+      "url": "https://github.com/X1NONs/PrefBar/releases/download/v0.4.0/Prefbar_V0.4.0.elf",
       "source": "https://github.com/X1NONs/PrefBar",
       "author": "X1NONs",
       "description": "In-game performance overlay.",
-      "version": "v0.3.1",
+      "version": "v0.4.0",
       "category": "Customisation",
-      "checksum": "b876836d4597e28e519ae6bc80df0eeceefde2e8648491c66d4983a779dff134",
-      "last_update": "2026-11-24T15:02:32Z"
+      "checksum": "908113b94f2411b258e691b66094ab8e5678021f998f459a5f24498285a4efd4",
+      "last_update": "2026-12-16T09:29:40Z"
     },
     {
       "id": "notmaj0r-prosperomgr",
@@ -2252,15 +2252,15 @@
     {
       "id": "press5elect-psflycast",
       "name": "PSFlyCast",
-      "filename": "PSFlyCast-v1.4.4.zip",
-      "url": "https://github.com/Press5elect/PSFlycast/releases/download/v1.4.4/PSFlyCast-v1.4.4.zip",
+      "filename": "PSFlyCast-v1.4.5.zip",
+      "url": "https://github.com/Press5elect/PSFlycast/releases/download/v1.4.5/PSFlyCast-v1.4.5.zip",
       "source": "https://github.com/Press5elect/PSFlycast",
       "author": "Press5elect",
       "description": "Dreamcast, NAOMI and Atomiswave emulator (Flycast) with a controller-only interface.",
-      "version": "v1.4.4",
+      "version": "v1.4.5",
       "category": "Emulators",
-      "checksum": "d137a610ab2cb7d7918563e4949ec1593febf0e5f829ee06bf5355427452fd10",
-      "last_update": "2026-12-14T06:25:45Z"
+      "checksum": "4f05d6535e110646fd947c7b4ecb9416543cff44f768f66bc9c5198a3602ebac",
+      "last_update": "2026-12-16T09:01:09Z"
     },
     {
       "id": "press5elect-psgopher",
@@ -2330,15 +2330,15 @@
     {
       "id": "zhengyuechushi-quark-dl-native",
       "name": "Quark Downloader",
-      "filename": "Pan-DL_v0.13.7.elf",
-      "url": "https://github.com/zhengyuechushi/pan-dl/releases/download/v0.13.7/Pan-DL_v0.13.7.elf",
+      "filename": "Pan-DL_v0.13.8.elf",
+      "url": "https://github.com/zhengyuechushi/pan-dl/releases/download/v0.13.8/Pan-DL_v0.13.8.elf",
       "source": "https://github.com/zhengyuechushi/quark-dl-native",
       "author": "zhengyuechushi",
       "description": "Logs in to Quark cloud drive by QR code and downloads files in bulk (Chinese UI).",
-      "version": "v0.13.7",
+      "version": "v0.13.8",
       "category": "Files & Transfers",
-      "checksum": "0f4fb8bf9a534966a040e17925bdb4cff67e742dd090b73deb8fce8f00b08840",
-      "last_update": "2026-12-14T19:13:43Z"
+      "checksum": "bac4d00ecd9a427f3675b40ed78ed950724e2d858b0c03fd4bddad3897878080",
+      "last_update": "2026-12-16T16:35:53Z"
     },
     {
       "id": "brunocprado-ps5jb-rb4-xboxguitar",
@@ -2811,15 +2811,15 @@
     {
       "id": "hsgod-ps5-fpsunlocker-gta6",
       "name": "ViceTuner (GTA VI)",
-      "filename": "ViceTuner_v2.3.2.elf",
-      "url": "https://github.com/HSgod/ViceTuner/releases/download/v2.3.2/ViceTuner_v2.3.2.elf",
+      "filename": "ViceTuner_v2.4.0.elf",
+      "url": "https://github.com/HSgod/ViceTuner/releases/download/v2.4.0/ViceTuner_v2.4.0.elf",
       "source": "https://github.com/HSgod/ps5-fpsunlocker-gta6",
       "author": "HSgod",
       "description": "Frame rate unlock, frame generation and extra options for GTA VI.",
-      "version": "v2.3.2",
+      "version": "v2.4.0",
       "category": "Game Tools",
-      "checksum": "530488763e8f0dcc3c4013d84cacf8d1ddac845cfe45d3b687cf53b81fb53fb4",
-      "last_update": "2026-12-14T09:02:05Z"
+      "checksum": "4968bdd65278db03db7699e10f77ea6de38fb7e1fc90ddac34fae17d60ab0a98",
+      "last_update": "2026-12-16T10:12:09Z"
     },
     {
       "id": "bps2414-visor-ps5",
@@ -2876,15 +2876,15 @@
     {
       "id": "owendswang-ps5-web-file-manager",
       "name": "Web File Manager",
-      "filename": "web-file-mgr-v1.16.elf",
-      "url": "https://github.com/owendswang/ps5-web-file-manager/releases/download/v1.16/web-file-mgr-v1.16.elf",
+      "filename": "web-file-mgr-v1.17.elf",
+      "url": "https://github.com/owendswang/ps5-web-file-manager/releases/download/v1.17/web-file-mgr-v1.17.elf",
       "source": "https://github.com/owendswang/ps5-web-file-manager",
       "author": "owendswang",
       "description": "File manager with a web UI: browse, copy, move, upload and unpack.",
-      "version": "v1.16",
+      "version": "v1.17",
       "category": "Files & Transfers",
-      "checksum": "ffbcb33767ff746a6a756b2b2835b27b08e58678b054cab6f46fcb0769f15471",
-      "last_update": "2026-12-09T16:32:21Z"
+      "checksum": "0f15a7c4599b95f9e587ed72453b05dec117187dd6f2724c913d58050f2b0b06",
+      "last_update": "2026-12-16T18:42:26Z"
     },
     {
       "id": "itsplk-ps5-webkit-autoloader",
