@@ -471,15 +471,15 @@
     {
       "id": "press5elect-crux2",
       "name": "Crux2",
-      "filename": "Crux2-v1.0.27.zip",
-      "url": "https://github.com/Press5elect/Crux2/releases/download/v1.0.27/Crux2-v1.0.27.zip",
+      "filename": "Crux2-v1.0.28.zip",
+      "url": "https://github.com/Press5elect/Crux2/releases/download/v1.0.28/Crux2-v1.0.28.zip",
       "source": "https://github.com/Press5elect/Crux2",
       "author": "Press5elect",
       "description": "PlayStation 2 emulator (PCSX2) with a Big Picture library, network shares, USB disc drives and RetroAchievements.",
-      "version": "v1.0.27",
+      "version": "v1.0.28",
       "category": "Emulators",
-      "checksum": "33abb073435a345446156821fb75320b699ef2f083316935c6fb1c998a2d9150",
-      "last_update": "2026-12-13T07:36:16Z"
+      "checksum": "f12f4d246470b4d35ac3399dac3416fc5486a7d09813d196060ce8e71baa5f36",
+      "last_update": "2026-12-15T20:34:28Z"
     },
     {
       "id": "davidalex95-ps5_custom_notifications",
@@ -1161,14 +1161,14 @@
       "id": "echostretch-kstuff-ng",
       "name": "kstuff-ng",
       "filename": "kstuff.elf",
-      "url": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.04/kstuff.elf",
+      "url": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.05/kstuff.elf",
       "source": "https://github.com/EchoStretch/kstuff-ng",
       "author": "EchoStretch",
       "description": "Next-generation kstuff: kernel patches for running homebrew and backups, with newer firmware support and fixes.",
-      "version": "v1.04",
+      "version": "v1.05",
       "category": "Jailbreak & HEN",
-      "checksum": "e026e08c000faba8a9efc22e37380f689f4978133ed2bfaff7f2f7d863bb0d00",
-      "last_update": "2026-12-04T23:19:32Z"
+      "checksum": "9eaf97eb17fe570ae8d30d553ff4b980252304ee06826070a5c565245e20bdcf",
+      "last_update": "2026-12-16T07:09:44Z"
     },
     {
       "id": "aydencharles-kylin-core-release",
@@ -1252,14 +1252,14 @@
       "id": "lilpez-lpz-framegen",
       "name": "LPZ Framegen",
       "filename": "lpz_framegen.elf",
-      "url": "https://github.com/Lilpez/LPZ-Framegen/releases/download/v1.3.6/lpz_framegen.elf",
+      "url": "https://github.com/Lilpez/LPZ-Framegen/releases/download/v2.0/lpz_framegen.elf",
       "source": "https://github.com/Lilpez/LPZ-Framegen",
       "author": "Lilpez",
       "description": "Frame generation that takes one specific title (PPSA38500) from 30 to 60 FPS.",
-      "version": "v1.3.6",
+      "version": "v2.0",
       "category": "Game Tools",
-      "checksum": "87f1f738122a23fc37b543da516c816c67ddd1788959be7d8dcc67bf00b6e0fa",
-      "last_update": "2026-12-08T01:35:21Z"
+      "checksum": "d57b2bce7dd2918d496f83a2d25cdce49a4a8bbaee48f026d914c720f0769cbd",
+      "last_update": "2026-12-16T02:20:56Z"
     },
     {
       "id": "theghostonline-ps5-lz4-compression",
@@ -1589,15 +1589,15 @@
     {
       "id": "knutwurst-ps5-patchdl",
       "name": "PatchDL",
-      "filename": "patchdl_0.3.16.elf",
-      "url": "https://github.com/knutwurst/ps5-patchdl/releases/download/v0.3.16/patchdl_0.3.16.elf",
+      "filename": "patchdl_0.3.17.elf",
+      "url": "https://github.com/knutwurst/ps5-patchdl/releases/download/v0.3.17/patchdl_0.3.17.elf",
       "source": "https://github.com/knutwurst/ps5-patchdl",
       "author": "knutwurst",
       "description": "Finds the newest official update for every installed PS5 and PS4 game, downloads it with resume and installs it. Web UI and a home screen tile.",
-      "version": "v0.3.16",
+      "version": "v0.3.17",
       "category": "Game Tools",
-      "checksum": "2a8396ee08da771d6dca41a26d4a2242e12737ac2d37844b2f9ba9728b59bd40",
-      "last_update": "2026-12-12T12:46:24Z"
+      "checksum": "d231fe2efc0564de7ecc75c0da55c7354ae609b78f862ae1c4d875606b103106",
+      "last_update": "2026-12-15T18:48:24Z"
     },
     {
       "id": "bornaradusin-pc5",
@@ -2291,15 +2291,15 @@
     {
       "id": "press5elect-psswanstation",
       "name": "PSSwanStation",
-      "filename": "PSSwanStation-PS5-PPSA99248-build30.zip",
-      "url": "https://github.com/Press5elect/PSSwanStation/releases/download/build30/PSSwanStation-PS5-PPSA99248-build30.zip",
+      "filename": "PSSwanStation-PS5-PPSA99248-build31.zip",
+      "url": "https://github.com/Press5elect/PSSwanStation/releases/download/build31/PSSwanStation-PS5-PPSA99248-build31.zip",
       "source": "https://github.com/Press5elect/PSSwanStation",
       "author": "Press5elect",
       "description": "PlayStation 1 emulator (SwanStation) with ES-DE themes, network shares, USB disc drives, CRT shaders and RetroAchievements.",
-      "version": "build30",
+      "version": "build31",
       "category": "Emulators",
-      "checksum": "ac7fc4213fc127a338992a2455be17269e43bd612a3aab3a0498aad972ad370c",
-      "last_update": "2026-12-13T13:59:47Z"
+      "checksum": "210798fbb6a496ba7b713e6c450581ff2e72d9acd43affe044333be8be4bcdb2",
+      "last_update": "2026-12-15T19:06:56Z"
     },
     {
       "id": "synopiia-psxs5",
@@ -2629,15 +2629,15 @@
     {
       "id": "owendswang-ps5-syslang",
       "name": "System Language (English US)",
-      "filename": "syslang-en-US-v0.4.elf",
-      "url": "https://github.com/owendswang/ps5-syslang/releases/download/v0.4/syslang-en-US-v0.4.elf",
+      "filename": "syslang-en-US-v0.3.elf",
+      "url": "https://github.com/owendswang/ps5-syslang/releases/download/v0.3/syslang-en-US-v0.3.elf",
       "source": "https://github.com/owendswang/ps5-syslang",
       "author": "owendswang",
       "description": "Switches the system language; the repository has a payload for every language.",
-      "version": "v0.4",
+      "version": "v0.3",
       "category": "Customisation",
-      "checksum": "99fdc0606d9835d3c6b2fb9824717c880b0b49e4a79f6279d1a9d10fe6db2d09",
-      "last_update": "2026-12-10T14:31:26Z"
+      "checksum": "ad76285422965763a08ff63e000bf7af07eea38baf37f58c4dad99a8c610fec0",
+      "last_update": "2026-10-18T16:22:59Z"
     },
     {
       "id": "stonedmodder-ps5-systemstatemanager",
@@ -3019,15 +3019,15 @@
     {
       "id": "wamphyre-ymirps5",
       "name": "YmirPS5",
-      "filename": "YmirPS5-0.7.6-PPSA98567.zip",
-      "url": "https://github.com/Wamphyre/YmirPS5/releases/download/v0.7.6/YmirPS5-0.7.6-PPSA98567.zip",
+      "filename": "YmirPS5-0.7.7-PPSA98567.zip",
+      "url": "https://github.com/Wamphyre/YmirPS5/releases/download/v0.7.7/YmirPS5-0.7.7-PPSA98567.zip",
       "source": "https://github.com/Wamphyre/YmirPS5",
       "author": "Wamphyre",
       "description": "Sega Saturn emulator (Ymir) with USB disc drive support, Vulkan, FSR upscaling and frame generation, cheats and save states.",
-      "version": "v0.7.6",
+      "version": "v0.7.7",
       "category": "Emulators",
-      "checksum": "e06e625de583843220a27044e3cc7a9bceb834d4756e0e561fdb860b5de55179",
-      "last_update": "2026-12-07T13:44:37Z"
+      "checksum": "57003ce549558927429e92a2320c13db9d986a5179f6d1626d8da949513904be",
+      "last_update": "2026-12-15T21:12:51Z"
     },
     {
       "id": "jjburtenshaw-ymirstation-ps5",
