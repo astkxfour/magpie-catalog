@@ -1993,14 +1993,14 @@
       "id": "strongt1me-ps5-medic-ui-tool",
       "name": "PS5 Medic",
       "filename": "ps5medic-launcher.elf",
-      "url": "https://github.com/strongt1me/ps5-medic-ui-tool/releases/download/v0.6.3/ps5medic-launcher.elf",
+      "url": "https://github.com/strongt1me/ps5-medic-ui-tool/releases/download/v0.6.4/ps5medic-launcher.elf",
       "source": "https://github.com/strongt1me/ps5-medic-ui-tool",
       "author": "strongt1me",
       "description": "Checks the console, explains problems in plain language, and offers safe repairs.",
-      "version": "v0.6.3",
+      "version": "v0.6.4",
       "category": "System & Maintenance",
-      "checksum": "8cb79439744606785a0100f4c4bdef15818bd88d806dee4ad132d97664b19fa4",
-      "last_update": "2026-12-01T13:37:16Z"
+      "checksum": "9c6e01811d49a2827b9a82e0103e9a5a82e94ff62b69cca969358bf3f406a8a4",
+      "last_update": "2026-12-17T23:07:37Z"
     },
     {
       "id": "heydemoura-ps5-memcard",
