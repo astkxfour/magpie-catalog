@@ -1993,14 +1993,14 @@
       "id": "strongt1me-ps5-medic-ui-tool",
       "name": "PS5 Medic",
       "filename": "ps5medic-launcher.elf",
-      "url": "https://github.com/strongt1me/ps5-medic-ui-tool/releases/download/v0.6.4/ps5medic-launcher.elf",
+      "url": "https://github.com/strongt1me/ps5-medic-ui-tool/releases/download/v0.6.5/ps5medic-launcher.elf",
       "source": "https://github.com/strongt1me/ps5-medic-ui-tool",
       "author": "strongt1me",
       "description": "Checks the console, explains problems in plain language, and offers safe repairs.",
-      "version": "v0.6.4",
+      "version": "v0.6.5",
       "category": "System & Maintenance",
-      "checksum": "9c6e01811d49a2827b9a82e0103e9a5a82e94ff62b69cca969358bf3f406a8a4",
-      "last_update": "2026-12-17T23:07:37Z"
+      "checksum": "26e7c7d88e7578f36917f5efe584b9cb61522412d3c2bece32112084aef8bc7c",
+      "last_update": "2026-12-18T21:40:13Z"
     },
     {
       "id": "heydemoura-ps5-memcard",
@@ -2200,15 +2200,15 @@
     {
       "id": "phantomptr-ps5upload",
       "name": "ps5upload",
-      "filename": "ps5upload-13.1.41.elf",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.41/ps5upload-13.1.41.elf",
+      "filename": "ps5upload-13.1.43.elf",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.43/ps5upload-13.1.43.elf",
       "source": "https://github.com/phantomptr/ps5upload",
       "author": "phantomptr",
       "description": "Sends games, apps and homebrew to the console and manages it from a computer, phone or browser.",
-      "version": "v13.1.41",
+      "version": "v13.1.43",
       "category": "Files & Transfers",
-      "checksum": "e668e3c27509ed3d42d0434c9d88089ece54c20a22ebc6e70079f79ae0d68c4c",
-      "last_update": "2026-12-18T09:29:01Z"
+      "checksum": "dfd8ddbdd8424e48acbf47c9f0463bdd09f8b8a050ab2c3622b2de72813e0251",
+      "last_update": "2026-12-18T21:40:02Z"
     },
     {
       "id": "brinootk-ps5x360",
