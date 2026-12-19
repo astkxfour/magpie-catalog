@@ -2330,15 +2330,15 @@
     {
       "id": "zhengyuechushi-quark-dl-native",
       "name": "Quark Downloader",
-      "filename": "Pan-DL_v0.13.12.elf",
-      "url": "https://github.com/zhengyuechushi/pan-dl/releases/download/v0.13.12/Pan-DL_v0.13.12.elf",
+      "filename": "Pan-DL_v0.13.14.elf",
+      "url": "https://github.com/zhengyuechushi/pan-dl/releases/download/v0.13.14/Pan-DL_v0.13.14.elf",
       "source": "https://github.com/zhengyuechushi/quark-dl-native",
       "author": "zhengyuechushi",
       "description": "Logs in to Quark cloud drive by QR code and downloads files in bulk (Chinese UI).",
-      "version": "v0.13.12",
+      "version": "v0.13.14",
       "category": "Files & Transfers",
-      "checksum": "f5c022f7a620cc74e35b3c826c938a9287e28b27b1dfda3752a25a960a71cf44",
-      "last_update": "2026-12-18T11:09:41Z"
+      "checksum": "70d0b9423751fe2bb001e96d104c9276e953607d5532adcd1709ffcf79a9dc95",
+      "last_update": "2026-12-19T17:51:16Z"
     },
     {
       "id": "brunocprado-ps5jb-rb4-xboxguitar",
