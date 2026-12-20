@@ -692,15 +692,15 @@
     {
       "id": "gronedwaffel-etahen-11.00-13.60",
       "name": "etaHEN 11.00–13.60",
-      "filename": "etaHEN-11.00-13.60.elf",
-      "url": "https://github.com/GronedWaffel/etahen-11.00-13.60/releases/download/v2.5B-unified.1/etaHEN-11.00-13.60.elf",
+      "filename": "etaHEN-14.00-14.10-experimental.elf",
+      "url": "https://github.com/GronedWaffel/etahen-11.00-13.60/releases/download/v2.5B-14x-experimental.1/etaHEN-14.00-14.10-experimental.elf",
       "source": "https://github.com/GronedWaffel/etahen-11.00-13.60",
       "author": "GronedWaffel",
       "description": "Unofficial port of etaHEN 2.5B for firmware 11.00 to 13.60, with the Toolbox, plugins and FPS options.",
-      "version": "v2.5B-unified.1",
+      "version": "v2.5B-14x-experimental.1",
       "category": "Jailbreak & HEN",
-      "checksum": "46c161473b27d12f1fa5e2d1d10466ce587db841ed9e8d71a219424d8fcf637f",
-      "last_update": "2026-10-05T16:00:19Z"
+      "checksum": "dabe95f9c0fa91871bfbbafadc018eb7ce9ec049d612f4e9cb697c4fd2d122bb",
+      "last_update": "2026-12-20T21:09:20Z"
     },
     {
       "id": "owendswang-ps5-fan-control",
@@ -1304,14 +1304,14 @@
       "id": "delfus77-maxpack-ps5",
       "name": "MaxPack",
       "filename": "maxpack.elf",
-      "url": "https://github.com/DeLFuS77/maxpack-ps5/releases/download/v1.5.0/maxpack.elf",
+      "url": "https://github.com/DeLFuS77/maxpack-ps5/releases/download/v1.6.0/maxpack.elf",
       "source": "https://github.com/DeLFuS77/maxpack-ps5",
       "author": "DeLFuS77",
       "description": "Mounts, installs and plays your games, including .p5z packs played as they are without unpacking.",
-      "version": "v1.5.0",
+      "version": "v1.6.0",
       "category": "Game Tools",
-      "checksum": "eca276c266873a3bfae5c0f2fe444406c248a63cbb6512b2ec97e97ea5e578a7",
-      "last_update": "2026-12-07T13:21:39Z"
+      "checksum": "ca01a6def2753e6e4e73d9dd762ba348cc55ba09570985667ed96a77f522cb1f",
+      "last_update": "2026-12-20T19:34:28Z"
     },
     {
       "id": "seregonwar-memdbg",
