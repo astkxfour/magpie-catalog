@@ -2200,15 +2200,15 @@
     {
       "id": "phantomptr-ps5upload",
       "name": "ps5upload",
-      "filename": "ps5upload-13.1.47.elf",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.47/ps5upload-13.1.47.elf",
+      "filename": "ps5upload-13.1.49.elf",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.49/ps5upload-13.1.49.elf",
       "source": "https://github.com/phantomptr/ps5upload",
       "author": "phantomptr",
       "description": "Sends games, apps and homebrew to the console and manages it from a computer, phone or browser.",
-      "version": "v13.1.47",
+      "version": "v13.1.49",
       "category": "Files & Transfers",
-      "checksum": "4fbe7a1003aa3ab14192e77e98a607c8eb273365be7b12283be9dc4d59c85b31",
-      "last_update": "2026-12-20T03:18:26Z"
+      "checksum": "5fc9427d114fa318340ea83312eb869b2c0f0e332d5234cc40afde9e62526c5f",
+      "last_update": "2026-12-20T10:21:30Z"
     },
     {
       "id": "brinootk-ps5x360",
@@ -2734,14 +2734,14 @@
       "id": "grzegorz2047-trinityxsx",
       "name": "TrinityXSX",
       "filename": "PPSA83601.zip",
-      "url": "https://github.com/grzegorz2047/TrinityXSX/releases/download/v0.2.21/PPSA83601.zip",
+      "url": "https://github.com/grzegorz2047/TrinityXSX/releases/download/v0.3.0/PPSA83601.zip",
       "source": "https://github.com/grzegorz2047/TrinityXSX",
       "author": "grzegorz2047",
       "description": "Runtime and library for DRM-free PC/GOG and Xbox Series (GDK) games, with an on-console GOG installer, mouse and keyboard, and a web companion.",
-      "version": "v0.2.21",
+      "version": "v0.3.0",
       "category": "Emulators",
-      "checksum": "96ae9e74120799022e20abfc3e294a9267ed64b9e524a8c59259f0bfc156e359",
-      "last_update": "2026-11-28T18:00:14Z"
+      "checksum": "d68a3d8e2b18fc3430fa8dfd55938e44bb77cfafda75b40d2b89317306f51085",
+      "last_update": "2026-12-20T06:12:25Z"
     },
     {
       "id": "heydemoura-ps5-trophy-share",
