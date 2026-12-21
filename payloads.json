@@ -302,15 +302,15 @@
     {
       "id": "papyszoo-botw-bettervr-ps5",
       "name": "Breath of the Wild VR",
-      "filename": "BotW-VR-v0.9.0.zip",
-      "url": "https://github.com/Papyszoo/botw-bettervr-ps5/releases/download/v0.9.0/BotW-VR-v0.9.0.zip",
+      "filename": "BotW-VR-v1.0.0.zip",
+      "url": "https://github.com/Papyszoo/botw-bettervr-ps5/releases/download/v1.0.0/BotW-VR-v1.0.0.zip",
       "source": "https://github.com/Papyszoo/botw-bettervr-ps5",
       "author": "Papyszoo",
       "description": "Plays your own Breath of the Wild dump in PS VR2 with Sense controllers, through BetterVR in Cemu. Experimental.",
-      "version": "v0.9.0",
+      "version": "v1.0.0",
       "category": "Emulators",
-      "checksum": "c6297e4425d4a7eaa0a93af0fe65eaa69a76bde37cec3ef4a8a28bffb41b105b",
-      "last_update": "2026-12-11T17:39:36Z"
+      "checksum": "c2aecd2dbfdc1b6651eea0435a6efadc38cf010cf32e1267c996b02ff471bc1e",
+      "last_update": "2026-12-21T12:27:32Z"
     },
     {
       "id": "miladrtx-breeze",
@@ -744,15 +744,15 @@
     {
       "id": "mistertemaki-fbneo-ps5",
       "name": "FinalBurn Neo",
-      "filename": "FBNeoPS5-v2.5.elf",
-      "url": "https://github.com/MisterTemaki/fbneo-ps5/releases/download/v2.5/FBNeoPS5-v2.5.elf",
+      "filename": "FBNeoPS5-v2.6.elf",
+      "url": "https://github.com/MisterTemaki/fbneo-ps5/releases/download/v2.6/FBNeoPS5-v2.6.elf",
       "source": "https://github.com/MisterTemaki/fbneo-ps5",
       "author": "MisterTemaki",
       "description": "Arcade emulator (FinalBurn Neo) as a native app.",
-      "version": "v2.5",
+      "version": "v2.6",
       "category": "Emulators",
-      "checksum": "9b46d59d982e4bf3aad240f1e0bd3070c72baf9c387a251a19fc30a9ebd77316",
-      "last_update": "2026-12-10T22:25:11Z"
+      "checksum": "b27ea9a0bafadf7165b38811e5b608a032e1ce441463ea56cdaa764435a33b3e",
+      "last_update": "2026-12-21T10:33:41Z"
     },
     {
       "id": "kernelforgelabs-prosperoeden-switch-ui",
@@ -965,15 +965,15 @@
     {
       "id": "x-f1reball-x-hearbridge-ps5",
       "name": "HearBridge",
-      "filename": "HearBridge-1.5.0.elf",
-      "url": "https://github.com/X-F1REBALL-X/HearBridge-PS5/releases/download/v1.5.0/HearBridge-1.5.0.elf",
+      "filename": "HearBridge-1.5.1.elf",
+      "url": "https://github.com/X-F1REBALL-X/HearBridge-PS5/releases/download/v1.5.1/HearBridge-1.5.1.elf",
       "source": "https://github.com/X-F1REBALL-X/HearBridge-PS5",
       "author": "X-F1REBALL-X",
       "description": "Game audio on any Bluetooth headphones or earbuds.",
-      "version": "v1.5.0",
+      "version": "v1.5.1",
       "category": "Audio & Bluetooth",
-      "checksum": "a99c94b742378e0abb6d432b7f73adb661d5d0a3e0d8b99b6f39411f7435dccf",
-      "last_update": "2026-12-12T05:05:25Z"
+      "checksum": "ca6255a7c1efbc36faa25841959ed057fa87307df8528357a2862e894b7bdb3d",
+      "last_update": "2026-12-21T14:48:11Z"
     },
     {
       "id": "x-f1reball-x-hearbridge-browser",
@@ -1589,15 +1589,15 @@
     {
       "id": "knutwurst-ps5-patchdl",
       "name": "PatchDL",
-      "filename": "patchdl_0.3.17.elf",
-      "url": "https://github.com/knutwurst/ps5-patchdl/releases/download/v0.3.17/patchdl_0.3.17.elf",
+      "filename": "patchdl_0.3.18.elf",
+      "url": "https://github.com/knutwurst/ps5-patchdl/releases/download/v0.3.18/patchdl_0.3.18.elf",
       "source": "https://github.com/knutwurst/ps5-patchdl",
       "author": "knutwurst",
       "description": "Finds the newest official update for every installed PS5 and PS4 game, downloads it with resume and installs it. Web UI and a home screen tile.",
-      "version": "v0.3.17",
+      "version": "v0.3.18",
       "category": "Game Tools",
-      "checksum": "d231fe2efc0564de7ecc75c0da55c7354ae609b78f862ae1c4d875606b103106",
-      "last_update": "2026-12-15T18:48:24Z"
+      "checksum": "e991d715f24ea23949d9684c8de7f08157b9addfe65fdf2725341f41f69eb560",
+      "last_update": "2026-12-21T08:52:09Z"
     },
     {
       "id": "bornaradusin-pc5",
@@ -2200,15 +2200,15 @@
     {
       "id": "phantomptr-ps5upload",
       "name": "ps5upload",
-      "filename": "ps5upload-13.1.51.elf",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.51/ps5upload-13.1.51.elf",
+      "filename": "ps5upload-13.1.52.elf",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.52/ps5upload-13.1.52.elf",
       "source": "https://github.com/phantomptr/ps5upload",
       "author": "phantomptr",
       "description": "Sends games, apps and homebrew to the console and manages it from a computer, phone or browser.",
-      "version": "v13.1.51",
+      "version": "v13.1.52",
       "category": "Files & Transfers",
-      "checksum": "b4ee479aac07c7e63f2f93eaf9fe6609d17cefbedcf6ef86db7e66eca46c5da6",
-      "last_update": "2026-12-21T02:01:07Z"
+      "checksum": "b74b1db8ea0a1e552be121f445d06a8a377c1fd7f2afd6572154e17b28893d0f",
+      "last_update": "2026-12-21T07:40:50Z"
     },
     {
       "id": "brinootk-ps5x360",
@@ -2551,15 +2551,15 @@
     {
       "id": "diyforfun-sono-ps5",
       "name": "Sono",
-      "filename": "sono_v0.1.6.elf",
-      "url": "https://github.com/diyforfun/Sono-PS5/releases/download/v0.1.6/sono_v0.1.6.elf",
+      "filename": "sono-v0.1.7.elf",
+      "url": "https://github.com/diyforfun/Sono-PS5/releases/download/v0.1.7/sono-v0.1.7.elf",
       "source": "https://github.com/diyforfun/Sono-PS5",
       "author": "diyforfun",
       "description": "Minimal Bluetooth audio with a one-page web UI, for the built-in chip or a USB adapter (Chinese UI).",
-      "version": "v0.1.6",
+      "version": "v0.1.7",
       "category": "Audio & Bluetooth",
-      "checksum": "bcd1deff9b5f68e787ab6eeb76d550fd605509aa26c325fca4d5f5d3039d278c",
-      "last_update": "2026-12-12T15:48:08Z"
+      "checksum": "e742902909156a97b7ff5532559b946bdc3cec7d85873286535f8bcfa757abe9",
+      "last_update": "2026-12-21T08:04:12Z"
     },
     {
       "id": "xnos666-soundbridge-ps5",
