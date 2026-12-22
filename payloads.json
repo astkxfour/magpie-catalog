@@ -238,14 +238,14 @@
       "id": "itsblurf-bfpilot",
       "name": "BFpilot",
       "filename": "bfpilot.elf",
-      "url": "https://github.com/ItsBlurf/BFpilot/releases/download/v0.5.0/bfpilot.elf",
+      "url": "https://github.com/ItsBlurf/BFpilot/releases/download/v0.5.1/bfpilot.elf",
       "source": "https://github.com/ItsBlurf/BFpilot",
       "author": "ItsBlurf",
       "description": "Light file manager in the browser.",
-      "version": "v0.5.0",
+      "version": "v0.5.1",
       "category": "Files & Transfers",
-      "checksum": "a27b950bc3465f998bc83ab63770be5441327a19f2c4f9b0e93188f3a7920bfd",
-      "last_update": "2026-12-19T22:53:39Z"
+      "checksum": "5056adf7ee1a1d3b8d46aefec8ba660e63616b2ce6d9cae8fb5dceaca40a3b56",
+      "last_update": "2026-12-21T20:58:41Z"
     },
     {
       "id": "itsblurf-bfplayer",
@@ -1603,14 +1603,14 @@
       "id": "bornaradusin-pc5",
       "name": "PC5",
       "filename": "PPSA11018.zip",
-      "url": "https://github.com/bornaradusin/PC5/releases/download/v2.7.0/PPSA11018.zip",
+      "url": "https://github.com/bornaradusin/PC5/releases/download/v2.7.1/PPSA11018.zip",
       "source": "https://github.com/bornaradusin/PC5",
       "author": "bornaradusin",
       "description": "Launcher for your own PC games through Wine, DXVK and VKD3D-Proton, with covers, DualSense support, up to four players and a web page.",
-      "version": "v2.7.0",
+      "version": "v2.7.1",
       "category": "Emulators",
-      "checksum": "0e1839a5050003e3f196554244de6f2bd7e59b43c5dc17da5e2fa2fa3a06091e",
-      "last_update": "2026-12-20T02:32:53Z"
+      "checksum": "ea9215ef423c4fe6208d7b0249cec150cb2544d5617f20c6b76da38a2e015a14",
+      "last_update": "2026-12-21T20:12:49Z"
     },
     {
       "id": "rastafairy-ps5-permission-broker",
@@ -2045,14 +2045,14 @@
       "id": "manos555555-ps5-suite",
       "name": "PS5 Suite",
       "filename": "ps5_suite_server.elf",
-      "url": "https://github.com/manos555555/PS5-Suite/releases/download/v8.1.1/ps5_suite_server.elf",
+      "url": "https://github.com/manos555555/PS5-Suite/releases/download/v8.2.0/ps5_suite_server.elf",
       "source": "https://github.com/manos555555/PS5-Suite",
       "author": "manos555555",
       "description": "All-in-one manager with fast parallel transfers, game mounting, saves, system monitor, PKG installs and fan tools, with desktop and Android apps.",
-      "version": "v8.1.1",
+      "version": "v8.2.0",
       "category": "Files & Transfers",
-      "checksum": "5ced382872a503e43db856076c319113a00a25fdddf747e3e575813c9f565237",
-      "last_update": "2026-11-09T18:25:14Z"
+      "checksum": "045a97f209ffc65bff1f8bea7f42d0e8d98fa1d574b894ec7a614a676f9a91a2",
+      "last_update": "2026-12-21T20:30:27Z"
     },
     {
       "id": "blaze414-ps5-theme",
@@ -2811,15 +2811,15 @@
     {
       "id": "hsgod-ps5-fpsunlocker-gta6",
       "name": "ViceTuner (GTA VI)",
-      "filename": "ViceTuner_v2.4.0.elf",
-      "url": "https://github.com/HSgod/ViceTuner/releases/download/v2.4.0/ViceTuner_v2.4.0.elf",
+      "filename": "ViceTuner_v2.4.1.elf",
+      "url": "https://github.com/HSgod/ViceTuner/releases/download/v2.4.1/ViceTuner_v2.4.1.elf",
       "source": "https://github.com/HSgod/ps5-fpsunlocker-gta6",
       "author": "HSgod",
       "description": "Frame rate unlock, frame generation and extra options for GTA VI.",
-      "version": "v2.4.0",
+      "version": "v2.4.1",
       "category": "Game Tools",
-      "checksum": "4968bdd65278db03db7699e10f77ea6de38fb7e1fc90ddac34fae17d60ab0a98",
-      "last_update": "2026-12-16T10:12:09Z"
+      "checksum": "18abbee9eb4b72bae6858fa64c327fb18b18f4cfc11ab6a722990c23c3c506f6",
+      "last_update": "2026-12-22T00:04:41Z"
     },
     {
       "id": "bps2414-visor-ps5",
