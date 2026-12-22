@@ -342,14 +342,14 @@
       "id": "techsociology-ps5_appcache_remove",
       "name": "Browser Cache Remove",
       "filename": "Browser_appCache_remove.elf",
-      "url": "https://github.com/Techsociology/ps5_appcache_remove/releases/download/v1.0.0/Browser_appCache_remove.elf",
+      "url": "https://github.com/Techsociology/ps5_appcache_remove/releases/download/v1.0.1/Browser_appCache_remove.elf",
       "source": "https://github.com/Techsociology/ps5_appcache_remove",
       "author": "Techsociology",
       "description": "Clears the web browser's cache, cookies and storage for every user.",
-      "version": "v1.0.0",
+      "version": "v1.0.1",
       "category": "System & Maintenance",
-      "checksum": "c2c499d7c20da17043a77a1a74f7c57e551aea3b97189dacc55417af26eee12d",
-      "last_update": "2026-10-19T19:45:01Z"
+      "checksum": "f0bd183b7bc92000c64562915c29dd297641f85226aa2da5cad70608652ac6fa",
+      "last_update": "2026-12-22T21:59:34Z"
     },
     {
       "id": "ramalhoboss-browserps5",
@@ -601,15 +601,15 @@
     {
       "id": "techsociology-ps5_download_manager",
       "name": "Download Manager",
-      "filename": "dlmgr_v0.1.0.elf",
-      "url": "https://github.com/Techsociology/ps5_download_manager/releases/download/v0.1.0/dlmgr_v0.1.0.elf",
+      "filename": "dlmgr_v0.1.1.elf",
+      "url": "https://github.com/Techsociology/ps5_download_manager/releases/download/v0.1.1/dlmgr_v0.1.1.elf",
       "source": "https://github.com/Techsociology/ps5_download_manager",
       "author": "Techsociology",
       "description": "Download manager in the browser with queues, resume, multiple connections and a link grabber.",
-      "version": "v0.1.0",
+      "version": "v0.1.1",
       "category": "Files & Transfers",
-      "checksum": "5bc98fefd89a7a79911ca53ea58356d8d37cd0fd5aacc1fc6dba90f7db0d8e92",
-      "last_update": "2026-11-10T12:57:24Z"
+      "checksum": "237923948c3874fbafa347c6b2cdd0c0917352f698df9c258363b232d17ae397",
+      "last_update": "2026-12-22T22:35:26Z"
     },
     {
       "id": "iziman127-ps5-dualsense-deadzone",
@@ -1122,14 +1122,14 @@
       "id": "quer3q-kraken-mount",
       "name": "Kraken Mount",
       "filename": "kraken-mount.elf",
-      "url": "https://github.com/quer3q/kraken-mount/releases/download/v0.6.0/kraken-mount.elf",
+      "url": "https://github.com/quer3q/kraken-mount/releases/download/v0.6.1/kraken-mount.elf",
       "source": "https://github.com/quer3q/kraken-mount",
       "author": "quer3q",
       "description": "A small, simple game mounter.",
-      "version": "v0.6.0",
+      "version": "v0.6.1",
       "category": "Game Tools",
-      "checksum": "a537692f940034c70371f72fada42314cddecc1500140fe1cf9df60b4f77bf83",
-      "last_update": "2026-12-19T14:10:41Z"
+      "checksum": "7fcc34278ff285a813abdcd068cf5b2e15a1fd6a97e9c808561ee6be7d0a640c",
+      "last_update": "2026-12-22T15:35:56Z"
     },
     {
       "id": "echostretch-kstuff-lite",
@@ -1375,7 +1375,7 @@
       "description": "Small DNS proxy on the console, for blocking update and telemetry servers.",
       "version": "0.4",
       "category": "Network & Remote",
-      "checksum": "fcfb7d47c3b295560ea1603dc015f7c4950353ef0faca16428bd425680ef1fc5",
+      "checksum": "fea649cea7546eab716b571226fb3f7038f60087cf1fca24c33aa843c4761ab1",
       "last_update": "2026-08-04T18:27:26Z"
     },
     {
@@ -1603,14 +1603,14 @@
       "id": "bornaradusin-pc5",
       "name": "PC5",
       "filename": "PPSA11018.zip",
-      "url": "https://github.com/bornaradusin/PC5/releases/download/v2.7.1/PPSA11018.zip",
+      "url": "https://github.com/bornaradusin/PC5/releases/download/v2.7.2/PPSA11018.zip",
       "source": "https://github.com/bornaradusin/PC5",
       "author": "bornaradusin",
       "description": "Launcher for your own PC games through Wine, DXVK and VKD3D-Proton, with covers, DualSense support, up to four players and a web page.",
-      "version": "v2.7.1",
+      "version": "v2.7.2",
       "category": "Emulators",
-      "checksum": "ea9215ef423c4fe6208d7b0249cec150cb2544d5617f20c6b76da38a2e015a14",
-      "last_update": "2026-12-21T20:12:49Z"
+      "checksum": "66620100e2711f5da24fe4bb1acafc8b2a9dc530a147d1924051656830668f16",
+      "last_update": "2026-12-22T16:26:29Z"
     },
     {
       "id": "rastafairy-ps5-permission-broker",
@@ -1927,15 +1927,15 @@
     {
       "id": "quer3q-ps5-dump-forge",
       "name": "PS5 Dump Forge",
-      "filename": "ps5-dump-forge-0.7.0-ps5.elf",
-      "url": "https://github.com/quer3q/ps5-dump-forge/releases/download/v0.7.0/ps5-dump-forge-0.7.0-ps5.elf",
+      "filename": "ps5-dump-forge-0.7.1-ps5.elf",
+      "url": "https://github.com/quer3q/ps5-dump-forge/releases/download/v0.7.1/ps5-dump-forge-0.7.1-ps5.elf",
       "source": "https://github.com/quer3q/ps5-dump-forge",
       "author": "quer3q",
       "description": "Toolkit for working with game dumps, which also runs on the PS5 itself.",
-      "version": "v0.7.0",
+      "version": "v0.7.1",
       "category": "Game Tools",
-      "checksum": "f7d33b34ae368b5b9b5d4ab778d300d9230d6e62fcf9ae53e2c76bac6f547824",
-      "last_update": "2026-12-19T08:14:02Z"
+      "checksum": "c9147264f53b60c573c457e646c23573969280680a481a0cb7dfce1ef904a632",
+      "last_update": "2026-12-22T15:15:32Z"
     },
     {
       "id": "marice-ps5-exporter",
@@ -2291,15 +2291,15 @@
     {
       "id": "press5elect-psswanstation",
       "name": "PSSwanStation",
-      "filename": "PSSwanStation-PS5-PPSA99248-build31.zip",
-      "url": "https://github.com/Press5elect/PSSwanStation/releases/download/build31/PSSwanStation-PS5-PPSA99248-build31.zip",
+      "filename": "PSSwanStation-PS5-PPSA99248-build32.zip",
+      "url": "https://github.com/Press5elect/PSSwanStation/releases/download/build32/PSSwanStation-PS5-PPSA99248-build32.zip",
       "source": "https://github.com/Press5elect/PSSwanStation",
       "author": "Press5elect",
       "description": "PlayStation 1 emulator (SwanStation) with ES-DE themes, network shares, USB disc drives, CRT shaders and RetroAchievements.",
-      "version": "build31",
+      "version": "build32",
       "category": "Emulators",
-      "checksum": "210798fbb6a496ba7b713e6c450581ff2e72d9acd43affe044333be8be4bcdb2",
-      "last_update": "2026-12-15T19:06:56Z"
+      "checksum": "6ef563f64c47202886316ae0283cf61099a9522c5b669062387a7b6353c13d33",
+      "last_update": "2026-12-22T13:57:08Z"
     },
     {
       "id": "synopiia-psxs5",
@@ -2876,15 +2876,15 @@
     {
       "id": "owendswang-ps5-web-file-manager",
       "name": "Web File Manager",
-      "filename": "web-file-mgr-v1.17.elf",
-      "url": "https://github.com/owendswang/ps5-web-file-manager/releases/download/v1.17/web-file-mgr-v1.17.elf",
+      "filename": "web-file-mgr-v1.18.elf",
+      "url": "https://github.com/owendswang/ps5-web-file-manager/releases/download/v1.18/web-file-mgr-v1.18.elf",
       "source": "https://github.com/owendswang/ps5-web-file-manager",
       "author": "owendswang",
       "description": "File manager with a web UI: browse, copy, move, upload and unpack.",
-      "version": "v1.17",
+      "version": "v1.18",
       "category": "Files & Transfers",
-      "checksum": "0f15a7c4599b95f9e587ed72453b05dec117187dd6f2724c913d58050f2b0b06",
-      "last_update": "2026-12-16T18:42:26Z"
+      "checksum": "256cea35bffa7e3135561af3dab61e6aa258e91ecd6b6b41348e9a5f382cd9f8",
+      "last_update": "2026-12-22T17:27:12Z"
     },
     {
       "id": "itsplk-ps5-webkit-autoloader",
@@ -2928,15 +2928,15 @@
     {
       "id": "owendswang-wfm-7zip-helper",
       "name": "WFM 7-Zip Helper",
-      "filename": "wfm-7zip-helper-v26.06-0.elf",
-      "url": "https://github.com/owendswang/wfm-7zip-helper/releases/download/v26.06-0/wfm-7zip-helper-v26.06-0.elf",
+      "filename": "wfm-7zip-helper-v26.06-1.elf",
+      "url": "https://github.com/owendswang/wfm-7zip-helper/releases/download/v26.06-1/wfm-7zip-helper-v26.06-1.elf",
       "source": "https://github.com/owendswang/wfm-7zip-helper",
       "author": "owendswang",
       "description": "7-Zip extraction helper for Web File Manager.",
-      "version": "v26.06-0",
+      "version": "v26.06-1",
       "category": "Files & Transfers",
-      "checksum": "61d75c566a6dfa9e61f1bcbc3992a5ea19d00e52f2477772d46612e85b44573d",
-      "last_update": "2026-12-06T18:19:50Z"
+      "checksum": "d9ed8bfba5d674cb23ccbf51ac5c68248bc4e8439093ab68c33544b31115d03e",
+      "last_update": "2026-12-22T17:38:27Z"
     },
     {
       "id": "slashbot28-ps5-xbox360-wireless-receiver",
