@@ -2200,15 +2200,15 @@
     {
       "id": "phantomptr-ps5upload",
       "name": "ps5upload",
-      "filename": "ps5upload-13.1.52.elf",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.52/ps5upload-13.1.52.elf",
+      "filename": "ps5upload-13.1.55.elf",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.55/ps5upload-13.1.55.elf",
       "source": "https://github.com/phantomptr/ps5upload",
       "author": "phantomptr",
       "description": "Sends games, apps and homebrew to the console and manages it from a computer, phone or browser.",
-      "version": "v13.1.52",
+      "version": "v13.1.55",
       "category": "Files & Transfers",
-      "checksum": "b74b1db8ea0a1e552be121f445d06a8a377c1fd7f2afd6572154e17b28893d0f",
-      "last_update": "2026-12-21T07:40:50Z"
+      "checksum": "b82f1dd7fdf88e2e8c79b74491d6b28fd95c1a468814cdcf2f31c5aab57f95bc",
+      "last_update": "2026-12-22T11:43:47Z"
     },
     {
       "id": "brinootk-ps5x360",
@@ -2551,15 +2551,15 @@
     {
       "id": "diyforfun-sono-ps5",
       "name": "Sono",
-      "filename": "sono-v0.1.7.elf",
-      "url": "https://github.com/diyforfun/Sono-PS5/releases/download/v0.1.7/sono-v0.1.7.elf",
+      "filename": "sono-v0.1.8.elf",
+      "url": "https://github.com/diyforfun/Sono-PS5/releases/download/v0.1.8/sono-v0.1.8.elf",
       "source": "https://github.com/diyforfun/Sono-PS5",
       "author": "diyforfun",
       "description": "Minimal Bluetooth audio with a one-page web UI, for the built-in chip or a USB adapter (Chinese UI).",
-      "version": "v0.1.7",
+      "version": "v0.1.8",
       "category": "Audio & Bluetooth",
-      "checksum": "e742902909156a97b7ff5532559b946bdc3cec7d85873286535f8bcfa757abe9",
-      "last_update": "2026-12-21T08:04:12Z"
+      "checksum": "af81663d56cbdcb01bd228281db0d6e1a1b780bada320372ab6d612451f3d6fd",
+      "last_update": "2026-12-22T13:36:45Z"
     },
     {
       "id": "xnos666-soundbridge-ps5",
