@@ -458,15 +458,15 @@
     {
       "id": "strongt1me-ps5-cooling-system-center-pro",
       "name": "Cooling System Center",
-      "filename": "PS5_Cooling_System_Center_v2.16.0.elf",
-      "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.16.0/PS5_Cooling_System_Center_v2.16.0.elf",
+      "filename": "PS5_Cooling_System_Center_v2.17.0.elf",
+      "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.17.0/PS5_Cooling_System_Center_v2.17.0.elf",
       "source": "https://github.com/strongt1me/ps5-cooling-system-center-pro",
       "author": "strongt1me",
       "description": "Fan control and temperature monitoring with a browser app and a full-screen app.",
-      "version": "v2.16.0",
+      "version": "v2.17.0",
       "category": "System & Maintenance",
-      "checksum": "cca44c702dcf94423e9c4f6e4c3b6362f609ab67e6210189c31568713dcdb139",
-      "last_update": "2026-12-23T07:43:00Z"
+      "checksum": "ad13f2d4509784f220ea9afc10851d94d51a123de0fb0db0f372824ad7173038",
+      "last_update": "2026-12-23T18:54:59Z"
     },
     {
       "id": "press5elect-crux2",
@@ -1758,15 +1758,15 @@
     {
       "id": "gowithme-club-ps5-playtime-tracker",
       "name": "Playtime Tracker",
-      "filename": "gowithme.club_v1.6.0.elf",
-      "url": "https://github.com/gowithme-club/ps5-playtime-tracker/releases/download/v1.6.0/gowithme.club_v1.6.0.elf",
+      "filename": "gowithme.club_v1.6.1.elf",
+      "url": "https://github.com/gowithme-club/ps5-playtime-tracker/releases/download/v1.6.1/gowithme.club_v1.6.1.elf",
       "source": "https://github.com/gowithme-club/ps5-playtime-tracker",
       "author": "gowithme-club",
       "description": "Tracks play time and trophies for PS5 and PS4 games and syncs them to a gowithme.club profile, no PSN needed.",
-      "version": "v1.6.0",
+      "version": "v1.6.1",
       "category": "Game Tools",
-      "checksum": "b8ee0aa99529750cc3967678341347d8826f312d50f70eec0d59f285e1845a17",
-      "last_update": "2026-12-14T02:33:14Z"
+      "checksum": "e79de09de9911680932c90ede56c2c5a652b69c07f8c3f6dd73a62bc27dec1dc",
+      "last_update": "2026-12-23T14:51:08Z"
     },
     {
       "id": "itsblurf-poords4",
@@ -1888,15 +1888,15 @@
     {
       "id": "xxbneutzernamexx-ps5-cleanup",
       "name": "PS5 Cleanup",
-      "filename": "ps5cleanup_v1.8.elf",
-      "url": "https://github.com/xXBneutzerNameXx/PS5-Cleanup/releases/download/v1.8/ps5cleanup_v1.8.elf",
+      "filename": "ps5cleanup_v1.9.elf",
+      "url": "https://github.com/xXBneutzerNameXx/PS5-Cleanup/releases/download/v1.9/ps5cleanup_v1.9.elf",
       "source": "https://github.com/xXBneutzerNameXx/PS5-Cleanup",
       "author": "xXBneutzerNameXx",
       "description": "Cleans the console up like new, without reinstalling.",
-      "version": "v1.8",
+      "version": "v1.9",
       "category": "System & Maintenance",
-      "checksum": "38d0424a4ca88fe922e97a3816e2fd07a57afe7e53b996df1fd88c8f484df0ad",
-      "last_update": "2026-12-13T15:24:13Z"
+      "checksum": "991f4840dd048a7dbca6a0d03dd6c977d67cc7880c34c19f12b89c396fb76367",
+      "last_update": "2026-12-23T17:23:52Z"
     },
     {
       "id": "junleb-ps5console",
@@ -1993,14 +1993,14 @@
       "id": "strongt1me-ps5-medic-ui-tool",
       "name": "PS5 Medic",
       "filename": "ps5medic-launcher.elf",
-      "url": "https://github.com/strongt1me/ps5-medic-ui-tool/releases/download/v0.6.5/ps5medic-launcher.elf",
+      "url": "https://github.com/strongt1me/ps5-medic-ui-tool/releases/download/v0.7.0/ps5medic-launcher.elf",
       "source": "https://github.com/strongt1me/ps5-medic-ui-tool",
       "author": "strongt1me",
       "description": "Checks the console, explains problems in plain language, and offers safe repairs.",
-      "version": "v0.6.5",
+      "version": "v0.7.0",
       "category": "System & Maintenance",
-      "checksum": "26e7c7d88e7578f36917f5efe584b9cb61522412d3c2bece32112084aef8bc7c",
-      "last_update": "2026-12-18T21:40:13Z"
+      "checksum": "90ec4fa4d91fe1ac7b29949620a58f3def0d80af558c8fda13cdaceed5a240cf",
+      "last_update": "2026-12-23T19:00:42Z"
     },
     {
       "id": "heydemoura-ps5-memcard",
@@ -2200,15 +2200,15 @@
     {
       "id": "phantomptr-ps5upload",
       "name": "ps5upload",
-      "filename": "ps5upload-13.1.56.elf",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.56/ps5upload-13.1.56.elf",
+      "filename": "ps5upload-13.1.57.elf",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.57/ps5upload-13.1.57.elf",
       "source": "https://github.com/phantomptr/ps5upload",
       "author": "phantomptr",
       "description": "Sends games, apps and homebrew to the console and manages it from a computer, phone or browser.",
-      "version": "v13.1.56",
+      "version": "v13.1.57",
       "category": "Files & Transfers",
-      "checksum": "5ae0d798f855227233213d6eade4592f2c466d2173e7b0fcc07e877fd88255e7",
-      "last_update": "2026-12-23T02:21:45Z"
+      "checksum": "3ff70cc14447542f430a250957e1c77ab31db2363c101b401a54271ad8801784",
+      "last_update": "2026-12-23T19:25:46Z"
     },
     {
       "id": "brinootk-ps5x360",
@@ -2487,14 +2487,14 @@
       "id": "drakmor-shadowmountplus",
       "name": "ShadowMountPlus",
       "filename": "shadowmountplus.elf",
-      "url": "https://github.com/drakmor/ShadowMountPlus/releases/download/1.7beta12/shadowmountplus.elf",
+      "url": "https://github.com/drakmor/ShadowMountPlus/releases/download/1.17beta13b/shadowmountplus.elf",
       "source": "https://github.com/drakmor/ShadowMountPlus",
       "author": "drakmor",
       "description": "Runs in the background and mounts your game backups automatically from internal or external storage (UFS, exFAT, PFS and compressed containers).",
-      "version": "1.7beta12",
+      "version": "1.17beta13b",
       "category": "Game Tools",
-      "checksum": "8755172ec9bef1bff5453ea75606e0caf7c41b5963f94f5a1087e7e8c6d9b1bd",
-      "last_update": "2026-11-08T20:02:14Z"
+      "checksum": "ae28a25402ffa3d11edf0de835aab052d2514ac7b1a4b0a50c38ddb853b5986e",
+      "last_update": "2026-12-23T17:28:46Z"
     },
     {
       "id": "ps5-payload-dev-shsrv",
