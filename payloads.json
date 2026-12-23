@@ -458,15 +458,15 @@
     {
       "id": "strongt1me-ps5-cooling-system-center-pro",
       "name": "Cooling System Center",
-      "filename": "PS5_Cooling_System_Center_v2.15.2.elf",
-      "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.15.2/PS5_Cooling_System_Center_v2.15.2.elf",
+      "filename": "PS5_Cooling_System_Center_v2.16.0.elf",
+      "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.16.0/PS5_Cooling_System_Center_v2.16.0.elf",
       "source": "https://github.com/strongt1me/ps5-cooling-system-center-pro",
       "author": "strongt1me",
       "description": "Fan control and temperature monitoring with a browser app and a full-screen app.",
-      "version": "v2.15.2",
+      "version": "v2.16.0",
       "category": "System & Maintenance",
-      "checksum": "5d39358b46468dd1b7a84134bcc6b00f28dddb7feae0f111ac9384bf2d8565fe",
-      "last_update": "2026-12-19T21:25:17Z"
+      "checksum": "cca44c702dcf94423e9c4f6e4c3b6362f609ab67e6210189c31568713dcdb139",
+      "last_update": "2026-12-23T07:43:00Z"
     },
     {
       "id": "press5elect-crux2",
@@ -1122,14 +1122,14 @@
       "id": "quer3q-kraken-mount",
       "name": "Kraken Mount",
       "filename": "kraken-mount.elf",
-      "url": "https://github.com/quer3q/kraken-mount/releases/download/v0.6.1/kraken-mount.elf",
+      "url": "https://github.com/quer3q/kraken-mount/releases/download/v0.6.2/kraken-mount.elf",
       "source": "https://github.com/quer3q/kraken-mount",
       "author": "quer3q",
       "description": "A small, simple game mounter.",
-      "version": "v0.6.1",
+      "version": "v0.6.2",
       "category": "Game Tools",
-      "checksum": "7fcc34278ff285a813abdcd068cf5b2e15a1fd6a97e9c808561ee6be7d0a640c",
-      "last_update": "2026-12-22T15:35:56Z"
+      "checksum": "ddad543c9ca071ec084b12cb677dc0f10804bccf965c09330f6bc3b9a203df84",
+      "last_update": "2026-12-23T09:34:36Z"
     },
     {
       "id": "echostretch-kstuff-lite",
@@ -1927,15 +1927,15 @@
     {
       "id": "quer3q-ps5-dump-forge",
       "name": "PS5 Dump Forge",
-      "filename": "ps5-dump-forge-0.7.1-ps5.elf",
-      "url": "https://github.com/quer3q/ps5-dump-forge/releases/download/v0.7.1/ps5-dump-forge-0.7.1-ps5.elf",
+      "filename": "ps5-dump-forge-0.7.2-ps5.elf",
+      "url": "https://github.com/quer3q/ps5-dump-forge/releases/download/v0.7.2/ps5-dump-forge-0.7.2-ps5.elf",
       "source": "https://github.com/quer3q/ps5-dump-forge",
       "author": "quer3q",
       "description": "Toolkit for working with game dumps, which also runs on the PS5 itself.",
-      "version": "v0.7.1",
+      "version": "v0.7.2",
       "category": "Game Tools",
-      "checksum": "c9147264f53b60c573c457e646c23573969280680a481a0cb7dfce1ef904a632",
-      "last_update": "2026-12-22T15:15:32Z"
+      "checksum": "43a309b0bd4494b31333f827d0f9442b49ad756e2beb5dede4d25400394bff14",
+      "last_update": "2026-12-23T10:30:33Z"
     },
     {
       "id": "marice-ps5-exporter",
@@ -2291,15 +2291,15 @@
     {
       "id": "press5elect-psswanstation",
       "name": "PSSwanStation",
-      "filename": "PSSwanStation-PS5-PPSA99248-build32.zip",
-      "url": "https://github.com/Press5elect/PSSwanStation/releases/download/build32/PSSwanStation-PS5-PPSA99248-build32.zip",
+      "filename": "PSSwanStation-PS5-PPSA99248-build33.zip",
+      "url": "https://github.com/Press5elect/PSSwanStation/releases/download/build33/PSSwanStation-PS5-PPSA99248-build33.zip",
       "source": "https://github.com/Press5elect/PSSwanStation",
       "author": "Press5elect",
       "description": "PlayStation 1 emulator (SwanStation) with ES-DE themes, network shares, USB disc drives, CRT shaders and RetroAchievements.",
-      "version": "build32",
+      "version": "build33",
       "category": "Emulators",
-      "checksum": "6ef563f64c47202886316ae0283cf61099a9522c5b669062387a7b6353c13d33",
-      "last_update": "2026-12-22T13:57:08Z"
+      "checksum": "1f7fa07ca78808962f6c92f7d419f2c9bb85f5d96dd99785b26c0f3821706305",
+      "last_update": "2026-12-23T08:31:26Z"
     },
     {
       "id": "synopiia-psxs5",
@@ -2915,15 +2915,15 @@
     {
       "id": "ghost1372-welcomehubactivator",
       "name": "Welcome Hub Activator",
-      "filename": "WelcomeHubActivator-v1.2.0.elf",
-      "url": "https://github.com/ghost1372/WelcomeHubActivator/releases/download/v1.2.0/WelcomeHubActivator-v1.2.0.elf",
+      "filename": "WelcomeHubActivator-v1.3.0.elf",
+      "url": "https://github.com/ghost1372/WelcomeHubActivator/releases/download/v1.3.0/WelcomeHubActivator-v1.3.0.elf",
       "source": "https://github.com/ghost1372/WelcomeHubActivator",
       "author": "ghost1372",
       "description": "Turns on the Welcome Hub.",
-      "version": "v1.2.0",
+      "version": "v1.3.0",
       "category": "Customisation",
-      "checksum": "f989cc412ef782a01f394fe80cf8fc237970884ba90ce4fe4baac165c0b5a2a6",
-      "last_update": "2026-10-23T20:08:05Z"
+      "checksum": "fbceae7042add89f3432dccf1a715fd03dd0cda89fd9c7fb838b8cb6b6d62107",
+      "last_update": "2026-12-23T12:00:25Z"
     },
     {
       "id": "owendswang-wfm-7zip-helper",
