@@ -458,15 +458,15 @@
     {
       "id": "strongt1me-ps5-cooling-system-center-pro",
       "name": "Cooling System Center",
-      "filename": "PS5_Cooling_System_Center_v2.17.1.elf",
-      "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.17.1/PS5_Cooling_System_Center_v2.17.1.elf",
+      "filename": "PS5_Cooling_System_Center_v2.17.3.elf",
+      "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.17.3/PS5_Cooling_System_Center_v2.17.3.elf",
       "source": "https://github.com/strongt1me/ps5-cooling-system-center-pro",
       "author": "strongt1me",
       "description": "Fan control and temperature monitoring with a browser app and a full-screen app.",
-      "version": "v2.17.1",
+      "version": "v2.17.3",
       "category": "System & Maintenance",
-      "checksum": "bfd8126a4b215136d3d9455529e1a40581daf345b02c1e6004919fa5f8a5d760",
-      "last_update": "2026-12-24T00:25:52Z"
+      "checksum": "3b7b6d171885296fab5e08abd5ecfe6294f521956683fdd27fca09aeaea3e64b",
+      "last_update": "2026-12-24T15:05:40Z"
     },
     {
       "id": "press5elect-crux2",
@@ -497,15 +497,15 @@
     {
       "id": "jjburtenshaw-cyclestation-ps5",
       "name": "CycleStation",
-      "filename": "CycleStation-PS5-v1.2.0.zip",
-      "url": "https://github.com/JJBurtenshaw/CycleStation-PS5/releases/download/v1.2.0/CycleStation-PS5-v1.2.0.zip",
+      "filename": "CycleStation-PS5-v1.3.0.zip",
+      "url": "https://github.com/JJBurtenshaw/CycleStation-PS5/releases/download/v1.3.0/CycleStation-PS5-v1.3.0.zip",
       "source": "https://github.com/JJBurtenshaw/CycleStation-PS5",
       "author": "JJBurtenshaw",
       "description": "Cycle-accurate Super Nintendo / Super Famicom emulator.",
-      "version": "v1.2.0",
+      "version": "v1.3.0",
       "category": "Emulators",
-      "checksum": "0dd9aec513f8b68cd10e398280f77eb2eb1717aa10dc790c8c77545d6d8b97ca",
-      "last_update": "2026-12-14T18:24:35Z"
+      "checksum": "25a52eb551fbd639c159255956ad7da34065f9c23119d3fa03eeaef34df8f1af",
+      "last_update": "2026-12-24T21:55:58Z"
     },
     {
       "id": "kerrdec97-ps5-date-time-sync",
@@ -965,15 +965,15 @@
     {
       "id": "x-f1reball-x-hearbridge-ps5",
       "name": "HearBridge",
-      "filename": "HearBridge-1.5.1.elf",
-      "url": "https://github.com/X-F1REBALL-X/HearBridge-PS5/releases/download/v1.5.1/HearBridge-1.5.1.elf",
+      "filename": "HearBridge-1.5.2.elf",
+      "url": "https://github.com/X-F1REBALL-X/HearBridge-PS5/releases/download/v1.5.2/HearBridge-1.5.2.elf",
       "source": "https://github.com/X-F1REBALL-X/HearBridge-PS5",
       "author": "X-F1REBALL-X",
       "description": "Game audio on any Bluetooth headphones or earbuds.",
-      "version": "v1.5.1",
+      "version": "v1.5.2",
       "category": "Audio & Bluetooth",
-      "checksum": "ca6255a7c1efbc36faa25841959ed057fa87307df8528357a2862e894b7bdb3d",
-      "last_update": "2026-12-21T14:48:11Z"
+      "checksum": "bd7f28fd5338e79529e4af6367b894a827794ea8005a8cd2be9876f518dcd340",
+      "last_update": "2026-12-24T15:21:51Z"
     },
     {
       "id": "x-f1reball-x-hearbridge-browser",
@@ -1369,14 +1369,14 @@
       "id": "drakmor-nanodns",
       "name": "nanoDNS",
       "filename": "nanodns.elf",
-      "url": "https://github.com/drakmor/nanoDNS/releases/download/0.4/nanodns.elf",
+      "url": "https://github.com/drakmor/nanoDNS/releases/download/0.4a/nanodns.elf",
       "source": "https://github.com/drakmor/nanoDNS",
       "author": "drakmor",
       "description": "Small DNS proxy on the console, for blocking update and telemetry servers.",
-      "version": "0.4",
+      "version": "0.4a",
       "category": "Network & Remote",
-      "checksum": "fea649cea7546eab716b571226fb3f7038f60087cf1fca24c33aa843c4761ab1",
-      "last_update": "2026-08-04T18:27:26Z"
+      "checksum": "9accb9763d126fd012eb75d870791d6ed104036424d63cefd7bbc37713b1f464",
+      "last_update": "2026-12-24T19:27:05Z"
     },
     {
       "id": "niakw-nanodns-encore",
@@ -1797,15 +1797,15 @@
     {
       "id": "x1nons-prefbar",
       "name": "PrefBar",
-      "filename": "Prefbar_V0.4.0.elf",
-      "url": "https://github.com/X1NONs/PrefBar/releases/download/v0.4.0/Prefbar_V0.4.0.elf",
+      "filename": "Prefbar_V0.4.1.elf",
+      "url": "https://github.com/X1NONs/PrefBar/releases/download/v0.4.1/Prefbar_V0.4.1.elf",
       "source": "https://github.com/X1NONs/PrefBar",
       "author": "X1NONs",
       "description": "In-game performance overlay.",
-      "version": "v0.4.0",
+      "version": "v0.4.1",
       "category": "Customisation",
-      "checksum": "908113b94f2411b258e691b66094ab8e5678021f998f459a5f24498285a4efd4",
-      "last_update": "2026-12-16T09:29:40Z"
+      "checksum": "a6e53f7d6143bb22941ef72d3e808058bf42e5e9f10b48f4f6d78526f9fa4fcf",
+      "last_update": "2026-12-24T21:44:40Z"
     },
     {
       "id": "notmaj0r-prosperomgr",
@@ -2200,15 +2200,15 @@
     {
       "id": "phantomptr-ps5upload",
       "name": "ps5upload",
-      "filename": "ps5upload-14.0.1.elf",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.1/ps5upload-14.0.1.elf",
+      "filename": "ps5upload-14.0.2.elf",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.2/ps5upload-14.0.2.elf",
       "source": "https://github.com/phantomptr/ps5upload",
       "author": "phantomptr",
       "description": "Sends games, apps and homebrew to the console and manages it from a computer, phone or browser.",
-      "version": "v14.0.1",
+      "version": "v14.0.2",
       "category": "Files & Transfers",
-      "checksum": "25f2c252198eebcd713c2d23c0a9b4ae771e9567c79091ff0fa9872d0fdb5a28",
-      "last_update": "2026-12-24T13:26:37Z"
+      "checksum": "4af4aea29b8d954b2c0244ba437ecb967dddf89c42184b4bae6b94ebe74a6ef2",
+      "last_update": "2026-12-24T19:48:32Z"
     },
     {
       "id": "brinootk-ps5x360",
@@ -2759,15 +2759,15 @@
     {
       "id": "jjburtenshaw-turbostation-ps5",
       "name": "TurboStation",
-      "filename": "TurboStation-PS5-v1.2.0.zip",
-      "url": "https://github.com/JJBurtenshaw/TurboStation-PS5/releases/download/v1.2.0/TurboStation-PS5-v1.2.0.zip",
+      "filename": "TurboStation-PS5-v1.3.0.zip",
+      "url": "https://github.com/JJBurtenshaw/TurboStation-PS5/releases/download/v1.3.0/TurboStation-PS5-v1.3.0.zip",
       "source": "https://github.com/JJBurtenshaw/TurboStation-PS5",
       "author": "JJBurtenshaw",
       "description": "PC Engine / TurboGrafx-16, CD-ROM² and SuperGrafx emulator.",
-      "version": "v1.2.0",
+      "version": "v1.3.0",
       "category": "Emulators",
-      "checksum": "006227504bd0ef0d738118faf12ba2cafef9d10ff45e5d772a9a84d025273952",
-      "last_update": "2026-12-14T18:23:36Z"
+      "checksum": "16fe23e05262b92f32b4d8666b4ccb6a0f4ce7d034ca8d886af3d416cb15e306",
+      "last_update": "2026-12-24T21:56:13Z"
     },
     {
       "id": "bizkut-unrar-ps5",
@@ -3084,15 +3084,15 @@
     {
       "id": "seregonwar-zftpd",
       "name": "zftpd",
-      "filename": "zftpd-ps5-v1.7.1.elf",
-      "url": "https://github.com/seregonwar/zftpd/releases/download/v1.7.1/zftpd-ps5-v1.7.1.elf",
+      "filename": "zftpd-ps5-v1.7.2.elf",
+      "url": "https://github.com/seregonwar/zftpd/releases/download/1.7.2/zftpd-ps5-v1.7.2.elf",
       "source": "https://github.com/seregonwar/zftpd",
       "author": "seregonwar",
       "description": "Fast zero-copy FTP (and optional HTTP) server.",
-      "version": "v1.7.1",
+      "version": "1.7.2",
       "category": "Files & Transfers",
-      "checksum": "5a7cf2ff5d73418ea0109468fa7d77fc99356eaa338d58c35198affe60b96ea1",
-      "last_update": "2026-11-27T12:15:25Z"
+      "checksum": "5a7d51e6a0d4b825321db577787762c4f8835e84d4ee5c2931566356f77de39b",
+      "last_update": "2026-12-24T21:18:15Z"
     },
     {
       "id": "yahballon-ps5_zip_watcher_source",
