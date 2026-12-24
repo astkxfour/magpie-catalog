@@ -458,15 +458,15 @@
     {
       "id": "strongt1me-ps5-cooling-system-center-pro",
       "name": "Cooling System Center",
-      "filename": "PS5_Cooling_System_Center_v2.17.0.elf",
-      "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.17.0/PS5_Cooling_System_Center_v2.17.0.elf",
+      "filename": "PS5_Cooling_System_Center_v2.17.1.elf",
+      "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.17.1/PS5_Cooling_System_Center_v2.17.1.elf",
       "source": "https://github.com/strongt1me/ps5-cooling-system-center-pro",
       "author": "strongt1me",
       "description": "Fan control and temperature monitoring with a browser app and a full-screen app.",
-      "version": "v2.17.0",
+      "version": "v2.17.1",
       "category": "System & Maintenance",
-      "checksum": "ad13f2d4509784f220ea9afc10851d94d51a123de0fb0db0f372824ad7173038",
-      "last_update": "2026-12-23T18:54:59Z"
+      "checksum": "bfd8126a4b215136d3d9455529e1a40581daf345b02c1e6004919fa5f8a5d760",
+      "last_update": "2026-12-24T00:25:52Z"
     },
     {
       "id": "press5elect-crux2",
@@ -1212,15 +1212,15 @@
     {
       "id": "abrocoma-ps5-linux-flasher",
       "name": "Linux Flasher",
-      "filename": "Linux_Flasher.elf",
-      "url": "https://github.com/abrocoma/PS5-Linux-Flasher/releases/download/v2.0.0/Linux_Flasher.elf",
+      "filename": "m2loader.elf",
+      "url": "https://github.com/abrocoma/PS5-Linux-Flasher/releases/download/v2.1.0/m2loader.elf",
       "source": "https://github.com/abrocoma/PS5-Linux-Flasher",
       "author": "abrocoma",
       "description": "Writes a Linux image to a USB drive from the PS5 itself.",
-      "version": "v2.0.0",
+      "version": "v2.1.0",
       "category": "Linux & Android",
-      "checksum": "efe7c0ce28c770816abf7a6b77254096354e4b95ade8288a819340d934fd85eb",
-      "last_update": "2026-12-20T02:47:41Z"
+      "checksum": "92f69d5a3575c1da17841c511b452a078765310c2f6f14502ffb1f1d7384dfed",
+      "last_update": "2026-12-24T03:59:01Z"
     },
     {
       "id": "wigglez-sudo-12.xx-linux-loader",
@@ -1785,7 +1785,7 @@
       "id": "elripalda-porpoise-dolphin-emulator-for-ps5",
       "name": "Porpoise",
       "filename": "Porpoise-5.1.zip",
-      "url": "https://github.com/elripalda/Porpoise-Dolphin-Emulator-for-PS5/releases/download/v5.1/Porpoise-5.1.zip",
+      "url": "https://github.com/elripalda/Porpoise/releases/download/v5.1/Porpoise-5.1.zip",
       "source": "https://github.com/elripalda/Porpoise-Dolphin-Emulator-for-PS5",
       "author": "elripalda",
       "description": "GameCube and Wii emulator (Dolphin) with a cover-flow library, box art and memory cards.",
@@ -2200,15 +2200,15 @@
     {
       "id": "phantomptr-ps5upload",
       "name": "ps5upload",
-      "filename": "ps5upload-13.1.57.elf",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.57/ps5upload-13.1.57.elf",
+      "filename": "ps5upload-14.0.0.elf",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.0/ps5upload-14.0.0.elf",
       "source": "https://github.com/phantomptr/ps5upload",
       "author": "phantomptr",
       "description": "Sends games, apps and homebrew to the console and manages it from a computer, phone or browser.",
-      "version": "v13.1.57",
+      "version": "v14.0.0",
       "category": "Files & Transfers",
-      "checksum": "3ff70cc14447542f430a250957e1c77ab31db2363c101b401a54271ad8801784",
-      "last_update": "2026-12-23T19:25:46Z"
+      "checksum": "7e4d2c5f35ce043d664580af557448ed857df629391e475b083be454f498d0e0",
+      "last_update": "2026-12-24T05:54:35Z"
     },
     {
       "id": "brinootk-ps5x360",
@@ -2617,14 +2617,14 @@
       "id": "darkxex-swanstationps5",
       "name": "SwanStationPS5",
       "filename": "PPSA98510.zip",
-      "url": "https://github.com/darkxex/SwanStationPS5/releases/download/1.6.6/PPSA98510.zip",
+      "url": "https://github.com/darkxex/SwanStationPS5/releases/download/1.6.7/PPSA98510.zip",
       "source": "https://github.com/darkxex/SwanStationPS5",
       "author": "darkxex",
       "description": "PlayStation 1 emulator using the SwanStation core.",
-      "version": "1.6.6",
+      "version": "1.6.7",
       "category": "Emulators",
-      "checksum": "de4d05545858d6bdafb00574ae7598e468a243cc1eff6c20e46162c0514a8ecf",
-      "last_update": "2026-11-17T00:19:29Z"
+      "checksum": "e53ada05a430c8c8f0b4c63c1a3fe2c2f51a00a982dddbd6ecad187234cca0ae",
+      "last_update": "2026-12-24T03:09:14Z"
     },
     {
       "id": "owendswang-ps5-syslang",
@@ -2811,15 +2811,15 @@
     {
       "id": "hsgod-ps5-fpsunlocker-gta6",
       "name": "ViceTuner (GTA VI)",
-      "filename": "ViceTuner_v2.4.1.elf",
-      "url": "https://github.com/HSgod/ViceTuner/releases/download/v2.4.1/ViceTuner_v2.4.1.elf",
+      "filename": "ViceTuner_v2.4.2.elf",
+      "url": "https://github.com/HSgod/ViceTuner/releases/download/v2.4.2/ViceTuner_v2.4.2.elf",
       "source": "https://github.com/HSgod/ps5-fpsunlocker-gta6",
       "author": "HSgod",
       "description": "Frame rate unlock, frame generation and extra options for GTA VI.",
-      "version": "v2.4.1",
+      "version": "v2.4.2",
       "category": "Game Tools",
-      "checksum": "18abbee9eb4b72bae6858fa64c327fb18b18f4cfc11ab6a722990c23c3c506f6",
-      "last_update": "2026-12-22T00:04:41Z"
+      "checksum": "c5eec71d9b933a2b2374a1bb9a2dcc8d4213f8b62d2d050908d1b45f6d56cbc7",
+      "last_update": "2026-12-23T23:38:07Z"
     },
     {
       "id": "bps2414-visor-ps5",
