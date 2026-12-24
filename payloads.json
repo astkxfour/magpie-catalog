@@ -2200,15 +2200,15 @@
     {
       "id": "phantomptr-ps5upload",
       "name": "ps5upload",
-      "filename": "ps5upload-14.0.0.elf",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.0/ps5upload-14.0.0.elf",
+      "filename": "ps5upload-14.0.1.elf",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.1/ps5upload-14.0.1.elf",
       "source": "https://github.com/phantomptr/ps5upload",
       "author": "phantomptr",
       "description": "Sends games, apps and homebrew to the console and manages it from a computer, phone or browser.",
-      "version": "v14.0.0",
+      "version": "v14.0.1",
       "category": "Files & Transfers",
-      "checksum": "7e4d2c5f35ce043d664580af557448ed857df629391e475b083be454f498d0e0",
-      "last_update": "2026-12-24T05:54:35Z"
+      "checksum": "25f2c252198eebcd713c2d23c0a9b4ae771e9567c79091ff0fa9872d0fdb5a28",
+      "last_update": "2026-12-24T13:26:37Z"
     },
     {
       "id": "brinootk-ps5x360",
@@ -2330,15 +2330,15 @@
     {
       "id": "zhengyuechushi-quark-dl-native",
       "name": "Quark Downloader",
-      "filename": "Pan-DL_v0.13.14.elf",
-      "url": "https://github.com/zhengyuechushi/pan-dl/releases/download/v0.13.14/Pan-DL_v0.13.14.elf",
+      "filename": "Pan-DL_v0.16.3.elf",
+      "url": "https://github.com/zhengyuechushi/pan-dl/releases/download/v0.16.3/Pan-DL_v0.16.3.elf",
       "source": "https://github.com/zhengyuechushi/quark-dl-native",
       "author": "zhengyuechushi",
       "description": "Logs in to Quark cloud drive by QR code and downloads files in bulk (Chinese UI).",
-      "version": "v0.13.14",
+      "version": "v0.16.3",
       "category": "Files & Transfers",
-      "checksum": "70d0b9423751fe2bb001e96d104c9276e953607d5532adcd1709ffcf79a9dc95",
-      "last_update": "2026-12-19T17:51:16Z"
+      "checksum": "e860b8792efab45a3d808cb197ce093ffa1822397a5a0251feee5552ff5b4f6c",
+      "last_update": "2026-12-24T12:52:43Z"
     },
     {
       "id": "brunocprado-ps5jb-rb4-xboxguitar",
