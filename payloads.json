@@ -458,28 +458,28 @@
     {
       "id": "strongt1me-ps5-cooling-system-center-pro",
       "name": "Cooling System Center",
-      "filename": "PS5_Cooling_System_Center_v2.17.3.elf",
-      "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.17.3/PS5_Cooling_System_Center_v2.17.3.elf",
+      "filename": "PS5_Cooling_System_Center_v2.17.4.elf",
+      "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.17.4/PS5_Cooling_System_Center_v2.17.4.elf",
       "source": "https://github.com/strongt1me/ps5-cooling-system-center-pro",
       "author": "strongt1me",
       "description": "Fan control and temperature monitoring with a browser app and a full-screen app.",
-      "version": "v2.17.3",
+      "version": "v2.17.4",
       "category": "System & Maintenance",
-      "checksum": "3b7b6d171885296fab5e08abd5ecfe6294f521956683fdd27fca09aeaea3e64b",
-      "last_update": "2026-12-24T15:05:40Z"
+      "checksum": "4904b7285d538f49f458cb71327423f0141be769f4bc3e2b7ea09cf2a55ebaf3",
+      "last_update": "2026-12-25T14:43:42Z"
     },
     {
       "id": "press5elect-crux2",
       "name": "Crux2",
-      "filename": "Crux2-v1.0.28.zip",
-      "url": "https://github.com/Press5elect/Crux2/releases/download/v1.0.28/Crux2-v1.0.28.zip",
+      "filename": "Crux2-v1.0.29.zip",
+      "url": "https://github.com/Press5elect/Crux2/releases/download/v1.0.29/Crux2-v1.0.29.zip",
       "source": "https://github.com/Press5elect/Crux2",
       "author": "Press5elect",
       "description": "PlayStation 2 emulator (PCSX2) with a Big Picture library, network shares, USB disc drives and RetroAchievements.",
-      "version": "v1.0.28",
+      "version": "v1.0.29",
       "category": "Emulators",
-      "checksum": "f12f4d246470b4d35ac3399dac3416fc5486a7d09813d196060ce8e71baa5f36",
-      "last_update": "2026-12-15T20:34:28Z"
+      "checksum": "6d947390ced435607feb96689a40974f25deb004247b9ee50566e7af4b954522",
+      "last_update": "2026-12-25T22:41:38Z"
     },
     {
       "id": "davidalex95-ps5_custom_notifications",
@@ -2109,15 +2109,15 @@
     {
       "id": "pharaoh2k-ps5debug-ng",
       "name": "ps5debug-NG",
-      "filename": "ps5debug-NG_v1.3.3.elf",
-      "url": "https://github.com/Pharaoh2k/ps5debug-NG/releases/download/1.3.3/ps5debug-NG_v1.3.3.elf",
+      "filename": "ps5debug-NG_v1.3.4.elf",
+      "url": "https://github.com/Pharaoh2k/ps5debug-NG/releases/download/1.3.4/ps5debug-NG_v1.3.4.elf",
       "source": "https://github.com/Pharaoh2k/ps5debug-NG",
       "author": "Pharaoh2k",
       "description": "Debugger server for memory editing and debugging tools on a PC.",
-      "version": "1.3.3",
+      "version": "1.3.4",
       "category": "Developer Tools",
-      "checksum": "f1e78d611ac432a495815a7ef7cd88f5dd9bcb60e229974acbf1d6eb4531fb4c",
-      "last_update": "2026-11-29T19:50:21Z"
+      "checksum": "befc55b6209ebb3b51b820fe251a6ac6f7fb60f93ec20b3bda9c63a2b37cdc9d",
+      "last_update": "2026-12-25T14:40:23Z"
     },
     {
       "id": "tojala1998-ps5diag",
@@ -2200,15 +2200,15 @@
     {
       "id": "phantomptr-ps5upload",
       "name": "ps5upload",
-      "filename": "ps5upload-14.0.3.elf",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.3/ps5upload-14.0.3.elf",
+      "filename": "ps5upload-14.0.5.elf",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.5/ps5upload-14.0.5.elf",
       "source": "https://github.com/phantomptr/ps5upload",
       "author": "phantomptr",
       "description": "Sends games, apps and homebrew to the console and manages it from a computer, phone or browser.",
-      "version": "v14.0.3",
+      "version": "v14.0.5",
       "category": "Files & Transfers",
-      "checksum": "1f6d1dfd397e630b9cd92cd0bccad23bac290b509482651b93f513bf435871ee",
-      "last_update": "2026-12-25T10:24:10Z"
+      "checksum": "6cd1948e22776f1eae39939cefc58c217b996e236a5920b43f3dd1a6c2576af2",
+      "last_update": "2026-12-25T22:42:38Z"
     },
     {
       "id": "brinootk-ps5x360",
@@ -2252,15 +2252,15 @@
     {
       "id": "press5elect-psflycast",
       "name": "PSFlyCast",
-      "filename": "PSFlyCast-v1.4.5.zip",
-      "url": "https://github.com/Press5elect/PSFlycast/releases/download/v1.4.5/PSFlyCast-v1.4.5.zip",
+      "filename": "PSFlyCast-v1.4.6.zip",
+      "url": "https://github.com/Press5elect/PSFlycast/releases/download/v1.4.6/PSFlyCast-v1.4.6.zip",
       "source": "https://github.com/Press5elect/PSFlycast",
       "author": "Press5elect",
       "description": "Dreamcast, NAOMI and Atomiswave emulator (Flycast) with a controller-only interface.",
-      "version": "v1.4.5",
+      "version": "v1.4.6",
       "category": "Emulators",
-      "checksum": "4f05d6535e110646fd947c7b4ecb9416543cff44f768f66bc9c5198a3602ebac",
-      "last_update": "2026-12-16T09:01:09Z"
+      "checksum": "c5c6e5304c05d2ad093760c5ecd08bcd39211270bc12d34986cb665213cbf351",
+      "last_update": "2026-12-25T20:50:13Z"
     },
     {
       "id": "press5elect-psgopher",
@@ -2330,15 +2330,15 @@
     {
       "id": "zhengyuechushi-quark-dl-native",
       "name": "Quark Downloader",
-      "filename": "Pan-DL_v0.18.2.elf",
-      "url": "https://github.com/zhengyuechushi/pan-dl/releases/download/v0.18.2/Pan-DL_v0.18.2.elf",
+      "filename": "Pan-DL_v0.22.3.elf",
+      "url": "https://github.com/zhengyuechushi/pan-dl/releases/download/v0.22.3/Pan-DL_v0.22.3.elf",
       "source": "https://github.com/zhengyuechushi/quark-dl-native",
       "author": "zhengyuechushi",
       "description": "Logs in to Quark cloud drive by QR code and downloads files in bulk (Chinese UI).",
-      "version": "v0.18.2",
+      "version": "v0.22.3",
       "category": "Files & Transfers",
-      "checksum": "b77f2400942806ae3cf6131102c5d92aa127bab5190f84a90ed444d126b4dee3",
-      "last_update": "2026-12-25T06:29:22Z"
+      "checksum": "de8986caab020eae359f6902c0734f3ae1081b53d06070c9e56cf7fbd98b3d67",
+      "last_update": "2026-12-25T18:16:27Z"
     },
     {
       "id": "brunocprado-ps5jb-rb4-xboxguitar",
@@ -2435,14 +2435,14 @@
       "id": "s0liton-rommps",
       "name": "RommPS",
       "filename": "romm-sync.elf",
-      "url": "https://github.com/s0liton/RommPS/releases/download/v1.4.5/romm-sync.elf",
+      "url": "https://github.com/s0liton/RommPS/releases/download/v1.5.1/romm-sync.elf",
       "source": "https://github.com/s0liton/RommPS",
       "author": "s0liton",
       "description": "Client for a RomM server: download games and sync saves both ways, with profiles for each emulator.",
-      "version": "v1.4.5",
+      "version": "v1.5.1",
       "category": "Files & Transfers",
-      "checksum": "f55d3cec2d9e5771962249f30cb953f0f7dd616c438e1e87b35965edee7956d4",
-      "last_update": "2026-12-03T21:22:06Z"
+      "checksum": "1a37e8e80080f229e6ecc09223c694360a8e50e42466163a49452486105d3108",
+      "last_update": "2026-12-25T21:39:55Z"
     },
     {
       "id": "zizc3-ruffle-flash-ps5",
@@ -2811,15 +2811,15 @@
     {
       "id": "hsgod-ps5-fpsunlocker-gta6",
       "name": "ViceTuner (GTA VI)",
-      "filename": "ViceTuner_v2.4.3.elf",
-      "url": "https://github.com/HSgod/ViceTuner/releases/download/v2.4.3/ViceTuner_v2.4.3.elf",
+      "filename": "ViceTuner_v2.4.3b.elf",
+      "url": "https://github.com/HSgod/ViceTuner/releases/download/v2.4.3b/ViceTuner_v2.4.3b.elf",
       "source": "https://github.com/HSgod/ps5-fpsunlocker-gta6",
       "author": "HSgod",
       "description": "Frame rate unlock, frame generation and extra options for GTA VI.",
-      "version": "v2.4.3",
+      "version": "v2.4.3b",
       "category": "Game Tools",
-      "checksum": "e7cfd703ef79a46252d6184a931cb7ea09fa65ca4f03d6ea2d1c8a5301a9057c",
-      "last_update": "2026-12-25T10:27:42Z"
+      "checksum": "43dc89cad9bed2ff37c02ca76dd924e907d68ba37cc96a91944883f1437354f8",
+      "last_update": "2026-12-25T16:11:05Z"
     },
     {
       "id": "bps2414-visor-ps5",
@@ -3084,15 +3084,15 @@
     {
       "id": "seregonwar-zftpd",
       "name": "zftpd",
-      "filename": "zftpd-ps5-v1.7.2.elf",
-      "url": "https://github.com/seregonwar/zftpd/releases/download/1.7.2/zftpd-ps5-v1.7.2.elf",
+      "filename": "zftpd-ps5-v1.7.3.elf",
+      "url": "https://github.com/seregonwar/zftpd/releases/download/v1.7.3/zftpd-ps5-v1.7.3.elf",
       "source": "https://github.com/seregonwar/zftpd",
       "author": "seregonwar",
       "description": "Fast zero-copy FTP (and optional HTTP) server.",
-      "version": "1.7.2",
+      "version": "v1.7.3",
       "category": "Files & Transfers",
-      "checksum": "5a7d51e6a0d4b825321db577787762c4f8835e84d4ee5c2931566356f77de39b",
-      "last_update": "2026-12-24T21:18:15Z"
+      "checksum": "f3fd65bbe433406a0d6414df1db199115756a64d64bf873515607df185e6a2ba",
+      "last_update": "2026-12-25T21:59:11Z"
     },
     {
       "id": "yahballon-ps5_zip_watcher_source",
