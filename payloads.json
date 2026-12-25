@@ -1993,14 +1993,14 @@
       "id": "strongt1me-ps5-medic-ui-tool",
       "name": "PS5 Medic",
       "filename": "ps5medic-launcher.elf",
-      "url": "https://github.com/strongt1me/ps5-medic-ui-tool/releases/download/v0.7.0/ps5medic-launcher.elf",
+      "url": "https://github.com/strongt1me/ps5-medic-ui-tool/releases/download/v0.7.1/ps5medic-launcher.elf",
       "source": "https://github.com/strongt1me/ps5-medic-ui-tool",
       "author": "strongt1me",
       "description": "Checks the console, explains problems in plain language, and offers safe repairs.",
-      "version": "v0.7.0",
+      "version": "v0.7.1",
       "category": "System & Maintenance",
-      "checksum": "90ec4fa4d91fe1ac7b29949620a58f3def0d80af558c8fda13cdaceed5a240cf",
-      "last_update": "2026-12-23T19:00:42Z"
+      "checksum": "18be2dba91eeb1b3fea331913fe267069941b67e373b03a8509ea3f99a56ffd0",
+      "last_update": "2026-12-25T01:00:10Z"
     },
     {
       "id": "heydemoura-ps5-memcard",
@@ -2330,15 +2330,15 @@
     {
       "id": "zhengyuechushi-quark-dl-native",
       "name": "Quark Downloader",
-      "filename": "Pan-DL_v0.16.3.elf",
-      "url": "https://github.com/zhengyuechushi/pan-dl/releases/download/v0.16.3/Pan-DL_v0.16.3.elf",
+      "filename": "Pan-DL_v0.18.1.elf",
+      "url": "https://github.com/zhengyuechushi/pan-dl/releases/download/v0.18.1/Pan-DL_v0.18.1.elf",
       "source": "https://github.com/zhengyuechushi/quark-dl-native",
       "author": "zhengyuechushi",
       "description": "Logs in to Quark cloud drive by QR code and downloads files in bulk (Chinese UI).",
-      "version": "v0.16.3",
+      "version": "v0.18.1",
       "category": "Files & Transfers",
-      "checksum": "e860b8792efab45a3d808cb197ce093ffa1822397a5a0251feee5552ff5b4f6c",
-      "last_update": "2026-12-24T12:52:43Z"
+      "checksum": "71b63c6a43aabc5d3c68f67dba681fbc3a7d401f65eaad9f63a1b4e80fb7fe83",
+      "last_update": "2026-12-25T01:44:05Z"
     },
     {
       "id": "brunocprado-ps5jb-rb4-xboxguitar",
@@ -2551,15 +2551,15 @@
     {
       "id": "diyforfun-sono-ps5",
       "name": "Sono",
-      "filename": "sono-v0.1.9.elf",
-      "url": "https://github.com/diyforfun/Sono-PS5/releases/download/v0.1.9/sono-v0.1.9.elf",
+      "filename": "Sono.v1.0-pad.elf",
+      "url": "https://github.com/diyforfun/Sono-PS5/releases/download/v1.0/Sono.v1.0-pad.elf",
       "source": "https://github.com/diyforfun/Sono-PS5",
       "author": "diyforfun",
       "description": "Minimal Bluetooth audio with a one-page web UI, for the built-in chip or a USB adapter (Chinese UI).",
-      "version": "v0.1.9",
+      "version": "v1.0",
       "category": "Audio & Bluetooth",
-      "checksum": "b5758c7ca9e5f403303e33ac6d9b66a999d10692ee9434fc84510f2ab505fe71",
-      "last_update": "2026-12-23T00:15:40Z"
+      "checksum": "dd9334e21e0641db1d6455ae2529489e5e44ead90abc7990d81e9f696741e257",
+      "last_update": "2026-12-25T01:43:45Z"
     },
     {
       "id": "xnos666-soundbridge-ps5",
