@@ -134,14 +134,14 @@
       "id": "sunnyqeen-autokstuff",
       "name": "AutoKstuff",
       "filename": "autokstuff.elf",
-      "url": "https://github.com/sunnyqeen/autokstuff/releases/download/v1.5/autokstuff.elf",
+      "url": "https://github.com/sunnyqeen/autokstuff/releases/download/v1.6/autokstuff.elf",
       "source": "https://github.com/sunnyqeen/autokstuff",
       "author": "sunnyqeen",
       "description": "Pauses kstuff automatically while homebrew games run, and turns it back on afterwards.",
-      "version": "v1.5",
+      "version": "v1.6",
       "category": "Jailbreak & HEN",
-      "checksum": "940e145830571ce733e24b4e82b31bc13219ef8f5921c98927fa73c698307600",
-      "last_update": "2026-11-29T16:37:36Z"
+      "checksum": "9001f4402e35def0c0e536438431f872aa266fd5d39f7b8ff10d7ca0126922cb",
+      "last_update": "2026-12-25T13:17:21Z"
     },
     {
       "id": "bestpig-backpork",
@@ -316,14 +316,14 @@
       "id": "miladrtx-breeze",
       "name": "Breeze",
       "filename": "breeze.elf",
-      "url": "https://github.com/MiladRTX/Breeze/releases/download/v1.9.1/breeze.elf",
+      "url": "https://github.com/MiladRTX/Breeze/releases/download/v1.9.2/breeze.elf",
       "source": "https://github.com/MiladRTX/Breeze",
       "author": "MiladRTX",
       "description": "Custom fan curve with a web panel and home screen app, live temperatures and history.",
-      "version": "v1.9.1",
+      "version": "v1.9.2",
       "category": "System & Maintenance",
-      "checksum": "7f6720795036c51025ddaef5692f62cda3988c67c7c338e3b617b9c98d36cff3",
-      "last_update": "2026-10-26T20:01:07Z"
+      "checksum": "8c8c79a4776d136809e133a426c132d65451c56e1f5d8ca9802f881fca4eb50c",
+      "last_update": "2026-12-25T13:25:48Z"
     },
     {
       "id": "storm21ch-ps5_browser_appcache_remove",
@@ -654,14 +654,14 @@
       "id": "x-f1reball-x-elf-launcher",
       "name": "ELF Launcher",
       "filename": "elf-launcher.elf",
-      "url": "https://github.com/X-F1REBALL-X/elf-launcher/releases/download/v2.1.7/elf-launcher.elf",
+      "url": "https://github.com/X-F1REBALL-X/elf-launcher/releases/download/v2.1.8/elf-launcher.elf",
       "source": "https://github.com/X-F1REBALL-X/elf-launcher",
       "author": "X-F1REBALL-X",
       "description": "Starts ELF payloads from a home screen tile or the browser.",
-      "version": "v2.1.7",
+      "version": "v2.1.8",
       "category": "Loaders & Managers",
-      "checksum": "0baa8d3c550250fba120aa5d583e90aa31bcf2b2fd2d763709085bbff41fa4d9",
-      "last_update": "2026-12-05T09:37:10Z"
+      "checksum": "ff8baba9c4015418a365c8bef34c3ffd59a4102275a960b3744ee730ef418c61",
+      "last_update": "2026-12-25T11:03:36Z"
     },
     {
       "id": "ps5-payload-dev-elfldr",
@@ -965,15 +965,15 @@
     {
       "id": "x-f1reball-x-hearbridge-ps5",
       "name": "HearBridge",
-      "filename": "HearBridge-1.5.2.elf",
-      "url": "https://github.com/X-F1REBALL-X/HearBridge-PS5/releases/download/v1.5.2/HearBridge-1.5.2.elf",
+      "filename": "HearBridge-1.5.3.elf",
+      "url": "https://github.com/X-F1REBALL-X/HearBridge-PS5/releases/download/v1.5.3/HearBridge-1.5.3.elf",
       "source": "https://github.com/X-F1REBALL-X/HearBridge-PS5",
       "author": "X-F1REBALL-X",
       "description": "Game audio on any Bluetooth headphones or earbuds.",
-      "version": "v1.5.2",
+      "version": "v1.5.3",
       "category": "Audio & Bluetooth",
-      "checksum": "bd7f28fd5338e79529e4af6367b894a827794ea8005a8cd2be9876f518dcd340",
-      "last_update": "2026-12-24T15:21:51Z"
+      "checksum": "a78bb8f5b4d761309f01bafff4c3a65382fa79f99984306bcd143f2a492cff0d",
+      "last_update": "2026-12-25T09:28:31Z"
     },
     {
       "id": "x-f1reball-x-hearbridge-browser",
@@ -1122,14 +1122,14 @@
       "id": "quer3q-kraken-mount",
       "name": "Kraken Mount",
       "filename": "kraken-mount.elf",
-      "url": "https://github.com/quer3q/kraken-mount/releases/download/v0.6.2/kraken-mount.elf",
+      "url": "https://github.com/quer3q/kraken-mount/releases/download/v0.6.3/kraken-mount.elf",
       "source": "https://github.com/quer3q/kraken-mount",
       "author": "quer3q",
       "description": "A small, simple game mounter.",
-      "version": "v0.6.2",
+      "version": "v0.6.3",
       "category": "Game Tools",
-      "checksum": "ddad543c9ca071ec084b12cb677dc0f10804bccf965c09330f6bc3b9a203df84",
-      "last_update": "2026-12-23T09:34:36Z"
+      "checksum": "8c2eb7eeb850a2893e7966996d696d2f6ed1e931a59f4bcee4d769a1efba6778",
+      "last_update": "2026-12-25T12:11:09Z"
     },
     {
       "id": "echostretch-kstuff-lite",
@@ -1485,15 +1485,15 @@
     {
       "id": "press5elect-ogbox",
       "name": "OGBox",
-      "filename": "OGBox-v1.1.4.zip",
-      "url": "https://github.com/Press5elect/OGBox/releases/download/v1.1.4/OGBox-v1.1.4.zip",
+      "filename": "OGBox-v1.1.5.zip",
+      "url": "https://github.com/Press5elect/OGBox/releases/download/v1.1.5/OGBox-v1.1.5.zip",
       "source": "https://github.com/Press5elect/OGBox",
       "author": "Press5elect",
       "description": "Original Xbox emulator.",
-      "version": "v1.1.4",
+      "version": "v1.1.5",
       "category": "Emulators",
-      "checksum": "64b5898766118ad7545221f773efc630e17a2f8f33a5da9b1371e9d3a421dddf",
-      "last_update": "2026-12-17T17:36:14Z"
+      "checksum": "e58661819dd69c59fcc9b7379b07858b1b0ab5ec83a3932a160a3ebe0ed9ea70",
+      "last_update": "2026-12-25T10:19:26Z"
     },
     {
       "id": "thecriicom-omega-dashboard",
@@ -2200,15 +2200,15 @@
     {
       "id": "phantomptr-ps5upload",
       "name": "ps5upload",
-      "filename": "ps5upload-14.0.2.elf",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.2/ps5upload-14.0.2.elf",
+      "filename": "ps5upload-14.0.3.elf",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.3/ps5upload-14.0.3.elf",
       "source": "https://github.com/phantomptr/ps5upload",
       "author": "phantomptr",
       "description": "Sends games, apps and homebrew to the console and manages it from a computer, phone or browser.",
-      "version": "v14.0.2",
+      "version": "v14.0.3",
       "category": "Files & Transfers",
-      "checksum": "4af4aea29b8d954b2c0244ba437ecb967dddf89c42184b4bae6b94ebe74a6ef2",
-      "last_update": "2026-12-24T19:48:32Z"
+      "checksum": "1f6d1dfd397e630b9cd92cd0bccad23bac290b509482651b93f513bf435871ee",
+      "last_update": "2026-12-25T10:24:10Z"
     },
     {
       "id": "brinootk-ps5x360",
@@ -2330,15 +2330,15 @@
     {
       "id": "zhengyuechushi-quark-dl-native",
       "name": "Quark Downloader",
-      "filename": "Pan-DL_v0.18.1.elf",
-      "url": "https://github.com/zhengyuechushi/pan-dl/releases/download/v0.18.1/Pan-DL_v0.18.1.elf",
+      "filename": "Pan-DL_v0.18.2.elf",
+      "url": "https://github.com/zhengyuechushi/pan-dl/releases/download/v0.18.2/Pan-DL_v0.18.2.elf",
       "source": "https://github.com/zhengyuechushi/quark-dl-native",
       "author": "zhengyuechushi",
       "description": "Logs in to Quark cloud drive by QR code and downloads files in bulk (Chinese UI).",
-      "version": "v0.18.1",
+      "version": "v0.18.2",
       "category": "Files & Transfers",
-      "checksum": "71b63c6a43aabc5d3c68f67dba681fbc3a7d401f65eaad9f63a1b4e80fb7fe83",
-      "last_update": "2026-12-25T01:44:05Z"
+      "checksum": "b77f2400942806ae3cf6131102c5d92aa127bab5190f84a90ed444d126b4dee3",
+      "last_update": "2026-12-25T06:29:22Z"
     },
     {
       "id": "brunocprado-ps5jb-rb4-xboxguitar",
@@ -2811,15 +2811,15 @@
     {
       "id": "hsgod-ps5-fpsunlocker-gta6",
       "name": "ViceTuner (GTA VI)",
-      "filename": "ViceTuner_v2.4.2.elf",
-      "url": "https://github.com/HSgod/ViceTuner/releases/download/v2.4.2/ViceTuner_v2.4.2.elf",
+      "filename": "ViceTuner_v2.4.3.elf",
+      "url": "https://github.com/HSgod/ViceTuner/releases/download/v2.4.3/ViceTuner_v2.4.3.elf",
       "source": "https://github.com/HSgod/ps5-fpsunlocker-gta6",
       "author": "HSgod",
       "description": "Frame rate unlock, frame generation and extra options for GTA VI.",
-      "version": "v2.4.2",
+      "version": "v2.4.3",
       "category": "Game Tools",
-      "checksum": "c5eec71d9b933a2b2374a1bb9a2dcc8d4213f8b62d2d050908d1b45f6d56cbc7",
-      "last_update": "2026-12-23T23:38:07Z"
+      "checksum": "e7cfd703ef79a46252d6184a931cb7ea09fa65ca4f03d6ea2d1c8a5301a9057c",
+      "last_update": "2026-12-25T10:27:42Z"
     },
     {
       "id": "bps2414-visor-ps5",
