@@ -458,15 +458,15 @@
     {
       "id": "strongt1me-ps5-cooling-system-center-pro",
       "name": "Cooling System Center",
-      "filename": "PS5_Cooling_System_Center_v2.17.5.elf",
-      "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.17.5/PS5_Cooling_System_Center_v2.17.5.elf",
+      "filename": "PS5_Cooling_System_Center_v2.17.6.elf",
+      "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.17.6/PS5_Cooling_System_Center_v2.17.6.elf",
       "source": "https://github.com/strongt1me/ps5-cooling-system-center-pro",
       "author": "strongt1me",
       "description": "Fan control and temperature monitoring with a browser app and a full-screen app.",
-      "version": "v2.17.5",
+      "version": "v2.17.6",
       "category": "System & Maintenance",
-      "checksum": "b0013cf1623edf717b60ceda86843268a5b570c2a84f39d088d08663c76d46af",
-      "last_update": "2026-12-26T00:17:50Z"
+      "checksum": "a2d6e736e3577c72bcd9c1cddf4d27783bbbb81cd29f4d979aaaaf3b45c02c09",
+      "last_update": "2026-12-26T10:17:47Z"
     },
     {
       "id": "press5elect-crux2",
@@ -1213,14 +1213,14 @@
       "id": "abrocoma-ps5-linux-flasher",
       "name": "Linux Flasher",
       "filename": "m2loader.elf",
-      "url": "https://github.com/abrocoma/PS5-Linux-Flasher/releases/download/v2.1.1/m2loader.elf",
+      "url": "https://github.com/abrocoma/PS5-Linux-Flasher/releases/download/v2.1.2/m2loader.elf",
       "source": "https://github.com/abrocoma/PS5-Linux-Flasher",
       "author": "abrocoma",
       "description": "Writes a Linux image to a USB drive from the PS5 itself.",
-      "version": "v2.1.1",
+      "version": "v2.1.2",
       "category": "Linux & Android",
       "checksum": "92f69d5a3575c1da17841c511b452a078765310c2f6f14502ffb1f1d7384dfed",
-      "last_update": "2026-12-25T23:29:29Z"
+      "last_update": "2026-12-26T06:16:38Z"
     },
     {
       "id": "wigglez-sudo-12.xx-linux-loader",
@@ -1304,14 +1304,14 @@
       "id": "delfus77-maxpack-ps5",
       "name": "MaxPack",
       "filename": "maxpack.elf",
-      "url": "https://github.com/DeLFuS77/maxpack-ps5/releases/download/v1.6.0/maxpack.elf",
+      "url": "https://github.com/DeLFuS77/maxpack-ps5/releases/download/v1.6.1/maxpack.elf",
       "source": "https://github.com/DeLFuS77/maxpack-ps5",
       "author": "DeLFuS77",
       "description": "Mounts, installs and plays your games, including .p5z packs played as they are without unpacking.",
-      "version": "v1.6.0",
+      "version": "v1.6.1",
       "category": "Game Tools",
-      "checksum": "ca01a6def2753e6e4e73d9dd762ba348cc55ba09570985667ed96a77f522cb1f",
-      "last_update": "2026-12-20T19:34:28Z"
+      "checksum": "991998c08e8244fff3dbe7dc5696fe184c2e5a25e353ff5d39ad6239a12ee0af",
+      "last_update": "2026-12-26T11:03:11Z"
     },
     {
       "id": "seregonwar-memdbg",
@@ -1589,15 +1589,15 @@
     {
       "id": "knutwurst-ps5-patchdl",
       "name": "PatchDL",
-      "filename": "patchdl_0.3.18.elf",
-      "url": "https://github.com/knutwurst/ps5-patchdl/releases/download/v0.3.18/patchdl_0.3.18.elf",
+      "filename": "patchdl_0.3.19.elf",
+      "url": "https://github.com/knutwurst/ps5-patchdl/releases/download/v0.3.19/patchdl_0.3.19.elf",
       "source": "https://github.com/knutwurst/ps5-patchdl",
       "author": "knutwurst",
       "description": "Finds the newest official update for every installed PS5 and PS4 game, downloads it with resume and installs it. Web UI and a home screen tile.",
-      "version": "v0.3.18",
+      "version": "v0.3.19",
       "category": "Game Tools",
-      "checksum": "e991d715f24ea23949d9684c8de7f08157b9addfe65fdf2725341f41f69eb560",
-      "last_update": "2026-12-21T08:52:09Z"
+      "checksum": "66b894fadfc2a9c29827b03a1121c2c552c60827f9dd2eaa6ede8a1af27d8c17",
+      "last_update": "2026-12-26T08:32:30Z"
     },
     {
       "id": "bornaradusin-pc5",
@@ -1797,15 +1797,15 @@
     {
       "id": "x1nons-prefbar",
       "name": "PrefBar",
-      "filename": "Prefbar_V0.4.1.elf",
-      "url": "https://github.com/X1NONs/PrefBar/releases/download/v0.4.1/Prefbar_V0.4.1.elf",
+      "filename": "Prefbar_V0.4.2.elf",
+      "url": "https://github.com/X1NONs/PrefBar/releases/download/v0.4.2/Prefbar_V0.4.2.elf",
       "source": "https://github.com/X1NONs/PrefBar",
       "author": "X1NONs",
       "description": "In-game performance overlay.",
-      "version": "v0.4.1",
+      "version": "v0.4.2",
       "category": "Customisation",
-      "checksum": "a6e53f7d6143bb22941ef72d3e808058bf42e5e9f10b48f4f6d78526f9fa4fcf",
-      "last_update": "2026-12-24T21:44:40Z"
+      "checksum": "14e47720dd657506027e1fc629c6e49107d18dfb5f28d94ee1238106ae6e8b53",
+      "last_update": "2026-12-26T11:17:06Z"
     },
     {
       "id": "notmaj0r-prosperomgr",
@@ -2051,7 +2051,7 @@
       "description": "All-in-one manager with fast parallel transfers, game mounting, saves, system monitor, PKG installs and fan tools, with desktop and Android apps.",
       "version": "v8.2.0",
       "category": "Files & Transfers",
-      "checksum": "045a97f209ffc65bff1f8bea7f42d0e8d98fa1d574b894ec7a614a676f9a91a2",
+      "checksum": "ed8cc3213c2a1ad63c22dcbe65bef69a26fd071d76774a61cdc2f0378bf88ea6",
       "last_update": "2026-12-21T20:30:27Z"
     },
     {
@@ -2200,15 +2200,15 @@
     {
       "id": "phantomptr-ps5upload",
       "name": "ps5upload",
-      "filename": "ps5upload-14.0.6.elf",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.6/ps5upload-14.0.6.elf",
+      "filename": "ps5upload-14.0.8.elf",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.8/ps5upload-14.0.8.elf",
       "source": "https://github.com/phantomptr/ps5upload",
       "author": "phantomptr",
       "description": "Sends games, apps and homebrew to the console and manages it from a computer, phone or browser.",
-      "version": "v14.0.6",
+      "version": "v14.0.8",
       "category": "Files & Transfers",
-      "checksum": "972e0ab14e104f0af567368d742df1a92beefc56b9f6c97e782603f1c9c94683",
-      "last_update": "2026-12-26T01:40:39Z"
+      "checksum": "352eb6e6d003a365ccead2773c7a8f71da9d47f72b91ff3a8ccbe300a7ca6a4d",
+      "last_update": "2026-12-26T09:37:06Z"
     },
     {
       "id": "brinootk-ps5x360",
@@ -2370,14 +2370,14 @@
       "id": "elripalda-recompstore",
       "name": "RecompStore",
       "filename": "RecompStore-Installer.elf",
-      "url": "https://github.com/elripalda/RecompStore/releases/download/v4.0.0/RecompStore-Installer.elf",
+      "url": "https://github.com/elripalda/RecompStore/releases/download/v4.0.1/RecompStore-Installer.elf",
       "source": "https://github.com/elripalda/RecompStore",
       "author": "elripalda",
       "description": "Free homebrew app store that installs and updates recompiled game ports, emulators and apps (bring your own disc).",
-      "version": "v4.0.0",
+      "version": "v4.0.1",
       "category": "Game Tools",
-      "checksum": "303147da8ba5483538c870b206cfe0bf4cb0c82974a5afc88e630f614cd42745",
-      "last_update": "2026-12-23T05:37:09Z"
+      "checksum": "d08a3375eff2996525dc0ab89a21bee605d479c640d9a3780998a91d995c9a09",
+      "last_update": "2026-12-26T10:31:07Z"
     },
     {
       "id": "earthonion-remoteplay_unlock",
@@ -2915,15 +2915,15 @@
     {
       "id": "ghost1372-welcomehubactivator",
       "name": "Welcome Hub Activator",
-      "filename": "WelcomeHubActivator-v1.3.0.elf",
-      "url": "https://github.com/ghost1372/WelcomeHubActivator/releases/download/v1.3.0/WelcomeHubActivator-v1.3.0.elf",
+      "filename": "WelcomeHubActivator-v1.4.0.elf",
+      "url": "https://github.com/ghost1372/WelcomeHubActivator/releases/download/v1.4.0/WelcomeHubActivator-v1.4.0.elf",
       "source": "https://github.com/ghost1372/WelcomeHubActivator",
       "author": "ghost1372",
       "description": "Turns on the Welcome Hub.",
-      "version": "v1.3.0",
+      "version": "v1.4.0",
       "category": "Customisation",
-      "checksum": "fbceae7042add89f3432dccf1a715fd03dd0cda89fd9c7fb838b8cb6b6d62107",
-      "last_update": "2026-12-23T12:00:25Z"
+      "checksum": "27424ca517d3fa3de37cb54a38e1df406198b0b2b39b5d4be4c23860cc7f6720",
+      "last_update": "2026-12-26T07:43:07Z"
     },
     {
       "id": "owendswang-wfm-7zip-helper",
@@ -3084,15 +3084,15 @@
     {
       "id": "seregonwar-zftpd",
       "name": "zftpd",
-      "filename": "zftpd-ps5-v1.8.0.elf",
-      "url": "https://github.com/seregonwar/zftpd/releases/download/v1.8.0/zftpd-ps5-v1.8.0.elf",
+      "filename": "zftpd-ps5-v1.8.1.elf",
+      "url": "https://github.com/seregonwar/zftpd/releases/download/v1.8.1/zftpd-ps5-v1.8.1.elf",
       "source": "https://github.com/seregonwar/zftpd",
       "author": "seregonwar",
       "description": "Fast zero-copy FTP (and optional HTTP) server.",
-      "version": "v1.8.0",
+      "version": "v1.8.1",
       "category": "Files & Transfers",
-      "checksum": "797c5a62140e56abb2fd2ed8062a101d58cc3d4da4785eb8617093762eefdeac",
-      "last_update": "2026-12-26T00:03:02Z"
+      "checksum": "9765b248051c3a4a73f895cf651f8e71032b9ed1514ba3b1415e4b8b9b2d6418",
+      "last_update": "2026-12-26T11:22:28Z"
     },
     {
       "id": "yahballon-ps5_zip_watcher_source",
