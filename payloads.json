@@ -1304,14 +1304,14 @@
       "id": "delfus77-maxpack-ps5",
       "name": "MaxPack",
       "filename": "maxpack.elf",
-      "url": "https://github.com/DeLFuS77/maxpack-ps5/releases/download/v1.7.0/maxpack.elf",
+      "url": "https://github.com/DeLFuS77/maxpack-ps5/releases/download/v1.7.1/maxpack.elf",
       "source": "https://github.com/DeLFuS77/maxpack-ps5",
       "author": "DeLFuS77",
       "description": "Mounts, installs and plays your games, including .p5z packs played as they are without unpacking.",
-      "version": "v1.7.0",
+      "version": "v1.7.1",
       "category": "Game Tools",
-      "checksum": "5adf6cb1d23b95f132e0e7de7a120f3555ea41c8120459af88bbbce27d1af051",
-      "last_update": "2026-12-26T18:49:57Z"
+      "checksum": "80d29a88064886fc2f3b195dadff95ca88592eae78fd87be32ea9f1af3e9db23",
+      "last_update": "2026-12-27T07:29:02Z"
     },
     {
       "id": "seregonwar-memdbg",
@@ -2200,15 +2200,15 @@
     {
       "id": "phantomptr-ps5upload",
       "name": "ps5upload",
-      "filename": "ps5upload-14.0.10.elf",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.10/ps5upload-14.0.10.elf",
+      "filename": "ps5upload-14.0.11.elf",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.11/ps5upload-14.0.11.elf",
       "source": "https://github.com/phantomptr/ps5upload",
       "author": "phantomptr",
       "description": "Sends games, apps and homebrew to the console and manages it from a computer, phone or browser.",
-      "version": "v14.0.10",
+      "version": "v14.0.11",
       "category": "Files & Transfers",
-      "checksum": "9d3048c8c164bdda3e18fc3e1d776f8ed5da17512f422fa9e91d1ab6f71ec08b",
-      "last_update": "2026-12-26T16:30:47Z"
+      "checksum": "f063c1cc27828f96709243bce369d3c1544353b52f1ad978627dd5fe48f42faa",
+      "last_update": "2026-12-27T12:55:43Z"
     },
     {
       "id": "brinootk-ps5x360",
@@ -2240,14 +2240,14 @@
       "id": "bc160201983-ps5-cloud-save",
       "name": "PSCloud",
       "filename": "pscloud-dashboard.elf",
-      "url": "https://github.com/bc160201983/ps5-cloud-save/releases/download/v0.34.28/pscloud-dashboard.elf",
+      "url": "https://github.com/bc160201983/ps5-cloud-save/releases/download/v0.34.30/pscloud-dashboard.elf",
       "source": "https://github.com/bc160201983/ps5-cloud-save",
       "author": "bc160201983",
       "description": "Backs up, shares and syncs game saves from any browser.",
-      "version": "v0.34.28",
+      "version": "v0.34.30",
       "category": "Game Tools",
-      "checksum": "4298b70ed5262bc2acdf03a88e835ea01f0c7e081fbde2a0566841f4508dd271",
-      "last_update": "2026-10-15T19:14:27Z"
+      "checksum": "1fa1e73c73f59d7e3f12212f721dcd143375759bbe3f9298447c304fb0b8c5c7",
+      "last_update": "2026-12-27T11:39:34Z"
     },
     {
       "id": "press5elect-psflycast",
@@ -2551,15 +2551,15 @@
     {
       "id": "diyforfun-sono-ps5",
       "name": "Sono",
-      "filename": "Sono.v1.0-pad.elf",
-      "url": "https://github.com/diyforfun/Sono-PS5/releases/download/v1.0/Sono.v1.0-pad.elf",
+      "filename": "Sono.v1.1-pad.elf",
+      "url": "https://github.com/diyforfun/Sono-PS5/releases/download/v1.1/Sono.v1.1-pad.elf",
       "source": "https://github.com/diyforfun/Sono-PS5",
       "author": "diyforfun",
       "description": "Minimal Bluetooth audio with a one-page web UI, for the built-in chip or a USB adapter (Chinese UI).",
-      "version": "v1.0",
+      "version": "v1.1",
       "category": "Audio & Bluetooth",
-      "checksum": "dd9334e21e0641db1d6455ae2529489e5e44ead90abc7990d81e9f696741e257",
-      "last_update": "2026-12-25T01:43:45Z"
+      "checksum": "66267362a75eb4ff087cd6dcf0a6c7cf1976008b49cc1f4a776f949171892b12",
+      "last_update": "2026-12-27T12:26:30Z"
     },
     {
       "id": "xnos666-soundbridge-ps5",
