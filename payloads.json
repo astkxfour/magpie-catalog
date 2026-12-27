@@ -231,7 +231,7 @@
       "description": "System Link (LAN play) over the internet.",
       "version": "RELEASE",
       "category": "Network & Remote",
-      "checksum": "775dacdfbc69734625234e93c3e05eec6f9a316d54c59a50cfa9b0cd977e338e",
+      "checksum": "74f7b9394c2e8206cdf4db1ca7dd8b899adcc2d1dd43f00d5b9939bc3571000f",
       "last_update": "2026-11-16T20:46:17Z"
     },
     {
@@ -381,14 +381,14 @@
       "id": "notmaj0r-cheatrunner",
       "name": "CheatRunner",
       "filename": "CheatRunner.elf",
-      "url": "https://github.com/notmaj0r/CheatRunner/releases/download/v0.18.1/CheatRunner.elf",
+      "url": "https://github.com/notmaj0r/CheatRunner/releases/download/v0.18.2/CheatRunner.elf",
       "source": "https://github.com/notmaj0r/CheatRunner",
       "author": "notmaj0r",
       "description": "Cheats and patches for games, managed from a web page.",
-      "version": "v0.18.1",
+      "version": "v0.18.2",
       "category": "Game Tools",
-      "checksum": "80535260027983f09fc9d131e11e13591de61ef5eeea458825598263862d2ce8",
-      "last_update": "2026-11-03T20:12:18Z"
+      "checksum": "48876a10625637390b1a6cdb0849b97a67c363de1bb2de798b16b82f830c30f3",
+      "last_update": "2026-12-27T02:07:54Z"
     },
     {
       "id": "tiagoval97-cheatspecter",
@@ -1161,14 +1161,14 @@
       "id": "echostretch-kstuff-ng",
       "name": "kstuff-ng",
       "filename": "kstuff.elf",
-      "url": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.05/kstuff.elf",
+      "url": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.06/kstuff.elf",
       "source": "https://github.com/EchoStretch/kstuff-ng",
       "author": "EchoStretch",
       "description": "Next-generation kstuff: kernel patches for running homebrew and backups, with newer firmware support and fixes.",
-      "version": "v1.05",
+      "version": "v1.06",
       "category": "Jailbreak & HEN",
-      "checksum": "9eaf97eb17fe570ae8d30d553ff4b980252304ee06826070a5c565245e20bdcf",
-      "last_update": "2026-12-16T07:09:44Z"
+      "checksum": "6dc551d67cbdf35fcaa5bf7f6f23c69e41b0304ebad8f32c5c5a19f1563663e3",
+      "last_update": "2026-12-26T22:21:05Z"
     },
     {
       "id": "aydencharles-kylin-core-release",
@@ -1719,15 +1719,15 @@
     {
       "id": "leolobato-playden-ps5",
       "name": "Playden",
-      "filename": "playden-ps5-0.13.0.zip",
-      "url": "https://github.com/leolobato/playden-ps5/releases/download/v0.13.0/playden-ps5-0.13.0.zip",
+      "filename": "playden-ps5-0.14.0.zip",
+      "url": "https://github.com/leolobato/playden-ps5/releases/download/v0.14.0/playden-ps5-0.14.0.zip",
       "source": "https://github.com/leolobato/playden-ps5",
       "author": "leolobato",
       "description": "Runs your own Steam games on the PS5: sign in, download Windows games and play each through Wine as its own title.",
-      "version": "v0.13.0",
+      "version": "v0.14.0",
       "category": "Emulators",
-      "checksum": "c540010826d020f73d2a7815a2cf1428b565a6cee570e0480790f0b2c5889f75",
-      "last_update": "2026-12-06T19:06:31Z"
+      "checksum": "0a5ba3cb3da34324a448db21e293e2e61d8caa1c433b968c2e8fc1eda9461359",
+      "last_update": "2026-12-26T22:44:13Z"
     },
     {
       "id": "fggstore-fgg-playpods",
@@ -1811,14 +1811,14 @@
       "id": "notmaj0r-prosperomgr",
       "name": "ProsperoMgr",
       "filename": "ProsperoMgr.elf",
-      "url": "https://github.com/notmaj0r/ProsperoMgr/releases/download/v1.2.1/ProsperoMgr.elf",
+      "url": "https://github.com/notmaj0r/ProsperoMgr/releases/download/v1.2.2/ProsperoMgr.elf",
       "source": "https://github.com/notmaj0r/ProsperoMgr",
       "author": "notmaj0r",
       "description": "All-in-one manager for the console: payloads, games, files and system tools in one web UI.",
-      "version": "v1.2.1",
+      "version": "v1.2.2",
       "category": "Loaders & Managers",
-      "checksum": "f9240e53ac5f035b36fb6eca2845dd49827eddfb133d1bbb2810b1a025db9c5b",
-      "last_update": "2026-11-15T07:24:29Z"
+      "checksum": "642e132dbd4323a259a42278d32fd4f6ff8d3d74058b339ac689b5df998fb1b1",
+      "last_update": "2026-12-27T01:55:56Z"
     },
     {
       "id": "illusionyy-ps-patch-system",
@@ -2811,15 +2811,15 @@
     {
       "id": "hsgod-ps5-fpsunlocker-gta6",
       "name": "ViceTuner (GTA VI)",
-      "filename": "ViceTuner_v2.4.3b.elf",
-      "url": "https://github.com/HSgod/ViceTuner/releases/download/v2.4.3b/ViceTuner_v2.4.3b.elf",
+      "filename": "ViceTuner_v2.4.4.elf",
+      "url": "https://github.com/HSgod/ViceTuner/releases/download/v2.4.4/ViceTuner_v2.4.4.elf",
       "source": "https://github.com/HSgod/ps5-fpsunlocker-gta6",
       "author": "HSgod",
       "description": "Frame rate unlock, frame generation and extra options for GTA VI.",
-      "version": "v2.4.3b",
+      "version": "v2.4.4",
       "category": "Game Tools",
-      "checksum": "43dc89cad9bed2ff37c02ca76dd924e907d68ba37cc96a91944883f1437354f8",
-      "last_update": "2026-12-25T16:11:05Z"
+      "checksum": "ec3637ce619dadb31b15e117c5bb8e8ac5e974dfebf4fa6d5f79ea151549447c",
+      "last_update": "2026-12-26T23:55:09Z"
     },
     {
       "id": "bps2414-visor-ps5",
