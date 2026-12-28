@@ -302,15 +302,15 @@
     {
       "id": "papyszoo-botw-bettervr-ps5",
       "name": "Breath of the Wild VR",
-      "filename": "BotW-VR-v1.0.0.zip",
-      "url": "https://github.com/Papyszoo/botw-bettervr-ps5/releases/download/v1.0.0/BotW-VR-v1.0.0.zip",
+      "filename": "BotW-VR-v1.0.1.zip",
+      "url": "https://github.com/Papyszoo/botw-bettervr-ps5/releases/download/v1.0.1/BotW-VR-v1.0.1.zip",
       "source": "https://github.com/Papyszoo/botw-bettervr-ps5",
       "author": "Papyszoo",
       "description": "Plays your own Breath of the Wild dump in PS VR2 with Sense controllers, through BetterVR in Cemu. Experimental.",
-      "version": "v1.0.0",
+      "version": "v1.0.1",
       "category": "Emulators",
-      "checksum": "c2aecd2dbfdc1b6651eea0435a6efadc38cf010cf32e1267c996b02ff471bc1e",
-      "last_update": "2026-12-21T12:27:32Z"
+      "checksum": "8ee54ee1272eef0ab74ebf29c0e0158783593e89098c31d2001d2a5e9e754cb1",
+      "last_update": "2026-12-28T18:25:55Z"
     },
     {
       "id": "miladrtx-breeze",
@@ -471,15 +471,15 @@
     {
       "id": "press5elect-crux2",
       "name": "Crux2",
-      "filename": "Crux2-v1.0.29.zip",
-      "url": "https://github.com/Press5elect/Crux2/releases/download/v1.0.29/Crux2-v1.0.29.zip",
+      "filename": "Crux2-v1.0.30.zip",
+      "url": "https://github.com/Press5elect/Crux2/releases/download/v1.0.30/Crux2-v1.0.30.zip",
       "source": "https://github.com/Press5elect/Crux2",
       "author": "Press5elect",
       "description": "PlayStation 2 emulator (PCSX2) with a Big Picture library, network shares, USB disc drives and RetroAchievements.",
-      "version": "v1.0.29",
+      "version": "v1.0.30",
       "category": "Emulators",
-      "checksum": "6d947390ced435607feb96689a40974f25deb004247b9ee50566e7af4b954522",
-      "last_update": "2026-12-25T22:41:38Z"
+      "checksum": "3879a15b6c4f49074b88b001822b68dd4fe236e483659626e6f3f4ff98f6b34f",
+      "last_update": "2026-12-28T13:10:53Z"
     },
     {
       "id": "davidalex95-ps5_custom_notifications",
@@ -744,15 +744,15 @@
     {
       "id": "mistertemaki-fbneo-ps5",
       "name": "FinalBurn Neo",
-      "filename": "FBNeoPS5-v2.6.elf",
-      "url": "https://github.com/MisterTemaki/fbneo-ps5/releases/download/v2.6/FBNeoPS5-v2.6.elf",
+      "filename": "FBNeoPS5-v2.7.elf",
+      "url": "https://github.com/MisterTemaki/fbneo-ps5/releases/download/v2.7/FBNeoPS5-v2.7.elf",
       "source": "https://github.com/MisterTemaki/fbneo-ps5",
       "author": "MisterTemaki",
       "description": "Arcade emulator (FinalBurn Neo) as a native app.",
-      "version": "v2.6",
+      "version": "v2.7",
       "category": "Emulators",
-      "checksum": "b27ea9a0bafadf7165b38811e5b608a032e1ce441463ea56cdaa764435a33b3e",
-      "last_update": "2026-12-21T10:33:41Z"
+      "checksum": "8b2e75aca1bb7241c94f1dacbe0f0db339e0fd3c98c65fecd481c2cdd3e37f4f",
+      "last_update": "2026-12-28T18:19:42Z"
     },
     {
       "id": "kernelforgelabs-prosperoeden-switch-ui",
@@ -1485,15 +1485,15 @@
     {
       "id": "press5elect-ogbox",
       "name": "OGBox",
-      "filename": "OGBox-v1.1.7.zip",
-      "url": "https://github.com/Press5elect/OGBox/releases/download/v1.1.7/OGBox-v1.1.7.zip",
+      "filename": "OGBox-v1.1.8.zip",
+      "url": "https://github.com/Press5elect/OGBox/releases/download/v1.1.8/OGBox-v1.1.8.zip",
       "source": "https://github.com/Press5elect/OGBox",
       "author": "Press5elect",
       "description": "Original Xbox emulator.",
-      "version": "v1.1.7",
+      "version": "v1.1.8",
       "category": "Emulators",
-      "checksum": "e5921ed0e1fae4abc31443425bfa9f9daef387f8dd47f650a12249864133283f",
-      "last_update": "2026-12-27T16:38:47Z"
+      "checksum": "ea1e5c3edd2a6c3f14b9eedf9f098b65f63b8602f5d60c17d74d3d15030835d2",
+      "last_update": "2026-12-28T19:58:06Z"
     },
     {
       "id": "thecriicom-omega-dashboard",
@@ -1589,15 +1589,15 @@
     {
       "id": "knutwurst-ps5-patchdl",
       "name": "PatchDL",
-      "filename": "patchdl_0.3.19.elf",
-      "url": "https://github.com/knutwurst/ps5-patchdl/releases/download/v0.3.19/patchdl_0.3.19.elf",
+      "filename": "patchdl_0.3.20.elf",
+      "url": "https://github.com/knutwurst/ps5-patchdl/releases/download/v0.3.20/patchdl_0.3.20.elf",
       "source": "https://github.com/knutwurst/ps5-patchdl",
       "author": "knutwurst",
       "description": "Finds the newest official update for every installed PS5 and PS4 game, downloads it with resume and installs it. Web UI and a home screen tile.",
-      "version": "v0.3.19",
+      "version": "v0.3.20",
       "category": "Game Tools",
-      "checksum": "66b894fadfc2a9c29827b03a1121c2c552c60827f9dd2eaa6ede8a1af27d8c17",
-      "last_update": "2026-12-26T08:32:30Z"
+      "checksum": "8489503dbc0f66b966c6083bcec1803e66071834101c80d895334605ddb30cae",
+      "last_update": "2026-12-28T09:37:24Z"
     },
     {
       "id": "bornaradusin-pc5",
@@ -2252,28 +2252,28 @@
     {
       "id": "press5elect-psflycast",
       "name": "PSFlyCast",
-      "filename": "PSFlyCast-v1.4.6.zip",
-      "url": "https://github.com/Press5elect/PSFlycast/releases/download/v1.4.6/PSFlyCast-v1.4.6.zip",
+      "filename": "PSFlyCast-v1.4.7.zip",
+      "url": "https://github.com/Press5elect/PSFlycast/releases/download/v1.4.7/PSFlyCast-v1.4.7.zip",
       "source": "https://github.com/Press5elect/PSFlycast",
       "author": "Press5elect",
       "description": "Dreamcast, NAOMI and Atomiswave emulator (Flycast) with a controller-only interface.",
-      "version": "v1.4.6",
+      "version": "v1.4.7",
       "category": "Emulators",
-      "checksum": "c5c6e5304c05d2ad093760c5ecd08bcd39211270bc12d34986cb665213cbf351",
-      "last_update": "2026-12-25T20:50:13Z"
+      "checksum": "4c6efc0c8d2b2c432b9d91be84f36b02a08d01a6f292f504b00a84aae02bf5bd",
+      "last_update": "2026-12-28T20:22:15Z"
     },
     {
       "id": "press5elect-psgopher",
       "name": "PSGopher",
-      "filename": "PSGopher-v0.0.3.zip",
-      "url": "https://github.com/Press5elect/PSGopher/releases/download/v0.0.3/PSGopher-v0.0.3.zip",
+      "filename": "PSGopher-v0.0.4.zip",
+      "url": "https://github.com/Press5elect/PSGopher/releases/download/v0.0.4/PSGopher-v0.0.4.zip",
       "source": "https://github.com/Press5elect/PSGopher",
       "author": "Press5elect",
       "description": "Nintendo 64 emulator based on Gopher64.",
-      "version": "v0.0.3",
+      "version": "v0.0.4",
       "category": "Emulators",
-      "checksum": "a171487b36747fa4eee418f2e5211abdf08cfbeaa1ad33119c41f287e7e44227",
-      "last_update": "2026-11-29T19:43:38Z"
+      "checksum": "66c6cc1e389ffc1820b8b2dd96181078c01755701f5e9f95f1a1403555ca0b72",
+      "last_update": "2026-12-28T13:32:28Z"
     },
     {
       "id": "tsuramatsu1-psp5",
@@ -2291,15 +2291,15 @@
     {
       "id": "press5elect-psswanstation",
       "name": "PSSwanStation",
-      "filename": "PSSwanStation-PS5-PPSA99248-build33.zip",
-      "url": "https://github.com/Press5elect/PSSwanStation/releases/download/build33/PSSwanStation-PS5-PPSA99248-build33.zip",
+      "filename": "PSSwanStation-PS5-PPSA99248-build34.zip",
+      "url": "https://github.com/Press5elect/PSSwanStation/releases/download/build34/PSSwanStation-PS5-PPSA99248-build34.zip",
       "source": "https://github.com/Press5elect/PSSwanStation",
       "author": "Press5elect",
       "description": "PlayStation 1 emulator (SwanStation) with ES-DE themes, network shares, USB disc drives, CRT shaders and RetroAchievements.",
-      "version": "build33",
+      "version": "build34",
       "category": "Emulators",
-      "checksum": "1f7fa07ca78808962f6c92f7d419f2c9bb85f5d96dd99785b26c0f3821706305",
-      "last_update": "2026-12-23T08:31:26Z"
+      "checksum": "9152a157dc78a9390bd5463b8d19667a4fd2977e7d5d85d0a102a5b79aa98687",
+      "last_update": "2026-12-28T13:36:59Z"
     },
     {
       "id": "synopiia-psxs5",
