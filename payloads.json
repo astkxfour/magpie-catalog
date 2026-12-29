@@ -407,14 +407,14 @@
       "id": "diyforfun-ps5-cn-home",
       "name": "Chinese Language Switch",
       "filename": "ps5-chs.elf",
-      "url": "https://github.com/diyforfun/ps5-cn-home/releases/download/v0.3.0/ps5-chs.elf",
+      "url": "https://github.com/diyforfun/ps5-cn-home/releases/download/v0.4/ps5-chs.elf",
       "source": "https://github.com/diyforfun/ps5-cn-home",
       "author": "diyforfun",
       "description": "Switches Japanese consoles to Simplified or Traditional Chinese.",
-      "version": "v0.3.0",
+      "version": "v0.4",
       "category": "Customisation",
-      "checksum": "0d82e40587b582c603b4c473909598702b16693bab7693a11336140095a8e2c9",
-      "last_update": "2026-12-03T17:15:37Z"
+      "checksum": "24c858048cac2ce0f40b150badce36cc9ae8f5a2b607224ba0eace536fcc2c43",
+      "last_update": "2026-12-29T15:29:39Z"
     },
     {
       "id": "stonedmodder-chronicinjector",
@@ -471,15 +471,15 @@
     {
       "id": "press5elect-crux2",
       "name": "Crux2",
-      "filename": "Crux2-v1.0.30.zip",
-      "url": "https://github.com/Press5elect/Crux2/releases/download/v1.0.30/Crux2-v1.0.30.zip",
+      "filename": "Crux2-v1.0.31.zip",
+      "url": "https://github.com/Press5elect/Crux2/releases/download/v1.0.31/Crux2-v1.0.31.zip",
       "source": "https://github.com/Press5elect/Crux2",
       "author": "Press5elect",
       "description": "PlayStation 2 emulator (PCSX2) with a Big Picture library, network shares, USB disc drives and RetroAchievements.",
-      "version": "v1.0.30",
+      "version": "v1.0.31",
       "category": "Emulators",
-      "checksum": "3879a15b6c4f49074b88b001822b68dd4fe236e483659626e6f3f4ff98f6b34f",
-      "last_update": "2026-12-28T13:10:53Z"
+      "checksum": "99b288861f294955aa6d0f903c155d9ff8ef6140af749278de1d2933743c36ed",
+      "last_update": "2026-12-29T15:34:39Z"
     },
     {
       "id": "davidalex95-ps5_custom_notifications",
@@ -511,14 +511,14 @@
       "id": "kerrdec97-ps5-date-time-sync",
       "name": "Date & Time Sync",
       "filename": "ps5-date-time-sync.elf",
-      "url": "https://github.com/kerrdec97/ps5-date-time-sync/releases/download/v1.0.0/ps5-date-time-sync.elf",
+      "url": "https://github.com/kerrdec97/ps5-date-time-sync/releases/download/v1.1.0/ps5-date-time-sync.elf",
       "source": "https://github.com/kerrdec97/ps5-date-time-sync",
       "author": "kerrdec97",
       "description": "Sets the system date and time from internet time servers.",
-      "version": "v1.0.0",
+      "version": "v1.1.0",
       "category": "System & Maintenance",
-      "checksum": "91806229803845930b2173174e1afeadf509e4c171f6396788f929558fad6849",
-      "last_update": "2026-08-24T14:44:14Z"
+      "checksum": "c6c9633615f0d6b1bdaae9195b3eefac8df5f3c7f1179117c92ac93f2c329357",
+      "last_update": "2026-12-29T14:22:36Z"
     },
     {
       "id": "b4ckd0orl-davinci-core",
@@ -913,15 +913,15 @@
     {
       "id": "mistertemaki-genplusgxps5",
       "name": "Genesis Plus GX",
-      "filename": "GenesisPlusGXPS5-v2.5.0-PPSA99921.zip",
-      "url": "https://github.com/MisterTemaki/genplusgxPS5/releases/download/v2.5.0/GenesisPlusGXPS5-v2.5.0-PPSA99921.zip",
+      "filename": "GenesisPlusGXPS5-v2.6.0-PPSA99921.zip",
+      "url": "https://github.com/MisterTemaki/genplusgxPS5/releases/download/v2.6.0/GenesisPlusGXPS5-v2.6.0-PPSA99921.zip",
       "source": "https://github.com/MisterTemaki/genplusgxPS5",
       "author": "MisterTemaki",
       "description": "Mega Drive / Genesis, Sega CD, Master System and Game Gear emulator.",
-      "version": "v2.5.0",
+      "version": "v2.6.0",
       "category": "Emulators",
-      "checksum": "f88aa980498a11db40c67dc296072e0fb886d51b614f948c5594cf4a91910473",
-      "last_update": "2026-12-29T00:11:39Z"
+      "checksum": "89c876aa3344925e19cc3f3dcf15b1b1f5109fb7d0f676dbdf03e4dd34f0d401",
+      "last_update": "2026-12-29T13:39:45Z"
     },
     {
       "id": "rynmrde-ghost-tooth-ui",
@@ -1408,14 +1408,14 @@
       "id": "gasb07-neoenabler",
       "name": "NeoEnabler",
       "filename": "neo-manager.elf",
-      "url": "https://github.com/gasb07/NeoEnabler/releases/download/v0.8.1/neo-manager.elf",
+      "url": "https://github.com/gasb07/NeoEnabler/releases/download/v0.9.0/neo-manager.elf",
       "source": "https://github.com/gasb07/NeoEnabler",
       "author": "gasb07",
       "description": "Lets PS4 games without PS4 Pro support take PS Patch System patches that unlock higher resolutions.",
-      "version": "v0.8.1",
+      "version": "v0.9.0",
       "category": "Game Tools",
-      "checksum": "51d4f76f591fc20866bb400f94518cf1cb09ef2f4f95fb69c96ad864c021be3d",
-      "last_update": "2026-12-27T17:52:35Z"
+      "checksum": "08b313ebe5a0a74d65780c36e07c988d3d25b1069bba8f1addbfb2ea8a90bb63",
+      "last_update": "2026-12-29T19:53:43Z"
     },
     {
       "id": "zerodayofficial-noupdate",
@@ -1525,14 +1525,14 @@
       "id": "aydencharles-onionhen",
       "name": "OnionHEN",
       "filename": "OnionHEN.elf",
-      "url": "https://github.com/aydencharles/onionHEN/releases/download/v1.0.0-beta9/OnionHEN.elf",
+      "url": "https://github.com/aydencharles/onionHEN/releases/download/v1.1.0/OnionHEN.elf",
       "source": "https://github.com/aydencharles/onionHEN",
       "author": "aydencharles",
       "description": "A homebrew enabler for jailbroken PS5s, an alternative to etaHEN.",
-      "version": "v1.0.0-beta9",
+      "version": "v1.1.0",
       "category": "Jailbreak & HEN",
-      "checksum": "f2d4877d42f0a8ecb5595772eea76ecc415da4a71084e89151d745adf32c5515",
-      "last_update": "2026-12-17T05:01:09Z"
+      "checksum": "a88f144b6b4b9c034ed54589be2193dcfa05c913f7391f5071ed78d5b5c36b67",
+      "last_update": "2026-12-29T13:34:09Z"
     },
     {
       "id": "marcelorsdd-openpsapp",
@@ -1603,14 +1603,14 @@
       "id": "bornaradusin-pc5",
       "name": "PC5",
       "filename": "PPSA11018.zip",
-      "url": "https://github.com/bornaradusin/PC5/releases/download/v2.7.2/PPSA11018.zip",
+      "url": "https://github.com/bornaradusin/PC5/releases/download/v2.7.3/PPSA11018.zip",
       "source": "https://github.com/bornaradusin/PC5",
       "author": "bornaradusin",
       "description": "Launcher for your own PC games through Wine, DXVK and VKD3D-Proton, with covers, DualSense support, up to four players and a web page.",
-      "version": "v2.7.2",
+      "version": "v2.7.3",
       "category": "Emulators",
-      "checksum": "66620100e2711f5da24fe4bb1acafc8b2a9dc530a147d1924051656830668f16",
-      "last_update": "2026-12-22T16:26:29Z"
+      "checksum": "17bc22ce4246418b8bb086a97f713095f67c95f9ffade22d1ecbb3b04f55cae2",
+      "last_update": "2026-12-29T10:44:21Z"
     },
     {
       "id": "rastafairy-ps5-permission-broker",
@@ -2006,14 +2006,14 @@
       "id": "heydemoura-ps5-memcard",
       "name": "PS5 Memcard",
       "filename": "ps5-memcard.elf",
-      "url": "https://github.com/heydemoura/ps5-memcard/releases/download/v0.5.0/ps5-memcard.elf",
+      "url": "https://github.com/heydemoura/ps5-memcard/releases/download/v0.6.0/ps5-memcard.elf",
       "source": "https://github.com/heydemoura/ps5-memcard",
       "author": "heydemoura",
       "description": "Mirrors every save to a USB drive and imports them into any profile from a web page.",
-      "version": "v0.5.0",
+      "version": "v0.6.0",
       "category": "Game Tools",
-      "checksum": "7670f2cca93b8416d2475cee0357ad8f612cf006e531e6690d020ebe48636b9b",
-      "last_update": "2026-12-29T04:39:43Z"
+      "checksum": "0bdad040c6b4bd2303863601d932a6583b6ef84360a7f520567ac5b410be912b",
+      "last_update": "2026-12-29T12:33:56Z"
     },
     {
       "id": "itsplk-ps5-payload-manager",
@@ -2252,15 +2252,15 @@
     {
       "id": "press5elect-psflycast",
       "name": "PSFlyCast",
-      "filename": "PSFlyCast-v1.4.7.zip",
-      "url": "https://github.com/Press5elect/PSFlycast/releases/download/v1.4.7/PSFlyCast-v1.4.7.zip",
+      "filename": "PSFlyCast-v1.4.8.zip",
+      "url": "https://github.com/Press5elect/PSFlycast/releases/download/v1.4.8/PSFlyCast-v1.4.8.zip",
       "source": "https://github.com/Press5elect/PSFlycast",
       "author": "Press5elect",
       "description": "Dreamcast, NAOMI and Atomiswave emulator (Flycast) with a controller-only interface.",
-      "version": "v1.4.7",
+      "version": "v1.4.8",
       "category": "Emulators",
-      "checksum": "4c6efc0c8d2b2c432b9d91be84f36b02a08d01a6f292f504b00a84aae02bf5bd",
-      "last_update": "2026-12-28T20:22:15Z"
+      "checksum": "14ac692dc124ef466acbba31414e9746e3c542866fbd2c33b563d54ce4ceb276",
+      "last_update": "2026-12-29T11:10:35Z"
     },
     {
       "id": "press5elect-psgopher",
@@ -2525,15 +2525,15 @@
     {
       "id": "mistertemaki-snes9xps5",
       "name": "Snes9x",
-      "filename": "Snes9xPS5-v2.12.elf",
-      "url": "https://github.com/MisterTemaki/snes9xPS5/releases/download/v2.12/Snes9xPS5-v2.12.elf",
+      "filename": "Snes9xPS5-v2.13.elf",
+      "url": "https://github.com/MisterTemaki/snes9xPS5/releases/download/v2.13/Snes9xPS5-v2.13.elf",
       "source": "https://github.com/MisterTemaki/snes9xPS5",
       "author": "MisterTemaki",
       "description": "Super Nintendo emulator (Snes9x) as a native app.",
-      "version": "v2.12",
+      "version": "v2.13",
       "category": "Emulators",
-      "checksum": "2a7143dfe4c8c4071a1e7e50c59e841c8ff68dc15e1342c92bcd2788be10cfd3",
-      "last_update": "2026-12-05T21:31:20Z"
+      "checksum": "be91f5431066e570108e900bb81e4abe57aa8ed9eb136087464db2c085127911",
+      "last_update": "2026-12-29T15:42:45Z"
     },
     {
       "id": "hebiii994-ps5-solobridge",
