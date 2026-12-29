@@ -458,15 +458,15 @@
     {
       "id": "strongt1me-ps5-cooling-system-center-pro",
       "name": "Cooling System Center",
-      "filename": "PS5_Cooling_System_Center_v2.17.6.elf",
-      "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.17.6/PS5_Cooling_System_Center_v2.17.6.elf",
+      "filename": "PS5_Cooling_System_Center_v2.17.7.elf",
+      "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.17.7/PS5_Cooling_System_Center_v2.17.7.elf",
       "source": "https://github.com/strongt1me/ps5-cooling-system-center-pro",
       "author": "strongt1me",
       "description": "Fan control and temperature monitoring with a browser app and a full-screen app.",
-      "version": "v2.17.6",
+      "version": "v2.17.7",
       "category": "System & Maintenance",
-      "checksum": "a2d6e736e3577c72bcd9c1cddf4d27783bbbb81cd29f4d979aaaaf3b45c02c09",
-      "last_update": "2026-12-26T10:17:47Z"
+      "checksum": "346f4ee502cb86d7fb9f395813186649227e166b855b54689126976a0b4b9e60",
+      "last_update": "2026-12-28T22:51:40Z"
     },
     {
       "id": "press5elect-crux2",
@@ -913,15 +913,15 @@
     {
       "id": "mistertemaki-genplusgxps5",
       "name": "Genesis Plus GX",
-      "filename": "GenesisPlusGXPS5-v2.4.0-PPSA99921.zip",
-      "url": "https://github.com/MisterTemaki/genplusgxPS5/releases/download/v2.4.0/GenesisPlusGXPS5-v2.4.0-PPSA99921.zip",
+      "filename": "GenesisPlusGXPS5-v2.5.0-PPSA99921.zip",
+      "url": "https://github.com/MisterTemaki/genplusgxPS5/releases/download/v2.5.0/GenesisPlusGXPS5-v2.5.0-PPSA99921.zip",
       "source": "https://github.com/MisterTemaki/genplusgxPS5",
       "author": "MisterTemaki",
       "description": "Mega Drive / Genesis, Sega CD, Master System and Game Gear emulator.",
-      "version": "v2.4.0",
+      "version": "v2.5.0",
       "category": "Emulators",
-      "checksum": "4116820711a118d011370b7194abcaac992672cf615d84b4e675e0e1375f3428",
-      "last_update": "2026-12-06T21:38:54Z"
+      "checksum": "f88aa980498a11db40c67dc296072e0fb886d51b614f948c5594cf4a91910473",
+      "last_update": "2026-12-29T00:11:39Z"
     },
     {
       "id": "rynmrde-ghost-tooth-ui",
@@ -939,15 +939,15 @@
     {
       "id": "kh-mitya-ghostcontrol-8bitdo",
       "name": "GhostControl 8BitDo",
-      "filename": "GC_v0.8_8bitdo.elf",
-      "url": "https://github.com/kh-mitya/ghostcontrol-8bitdo/releases/download/v0.8/GC_v0.8_8bitdo.elf",
+      "filename": "GC_v0.8.1_8bitdo.elf",
+      "url": "https://github.com/kh-mitya/ghostcontrol-8bitdo/releases/download/v0.8.1/GC_v0.8.1_8bitdo.elf",
       "source": "https://github.com/kh-mitya/ghostcontrol-8bitdo",
       "author": "kh-mitya",
       "description": "Xbox controllers through the 8BitDo USB Adapter 2 or by wire, as virtual DualSense pads.",
-      "version": "v0.8",
+      "version": "v0.8.1",
       "category": "Controllers",
-      "checksum": "7ade3e266638369f926ae3422e5f192ed4a528fe52585c9be45769da71e510af",
-      "last_update": "2026-12-20T22:45:38Z"
+      "checksum": "5909824650b0d2c056751fba254c4abbe5a7f90ec61b5bb93f0216fe7553e30e",
+      "last_update": "2026-12-29T03:27:44Z"
     },
     {
       "id": "thegl0w-gta6-true-1440p",
@@ -1213,14 +1213,14 @@
       "id": "abrocoma-ps5-linux-flasher",
       "name": "Linux Flasher",
       "filename": "m2loader.elf",
-      "url": "https://github.com/abrocoma/PS5-Linux-Flasher/releases/download/v2.1.2/m2loader.elf",
+      "url": "https://github.com/abrocoma/PS5-Linux-Flasher/releases/download/v2.2.0/m2loader.elf",
       "source": "https://github.com/abrocoma/PS5-Linux-Flasher",
       "author": "abrocoma",
       "description": "Writes a Linux image to a USB drive from the PS5 itself.",
-      "version": "v2.1.2",
+      "version": "v2.2.0",
       "category": "Linux & Android",
-      "checksum": "92f69d5a3575c1da17841c511b452a078765310c2f6f14502ffb1f1d7384dfed",
-      "last_update": "2026-12-26T06:16:38Z"
+      "checksum": "4198536b6d56504303df5146599c0aea20e1a8ce9898fdb787dcfb4fdb05d1b6",
+      "last_update": "2026-12-29T04:18:44Z"
     },
     {
       "id": "wigglez-sudo-12.xx-linux-loader",
@@ -1654,15 +1654,15 @@
     {
       "id": "itsplk-ps5-pkg-manager",
       "name": "PKG Manager",
-      "filename": "pkg-manager_v1.5.1.elf",
-      "url": "https://github.com/itsPLK/ps5-pkg-manager/releases/download/v1.5.1/pkg-manager_v1.5.1.elf",
+      "filename": "pkg-manager_v1.5.2.elf",
+      "url": "https://github.com/itsPLK/ps5-pkg-manager/releases/download/v1.5.2/pkg-manager_v1.5.2.elf",
       "source": "https://github.com/itsPLK/ps5-pkg-manager",
       "author": "itsPLK",
       "description": "Browses and installs packages from internal storage, USB drives, discs and SMB shares.",
-      "version": "v1.5.1",
+      "version": "v1.5.2",
       "category": "Files & Transfers",
-      "checksum": "82e3548edcc41419b644482cccaef65689334fc0315dc20247f48b90bf182dca",
-      "last_update": "2026-10-10T15:38:10Z"
+      "checksum": "ca0917b574e5ddf9bfc9569e4bbda982486bcb143dd3a0574daa859b555e67d4",
+      "last_update": "2026-12-28T23:31:13Z"
     },
     {
       "id": "xavyprod-git-pkg-mutant-shop",
@@ -2006,27 +2006,27 @@
       "id": "heydemoura-ps5-memcard",
       "name": "PS5 Memcard",
       "filename": "ps5-memcard.elf",
-      "url": "https://github.com/heydemoura/ps5-memcard/releases/download/v0.4.3/ps5-memcard.elf",
+      "url": "https://github.com/heydemoura/ps5-memcard/releases/download/v0.5.0/ps5-memcard.elf",
       "source": "https://github.com/heydemoura/ps5-memcard",
       "author": "heydemoura",
       "description": "Mirrors every save to a USB drive and imports them into any profile from a web page.",
-      "version": "v0.4.3",
+      "version": "v0.5.0",
       "category": "Game Tools",
-      "checksum": "fd10b72099e42f8adcf364314750ae5bb851277bfd5aece9c9388eeeb74c12f7",
-      "last_update": "2026-11-15T14:35:09Z"
+      "checksum": "7670f2cca93b8416d2475cee0357ad8f612cf006e531e6690d020ebe48636b9b",
+      "last_update": "2026-12-29T04:39:43Z"
     },
     {
       "id": "itsplk-ps5-payload-manager",
       "name": "PS5 Payload Manager",
-      "filename": "pldmgr_v0.6.6.elf",
-      "url": "https://github.com/itsPLK/ps5-payload-manager/releases/download/v0.6.6/pldmgr_v0.6.6.elf",
+      "filename": "pldmgr_v0.6.7.elf",
+      "url": "https://github.com/itsPLK/ps5-payload-manager/releases/download/v0.6.7/pldmgr_v0.6.7.elf",
       "source": "https://github.com/itsPLK/ps5-payload-manager",
       "author": "itsPLK",
       "description": "Web dashboard for importing payloads, starting them and loading a list automatically at startup.",
-      "version": "v0.6.6",
+      "version": "v0.6.7",
       "category": "Loaders & Managers",
-      "checksum": "43817f3d8bc7ab7fde0d38b042b16bd5593999ffca00cbcceef0d9efde087e43",
-      "last_update": "2026-12-05T00:31:07Z"
+      "checksum": "08a7d721f2f266f292cbb13d64d6b1e21f671b75e8d7c87b2cb098e9ccb844fb",
+      "last_update": "2026-12-28T23:28:38Z"
     },
     {
       "id": "marice-ps5-signal",
@@ -2200,15 +2200,15 @@
     {
       "id": "phantomptr-ps5upload",
       "name": "ps5upload",
-      "filename": "ps5upload-14.0.14.elf",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.14/ps5upload-14.0.14.elf",
+      "filename": "ps5upload-14.0.15.elf",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.15/ps5upload-14.0.15.elf",
       "source": "https://github.com/phantomptr/ps5upload",
       "author": "phantomptr",
       "description": "Sends games, apps and homebrew to the console and manages it from a computer, phone or browser.",
-      "version": "v14.0.14",
+      "version": "v14.0.15",
       "category": "Files & Transfers",
-      "checksum": "2427be05dea27187101cb068672e4329243a5bdb6f74814577e0cd1ba2b13e7f",
-      "last_update": "2026-12-28T04:30:04Z"
+      "checksum": "2a550b9f2e798525a274ae69b7d5d6712d7688ff3fa2bcf2d84b14b83502ad0f",
+      "last_update": "2026-12-29T04:19:10Z"
     },
     {
       "id": "brinootk-ps5x360",
@@ -2889,15 +2889,15 @@
     {
       "id": "itsplk-ps5-webkit-autoloader",
       "name": "WebKit Autoloader",
-      "filename": "webkit-autoloader-installer_v0.9.0.elf",
-      "url": "https://github.com/itsPLK/ps5-webkit-autoloader/releases/download/v0.9.0/webkit-autoloader-installer_v0.9.0.elf",
+      "filename": "webkit-autoloader-installer_v0.9.1.elf",
+      "url": "https://github.com/itsPLK/ps5-webkit-autoloader/releases/download/v0.9.1/webkit-autoloader-installer_v0.9.1.elf",
       "source": "https://github.com/itsPLK/ps5-webkit-autoloader",
       "author": "itsPLK",
       "description": "Jailbreaks the console from its web browser and loads the payloads listed in autoload.txt, automatically, from a home screen icon.",
-      "version": "v0.9.0",
+      "version": "v0.9.1",
       "category": "Loaders & Managers",
-      "checksum": "64a06c787918d2eb8822545e98a8a187dee3e3a21d5e2485c30512719300fdbe",
-      "last_update": "2026-12-07T17:53:09Z"
+      "checksum": "ef36d77f5bc83fca3a580326c6cef74820b96321578d7d344ec246f858271904",
+      "last_update": "2026-12-29T00:12:14Z"
     },
     {
       "id": "ps5-payload-dev-websrv",
