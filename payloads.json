@@ -2200,15 +2200,15 @@
     {
       "id": "phantomptr-ps5upload",
       "name": "ps5upload",
-      "filename": "ps5upload-14.0.18.elf",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.18/ps5upload-14.0.18.elf",
+      "filename": "ps5upload-14.0.20.elf",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.20/ps5upload-14.0.20.elf",
       "source": "https://github.com/phantomptr/ps5upload",
       "author": "phantomptr",
       "description": "Sends games, apps and homebrew to the console and manages it from a computer, phone or browser.",
-      "version": "v14.0.18",
+      "version": "v14.0.20",
       "category": "Files & Transfers",
-      "checksum": "c5fcccc870598eb1aefed542300e83bf6f462d6921d93de8dcd884d6d012d866",
-      "last_update": "2026-12-30T00:57:51Z"
+      "checksum": "d9efdabdc67588c9b36e39859689a1963049617b3e25e66e797c536fe7b75b71",
+      "last_update": "2026-12-30T13:52:06Z"
     },
     {
       "id": "brinootk-ps5x360",
@@ -3084,15 +3084,15 @@
     {
       "id": "seregonwar-zftpd",
       "name": "zftpd",
-      "filename": "zftpd-ps5-v1.8.1.elf",
-      "url": "https://github.com/seregonwar/zftpd/releases/download/v1.8.1/zftpd-ps5-v1.8.1.elf",
+      "filename": "zftpd-ps5-v1.9.0.elf",
+      "url": "https://github.com/seregonwar/zftpd/releases/download/v1.9.0/zftpd-ps5-v1.9.0.elf",
       "source": "https://github.com/seregonwar/zftpd",
       "author": "seregonwar",
       "description": "Fast zero-copy FTP (and optional HTTP) server.",
-      "version": "v1.8.1",
+      "version": "v1.9.0",
       "category": "Files & Transfers",
-      "checksum": "9765b248051c3a4a73f895cf651f8e71032b9ed1514ba3b1415e4b8b9b2d6418",
-      "last_update": "2026-12-26T11:22:28Z"
+      "checksum": "17a245b6ef85bfcc887c177869f556cba8c0c0fdaf78792c480b4fce81b3e686",
+      "last_update": "2026-12-30T10:44:07Z"
     },
     {
       "id": "yahballon-ps5_zip_watcher_source",
