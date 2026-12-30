@@ -588,15 +588,15 @@
     {
       "id": "igorwojda-ps5-disk-space-analyzer",
       "name": "Disk Space Analyzer",
-      "filename": "disk-space-analyzer-v1.6.2.elf",
-      "url": "https://github.com/igorwojda/ps5-disk-space-analyzer/releases/download/v1.6.2/disk-space-analyzer-v1.6.2.elf",
+      "filename": "disk-space-analyzer-v1.7.0.elf",
+      "url": "https://github.com/igorwojda/ps5-disk-space-analyzer/releases/download/v1.7.0/disk-space-analyzer-v1.7.0.elf",
       "source": "https://github.com/igorwojda/ps5-disk-space-analyzer",
       "author": "igorwojda",
       "description": "Shows what's using your storage.",
-      "version": "v1.6.2",
+      "version": "v1.7.0",
       "category": "System & Maintenance",
-      "checksum": "06d94faabf2bebde1b6fd4733ecdb2cdca488717228a92a9b70f09acd6a906fc",
-      "last_update": "2026-12-04T01:44:33Z"
+      "checksum": "fb2e7e7ce6a8a33ff8e1f86ba65748bfc52063c51b1ff4c80aadb94a8cd5923e",
+      "last_update": "2026-12-30T21:15:04Z"
     },
     {
       "id": "techsociology-ps5_download_manager",
@@ -1122,14 +1122,14 @@
       "id": "quer3q-kraken-mount",
       "name": "Kraken Mount",
       "filename": "kraken-mount.elf",
-      "url": "https://github.com/quer3q/kraken-mount/releases/download/v0.6.4/kraken-mount.elf",
+      "url": "https://github.com/quer3q/kraken-mount/releases/download/v0.6.5/kraken-mount.elf",
       "source": "https://github.com/quer3q/kraken-mount",
       "author": "quer3q",
       "description": "A small, simple game mounter.",
-      "version": "v0.6.4",
+      "version": "v0.6.5",
       "category": "Game Tools",
-      "checksum": "8b9fa93dc980b2db3f26bb2b8c39aff7e817b48885d3c1ca77e4677ea793a7bc",
-      "last_update": "2026-12-27T13:34:40Z"
+      "checksum": "5584b31e0768d5ce2ff32e262fbc3610058c7a87521a5aadfdcb79f6719f7e98",
+      "last_update": "2026-12-30T18:45:02Z"
     },
     {
       "id": "echostretch-kstuff-lite",
@@ -1408,14 +1408,14 @@
       "id": "gasb07-neoenabler",
       "name": "NeoEnabler",
       "filename": "neo-manager.elf",
-      "url": "https://github.com/gasb07/NeoEnabler/releases/download/v0.9.0/neo-manager.elf",
+      "url": "https://github.com/gasb07/NeoEnabler/releases/download/v0.9.1/neo-manager.elf",
       "source": "https://github.com/gasb07/NeoEnabler",
       "author": "gasb07",
       "description": "Lets PS4 games without PS4 Pro support take PS Patch System patches that unlock higher resolutions.",
-      "version": "v0.9.0",
+      "version": "v0.9.1",
       "category": "Game Tools",
-      "checksum": "08b313ebe5a0a74d65780c36e07c988d3d25b1069bba8f1addbfb2ea8a90bb63",
-      "last_update": "2026-12-29T19:53:43Z"
+      "checksum": "aabe30a0cbce533197b7b9fa7aef742f4faae50db445ba6def5fd1616cfc1300",
+      "last_update": "2026-12-30T21:27:09Z"
     },
     {
       "id": "zerodayofficial-noupdate",
@@ -1603,14 +1603,14 @@
       "id": "bornaradusin-pc5",
       "name": "PC5",
       "filename": "PPSA11018.zip",
-      "url": "https://github.com/bornaradusin/PC5/releases/download/v2.7.4/PPSA11018.zip",
+      "url": "https://github.com/bornaradusin/PC5/releases/download/v2.7.5/PPSA11018.zip",
       "source": "https://github.com/bornaradusin/PC5",
       "author": "bornaradusin",
       "description": "Launcher for your own PC games through Wine, DXVK and VKD3D-Proton, with covers, DualSense support, up to four players and a web page.",
-      "version": "v2.7.4",
+      "version": "v2.7.5",
       "category": "Emulators",
-      "checksum": "18425c6c8f5b23178cb3a46812d5c37784746f979b0b7dc046a0d9999d401f0c",
-      "last_update": "2026-12-29T21:30:19Z"
+      "checksum": "e7c487f3670353e59670c2bcf0f9a9812e570e25e76fc0d9ebc22f06a1faed55",
+      "last_update": "2026-12-30T22:04:10Z"
     },
     {
       "id": "rastafairy-ps5-permission-broker",
@@ -1668,14 +1668,14 @@
       "id": "xavyprod-git-pkg-mutant-shop",
       "name": "PKG Mutant Shop",
       "filename": "PKG-MUTANT-SHOP.elf",
-      "url": "https://github.com/XavyProd-Git/pkg-mutant-shop/releases/download/v4.0.1/PKG-MUTANT-SHOP.elf",
+      "url": "https://github.com/XavyProd-Git/pkg-mutant-shop/releases/download/v4.0.4/PKG-MUTANT-SHOP.elf",
       "source": "https://github.com/XavyProd-Git/pkg-mutant-shop",
       "author": "XavyProd-Git",
       "description": "Homebrew package manager and store front-end, usable from the console, a PC or a phone.",
-      "version": "v4.0.1",
+      "version": "v4.0.4",
       "category": "Game Tools",
-      "checksum": "f209d766199ec6c2b7d163422835d20b0c57cc04418191e955f9428f75a214a8",
-      "last_update": "2026-12-05T15:38:12Z"
+      "checksum": "cf611fa9359960050aca9b99c754045b2f23631cd0541c2887384c73c2d817f9",
+      "last_update": "2026-12-30T17:51:54Z"
     },
     {
       "id": "loopayeh-pkg-sender",
@@ -2551,15 +2551,15 @@
     {
       "id": "diyforfun-sono-ps5",
       "name": "Sono",
-      "filename": "Sono.v1.1-pad.elf",
-      "url": "https://github.com/diyforfun/Sono-PS5/releases/download/v1.1/Sono.v1.1-pad.elf",
+      "filename": "Sono.v1.2-pad.elf",
+      "url": "https://github.com/diyforfun/Sono-PS5/releases/download/v1.2/Sono.v1.2-pad.elf",
       "source": "https://github.com/diyforfun/Sono-PS5",
       "author": "diyforfun",
       "description": "Minimal Bluetooth audio with a one-page web UI, for the built-in chip or a USB adapter (Chinese UI).",
-      "version": "v1.1",
+      "version": "v1.2",
       "category": "Audio & Bluetooth",
-      "checksum": "66267362a75eb4ff087cd6dcf0a6c7cf1976008b49cc1f4a776f949171892b12",
-      "last_update": "2026-12-27T12:26:30Z"
+      "checksum": "8226384be93d086fa068bc11d956cf80772ec1dba95efde03ec0974454c54ece",
+      "last_update": "2026-12-30T14:51:12Z"
     },
     {
       "id": "xnos666-soundbridge-ps5",
@@ -2876,15 +2876,15 @@
     {
       "id": "owendswang-ps5-web-file-manager",
       "name": "Web File Manager",
-      "filename": "web-file-mgr-v1.18.elf",
-      "url": "https://github.com/owendswang/ps5-web-file-manager/releases/download/v1.18/web-file-mgr-v1.18.elf",
+      "filename": "web-file-mgr-v1.19.elf",
+      "url": "https://github.com/owendswang/ps5-web-file-manager/releases/download/v1.19/web-file-mgr-v1.19.elf",
       "source": "https://github.com/owendswang/ps5-web-file-manager",
       "author": "owendswang",
       "description": "File manager with a web UI: browse, copy, move, upload and unpack.",
-      "version": "v1.18",
+      "version": "v1.19",
       "category": "Files & Transfers",
-      "checksum": "256cea35bffa7e3135561af3dab61e6aa258e91ecd6b6b41348e9a5f382cd9f8",
-      "last_update": "2026-12-22T17:27:12Z"
+      "checksum": "c1f6cbbb0d38036cb86cb3e76c82e7bdf47d9cb108df84aca08d91b30db4712c",
+      "last_update": "2026-12-30T14:54:21Z"
     },
     {
       "id": "itsplk-ps5-webkit-autoloader",
