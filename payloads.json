@@ -458,15 +458,15 @@
     {
       "id": "strongt1me-ps5-cooling-system-center-pro",
       "name": "Cooling System Center",
-      "filename": "PS5_Cooling_System_Center_v2.17.7.elf",
-      "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.17.7/PS5_Cooling_System_Center_v2.17.7.elf",
+      "filename": "PS5_Cooling_System_Center_v2.17.8.elf",
+      "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.17.8/PS5_Cooling_System_Center_v2.17.8.elf",
       "source": "https://github.com/strongt1me/ps5-cooling-system-center-pro",
       "author": "strongt1me",
       "description": "Fan control and temperature monitoring with a browser app and a full-screen app.",
-      "version": "v2.17.7",
+      "version": "v2.17.8",
       "category": "System & Maintenance",
-      "checksum": "346f4ee502cb86d7fb9f395813186649227e166b855b54689126976a0b4b9e60",
-      "last_update": "2026-12-28T22:51:40Z"
+      "checksum": "88252b2ea7780bc3548e4822ba0de54ef1876a64f6f7c7f3b5ac4ecf3983fa27",
+      "last_update": "2026-12-31T14:51:58Z"
     },
     {
       "id": "press5elect-crux2",
@@ -679,15 +679,15 @@
     {
       "id": "etahen-etahen",
       "name": "etaHEN",
-      "filename": "etaHEN-2.5B.bin",
-      "url": "https://github.com/etaHEN/etaHEN/releases/download/2.5B/etaHEN-2.5B.bin",
+      "filename": "etaHEN-3.0B.elf",
+      "url": "https://github.com/etaHEN/etaHEN/releases/download/3.0B/etaHEN-3.0B.elf",
       "source": "https://github.com/etaHEN/etaHEN",
       "author": "etaHEN",
       "description": "All-in-one homebrew enabler: jailbreak, kstuff, a toolbox in the console's settings, plugin support, FTP and debug features in one payload.",
-      "version": "2.5B",
+      "version": "3.0B",
       "category": "Jailbreak & HEN",
-      "checksum": "4845cac45095361b8983b14d6690622183b0dcfbf6d7fda16e161aa91ff0531e",
-      "last_update": "2025-12-25T05:31:40Z"
+      "checksum": "30494fec48ce597016ee6b5dfb1d325d55aab5e0b93d0aa7d186a8a19923010d",
+      "last_update": "2026-12-31T17:48:37Z"
     },
     {
       "id": "gronedwaffel-etahen-11.00-13.60",
@@ -1589,15 +1589,15 @@
     {
       "id": "knutwurst-ps5-patchdl",
       "name": "PatchDL",
-      "filename": "patchdl_0.3.20.elf",
-      "url": "https://github.com/knutwurst/ps5-patchdl/releases/download/v0.3.20/patchdl_0.3.20.elf",
+      "filename": "patchdl_0.3.21.elf",
+      "url": "https://github.com/knutwurst/ps5-patchdl/releases/download/v0.3.21/patchdl_0.3.21.elf",
       "source": "https://github.com/knutwurst/ps5-patchdl",
       "author": "knutwurst",
       "description": "Finds the newest official update for every installed PS5 and PS4 game, downloads it with resume and installs it. Web UI and a home screen tile.",
-      "version": "v0.3.20",
+      "version": "v0.3.21",
       "category": "Game Tools",
-      "checksum": "8489503dbc0f66b966c6083bcec1803e66071834101c80d895334605ddb30cae",
-      "last_update": "2026-12-28T09:37:24Z"
+      "checksum": "8a1d995a10119e8832abff99a115b5024a0dda89e3d907e0eee9fae5e8513c97",
+      "last_update": "2026-12-31T16:19:39Z"
     },
     {
       "id": "bornaradusin-pc5",
@@ -2200,15 +2200,15 @@
     {
       "id": "phantomptr-ps5upload",
       "name": "ps5upload",
-      "filename": "ps5upload-14.0.21.elf",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.21/ps5upload-14.0.21.elf",
+      "filename": "ps5upload-14.0.22.elf",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.22/ps5upload-14.0.22.elf",
       "source": "https://github.com/phantomptr/ps5upload",
       "author": "phantomptr",
       "description": "Sends games, apps and homebrew to the console and manages it from a computer, phone or browser.",
-      "version": "v14.0.21",
+      "version": "v14.0.22",
       "category": "Files & Transfers",
-      "checksum": "390b682c869a2cb849260e53b3c6bfdb977c2f93f4eb5e91f9ef0eb4f804b9f4",
-      "last_update": "2026-12-31T04:07:58Z"
+      "checksum": "f86e3c8f85964f105003bba343457b43890cb2ed99760a65c52ebf49049a49cb",
+      "last_update": "2026-12-31T20:11:21Z"
     },
     {
       "id": "brinootk-ps5x360",
@@ -2330,15 +2330,15 @@
     {
       "id": "zhengyuechushi-quark-dl-native",
       "name": "Quark Downloader",
-      "filename": "Pan-DL_v0.28.3.elf",
-      "url": "https://github.com/zhengyuechushi/pan-dl/releases/download/v0.28.3/Pan-DL_v0.28.3.elf",
+      "filename": "Pan-DL_v0.29.0.elf",
+      "url": "https://github.com/zhengyuechushi/pan-dl/releases/download/v0.29.0/Pan-DL_v0.29.0.elf",
       "source": "https://github.com/zhengyuechushi/quark-dl-native",
       "author": "zhengyuechushi",
       "description": "Logs in to Quark cloud drive by QR code and downloads files in bulk (Chinese UI).",
-      "version": "v0.28.3",
+      "version": "v0.29.0",
       "category": "Files & Transfers",
-      "checksum": "8281f5f7580bb1334bc5ef18befd3299c469801b20c4bfcbd68f39e568388ece",
-      "last_update": "2026-12-31T13:19:34Z"
+      "checksum": "8d052271718986d16a5636eab7782b7616f3becf3c82792ab519c80c32d8f75f",
+      "last_update": "2026-12-31T14:41:03Z"
     },
     {
       "id": "brunocprado-ps5jb-rb4-xboxguitar",
