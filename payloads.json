@@ -471,15 +471,15 @@
     {
       "id": "press5elect-crux2",
       "name": "Crux2",
-      "filename": "Crux2-v1.0.31.zip",
-      "url": "https://github.com/Press5elect/Crux2/releases/download/v1.0.31/Crux2-v1.0.31.zip",
+      "filename": "Crux2-v1.0.32.zip",
+      "url": "https://github.com/Press5elect/Crux2/releases/download/v1.0.32/Crux2-v1.0.32.zip",
       "source": "https://github.com/Press5elect/Crux2",
       "author": "Press5elect",
       "description": "PlayStation 2 emulator (PCSX2) with a Big Picture library, network shares, USB disc drives and RetroAchievements.",
-      "version": "v1.0.31",
+      "version": "v1.0.32",
       "category": "Emulators",
-      "checksum": "99b288861f294955aa6d0f903c155d9ff8ef6140af749278de1d2933743c36ed",
-      "last_update": "2026-12-29T15:34:39Z"
+      "checksum": "9598be51cf53391cf88f1f921f2d4bf47b245b7469af289fd86a695a75d0367b",
+      "last_update": "2026-12-31T12:24:11Z"
     },
     {
       "id": "davidalex95-ps5_custom_notifications",
@@ -1304,14 +1304,14 @@
       "id": "delfus77-maxpack-ps5",
       "name": "MaxPack",
       "filename": "maxpack.elf",
-      "url": "https://github.com/DeLFuS77/maxpack-ps5/releases/download/v1.7.1/maxpack.elf",
+      "url": "https://github.com/DeLFuS77/maxpack-ps5/releases/download/v1.7.3/maxpack.elf",
       "source": "https://github.com/DeLFuS77/maxpack-ps5",
       "author": "DeLFuS77",
       "description": "Mounts, installs and plays your games, including .p5z packs played as they are without unpacking.",
-      "version": "v1.7.1",
+      "version": "v1.7.3",
       "category": "Game Tools",
-      "checksum": "80d29a88064886fc2f3b195dadff95ca88592eae78fd87be32ea9f1af3e9db23",
-      "last_update": "2026-12-27T07:29:02Z"
+      "checksum": "a85173174ec61c92523f6c297af42205f3c283fccce0458edce29657bc8334d6",
+      "last_update": "2026-12-31T09:26:21Z"
     },
     {
       "id": "seregonwar-memdbg",
@@ -1758,15 +1758,15 @@
     {
       "id": "gowithme-club-ps5-playtime-tracker",
       "name": "Playtime Tracker",
-      "filename": "gowithme.club_v1.6.1.elf",
-      "url": "https://github.com/gowithme-club/ps5-playtime-tracker/releases/download/v1.6.1/gowithme.club_v1.6.1.elf",
+      "filename": "gowithme.club_v1.7.0.elf",
+      "url": "https://github.com/gowithme-club/ps5-playtime-tracker/releases/download/v1.7.0/gowithme.club_v1.7.0.elf",
       "source": "https://github.com/gowithme-club/ps5-playtime-tracker",
       "author": "gowithme-club",
       "description": "Tracks play time and trophies for PS5 and PS4 games and syncs them to a gowithme.club profile, no PSN needed.",
-      "version": "v1.6.1",
+      "version": "v1.7.0",
       "category": "Game Tools",
-      "checksum": "e79de09de9911680932c90ede56c2c5a652b69c07f8c3f6dd73a62bc27dec1dc",
-      "last_update": "2026-12-23T14:51:08Z"
+      "checksum": "de9b447dd5fc93e55e06849bc0b9257c94a3a79a1d78e105d84e6c00307ce4d2",
+      "last_update": "2026-12-31T12:22:22Z"
     },
     {
       "id": "itsblurf-poords4",
@@ -1888,15 +1888,15 @@
     {
       "id": "xxbneutzernamexx-ps5-cleanup",
       "name": "PS5 Cleanup",
-      "filename": "ps5cleanup_v1.9.elf",
-      "url": "https://github.com/xXBneutzerNameXx/PS5-Cleanup/releases/download/v1.9/ps5cleanup_v1.9.elf",
+      "filename": "ps5cleanup_v2.0.elf",
+      "url": "https://github.com/xXBneutzerNameXx/PS5-Cleanup/releases/download/v2.0/ps5cleanup_v2.0.elf",
       "source": "https://github.com/xXBneutzerNameXx/PS5-Cleanup",
       "author": "xXBneutzerNameXx",
       "description": "Cleans the console up like new, without reinstalling.",
-      "version": "v1.9",
+      "version": "v2.0",
       "category": "System & Maintenance",
-      "checksum": "991f4840dd048a7dbca6a0d03dd6c977d67cc7880c34c19f12b89c396fb76367",
-      "last_update": "2026-12-23T17:23:52Z"
+      "checksum": "de7a7ba7d8ca40ddbb5da025023ae659acf7b33e5bcc019642bdbd511aa83369",
+      "last_update": "2026-12-31T12:07:11Z"
     },
     {
       "id": "junleb-ps5console",
@@ -2045,14 +2045,14 @@
       "id": "manos555555-ps5-suite",
       "name": "PS5 Suite",
       "filename": "ps5_suite_server.elf",
-      "url": "https://github.com/manos555555/PS5-Suite/releases/download/v8.3.0/ps5_suite_server.elf",
+      "url": "https://github.com/manos555555/PS5-Suite/releases/download/v8.3.4/ps5_suite_server.elf",
       "source": "https://github.com/manos555555/PS5-Suite",
       "author": "manos555555",
       "description": "All-in-one manager with fast parallel transfers, game mounting, saves, system monitor, PKG installs and fan tools, with desktop and Android apps.",
-      "version": "v8.3.0",
+      "version": "v8.3.4",
       "category": "Files & Transfers",
-      "checksum": "faf0867bf903e61f37aa44afc892182acdcfbde39e52719f11d1532b199a8cd2",
-      "last_update": "2026-12-29T20:48:12Z"
+      "checksum": "5d9bdb857e1fb1575351c6067b1a0b0e67c1b5870d7573fb6b03f5438e4b1c0c",
+      "last_update": "2026-12-31T13:00:43Z"
     },
     {
       "id": "blaze414-ps5-theme",
@@ -2330,15 +2330,15 @@
     {
       "id": "zhengyuechushi-quark-dl-native",
       "name": "Quark Downloader",
-      "filename": "Pan-DL_v0.24.0.elf",
-      "url": "https://github.com/zhengyuechushi/pan-dl/releases/download/v0.24.0/Pan-DL_v0.24.0.elf",
+      "filename": "Pan-DL_v0.28.3.elf",
+      "url": "https://github.com/zhengyuechushi/pan-dl/releases/download/v0.28.3/Pan-DL_v0.28.3.elf",
       "source": "https://github.com/zhengyuechushi/quark-dl-native",
       "author": "zhengyuechushi",
       "description": "Logs in to Quark cloud drive by QR code and downloads files in bulk (Chinese UI).",
-      "version": "v0.24.0",
+      "version": "v0.28.3",
       "category": "Files & Transfers",
-      "checksum": "ea624e94907d1930b963d626ac799b2763cd4fb210787bf890e1b7a5e5e08d00",
-      "last_update": "2026-12-26T14:54:26Z"
+      "checksum": "8281f5f7580bb1334bc5ef18befd3299c469801b20c4bfcbd68f39e568388ece",
+      "last_update": "2026-12-31T13:19:34Z"
     },
     {
       "id": "brunocprado-ps5jb-rb4-xboxguitar",
