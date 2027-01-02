@@ -3,15 +3,15 @@
     {
       "id": "theghostonline-007-first-light-ps5",
       "name": "007 First Light Online",
-      "filename": "bond-server-0.4.1.elf",
-      "url": "https://github.com/theghostonline1/007-First-Light-PS5/releases/download/v0.4.2/bond-server-0.4.1.elf",
+      "filename": "bond-server-0.5.0.elf",
+      "url": "https://github.com/theghostonline1/007-First-Light-PS5/releases/download/v0.5.0/bond-server-0.5.0.elf",
       "source": "https://theghostonline.dev/theghostonline/007-first-light-ps5",
       "author": "theghostonline",
       "description": "Runs the online backend for 007 First Light inside the payload, so its online features work without a PC.",
-      "version": "v0.4.2",
+      "version": "v0.5.0",
       "category": "Game Tools",
-      "checksum": "0bc2ba558cc7adfb2d0bd69e268c12125bacb3d2cfe9c7722e01d54da5eca60a",
-      "last_update": "2026-12-27T17:00:18Z"
+      "checksum": "4e7de9e1f796dd1bdf45b7d845722e685519160a4678d0bd79a1b1b7678b2eb8",
+      "last_update": "2027-01-02T04:44:01Z"
     },
     {
       "id": "rodri0x-ps5-airplay",
@@ -458,15 +458,15 @@
     {
       "id": "strongt1me-ps5-cooling-system-center-pro",
       "name": "Cooling System Center",
-      "filename": "PS5_Cooling_System_Center_v2.17.8.elf",
-      "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.17.8/PS5_Cooling_System_Center_v2.17.8.elf",
+      "filename": "PS5_Cooling_System_Center_v2.17.9.elf",
+      "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.17.9/PS5_Cooling_System_Center_v2.17.9.elf",
       "source": "https://github.com/strongt1me/ps5-cooling-system-center-pro",
       "author": "strongt1me",
       "description": "Fan control and temperature monitoring with a browser app and a full-screen app.",
-      "version": "v2.17.8",
+      "version": "v2.17.9",
       "category": "System & Maintenance",
-      "checksum": "88252b2ea7780bc3548e4822ba0de54ef1876a64f6f7c7f3b5ac4ecf3983fa27",
-      "last_update": "2026-12-31T14:51:58Z"
+      "checksum": "4b8e9107ea5f31cd59acce2390c44c02bcb39671a17981110b8b1980f561af71",
+      "last_update": "2027-01-02T04:47:37Z"
     },
     {
       "id": "press5elect-crux2",
@@ -2200,15 +2200,15 @@
     {
       "id": "phantomptr-ps5upload",
       "name": "ps5upload",
-      "filename": "ps5upload-14.0.25.elf",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.25/ps5upload-14.0.25.elf",
+      "filename": "ps5upload-14.0.26.elf",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.26/ps5upload-14.0.26.elf",
       "source": "https://github.com/phantomptr/ps5upload",
       "author": "phantomptr",
       "description": "Sends games, apps and homebrew to the console and manages it from a computer, phone or browser.",
-      "version": "v14.0.25",
+      "version": "v14.0.26",
       "category": "Files & Transfers",
-      "checksum": "a44529c230d455c837d1d706c5f3f2ea48ad5a2265906343bb185c9c41b9ec78",
-      "last_update": "2027-01-01T14:29:35Z"
+      "checksum": "95654582521f1f68fe9ef1c757a7dae646bc9e15a91a1b37b04900908c9d5e39",
+      "last_update": "2027-01-01T21:54:47Z"
     },
     {
       "id": "brinootk-ps5x360",
@@ -2928,15 +2928,15 @@
     {
       "id": "owendswang-wfm-7zip-helper",
       "name": "WFM 7-Zip Helper",
-      "filename": "wfm-7zip-helper-v26.06-1.elf",
-      "url": "https://github.com/owendswang/wfm-7zip-helper/releases/download/v26.06-1/wfm-7zip-helper-v26.06-1.elf",
+      "filename": "wfm-7zip-helper-v26.07-0.elf",
+      "url": "https://github.com/owendswang/wfm-7zip-helper/releases/download/v26.07-0/wfm-7zip-helper-v26.07-0.elf",
       "source": "https://github.com/owendswang/wfm-7zip-helper",
       "author": "owendswang",
       "description": "7-Zip extraction helper for Web File Manager.",
-      "version": "v26.06-1",
+      "version": "v26.07-0",
       "category": "Files & Transfers",
-      "checksum": "d9ed8bfba5d674cb23ccbf51ac5c68248bc4e8439093ab68c33544b31115d03e",
-      "last_update": "2026-12-22T17:38:27Z"
+      "checksum": "a67e978de362eac5f0b368fe86c8bfe9c8c60c06c6af573791d21992723137f8",
+      "last_update": "2027-01-02T04:57:10Z"
     },
     {
       "id": "slashbot28-ps5-xbox360-wireless-receiver",
